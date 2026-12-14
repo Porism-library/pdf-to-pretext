@@ -19,6 +19,36 @@ PDFs and sources are not committed; `skill/pdf-to-pretext/scripts/fetch-arxiv.sh
   for the distribution of the transcription and its built outputs (Rob, 2026-09-04).
 - Role: first document.  Both paths — PDF alone (scored), then PDF+LaTeX.
 
+## corpus/arxiv/2405.13463
+
+- Fetched 2026-12-14: `paper.pdf` (13 pages, the arXiv PDF of version 1, pdfTeX), e-print
+  source (`source/exploring_convexity.tex`, `bibliography.bib` with its `.bbl`, the
+  journal's `maa-monthly.sty` and `vancouver.bst`, figures `Lpballs.png` and
+  `r2ball.pdf`).  Also `published.pdf`, the published version from the University of
+  Warwick's repository (13 pages: the publisher's cover sheet, then the article), and
+  `published-article.pdf`, its 12 pages of article.  The fetch script's leftovers
+  `eprint.bin` and `eprint.unpacked` are still there, gitignored.
+- The published version is the original: The American Mathematical Monthly 132(4) (2025)
+  291-302, DOI 10.1080/00029890.2024.2440466, copy-edited from the arXiv version (some 40
+  changes of wording, punctuation, and emphasis; a disclosure statement and an ORCID note
+  added; the biography revised).  One counter for every numbered block, through the
+  paper (30); equations through the paper (10); two figures, one a raster picture with
+  typeset labels laid over it, the other four vector drawings whose labels are drawn as
+  outlines; an epigraph; four references in the Vancouver style.
+- Title: "Exploring Convexity in Normed Spaces".  Author: Ryan L. Acosta Babb (University
+  of Warwick).  math.FA; MSC 52A07, 46B10.  arXiv version 1 of 2024-05-22, the only
+  version.
+- License: Creative Commons Attribution 4.0, for the arXiv version (`metadata-oai.xml`)
+  and for the published version (its notice on the first page) — redistributable with
+  attribution to the author and a link to the license; the PDFs and source stay out of
+  the repository by the general rule (`.gitignore`), and a transcription with its built
+  outputs may be published with that attribution.
+- Role: the first published version that differs from its arXiv source.  The published
+  PDF is the original and the LaTeX settles ambiguities (Rob, 2026-12-14), in
+  `runs/2026-12-14-acosta-babb-convexity`.  No PDF-only run: the source was read while
+  the paper was a candidate, before the transcription began, so a PDF-only transcription
+  could not be scored blind.
+
 ## corpus/arxiv/2607.05283
 
 - Fetched 2026-09-16: `paper.pdf` (28 pages, letter, arXiv GenPDF from pdflatex with TeX
