@@ -247,6 +247,41 @@ distribution (Rob, 2026-09-04), and the page says so.  Findings from the builds 
 The clone's `script/mjsre/` now has its node packages installed (needed for EPUB,
 braille, and XSL-FO).
 
+## State of the convexity run (2026-12-14): corpus/arxiv/2405.13463, PDF+LaTeX, complete
+
+`runs/2026-12-14-acosta-babb-convexity/` (local; `runs/` is not tracked) — Ryan L. Acosta
+Babb, "Exploring Convexity in Normed Spaces", Amer. Math. Monthly 132(4) (2025) 291-302,
+CC BY 4.0, 12 pages.  The published PDF, from the University of Warwick's repository, is
+the original; arXiv 2405.13463v1, an earlier version, settles what the PDF leaves
+ambiguous; where the two differ, the published text is transcribed (Rob, 2026-12-14).  No
+PDF-only run: with LaTeX source at hand, none is made (Rob, 2026-12-10, `CLAUDE.md`).
+`transcription/` has the manifest (its "Judgments" list every published copy-edit), the
+notes (effort per pass and after), the upstream notes, and `issue-drafts/`.  Validation
+clean; PDF 13 pages in `output/print`, HTML 7 pages in `output/web-2` (`output/web` holds
+an earlier trial); every page read side by side; every number coincides; scores in
+`evaluation/RESULTS.md`.  `corpus/MANIFEST.md` has the entry.
+
+Rulings of the day: the HTML stays chunked by section, since a heading PreTeXt gives an
+HTML page of its own ("Introduction") is navigation, not content.  PreTeXt prints no
+`bibinfo/copyright` in an article, so the publisher's page-1 footnote (DOI, copyright,
+license) is the last `paragraphs` of Section 2, "Copyright and license", after the rest of
+the end matter, ending with a paragraph that says what the transcription changed, as the
+license asks; a back-matter `colophon` was tried and refused (its text is centered).  The
+biography stays the last `paragraphs` before it, "fine for now".
+
+Filed in PreTeXtBook/pretext: "An author's biography prints in no output; allow a
+biography for an editor as well" (#3352), "Article: print the copyright and license, and
+give bibinfo an identifier such as a DOI" (#3353), "LaTeX prints a * in text centered,
+HTML prints the font's raised asterisk" (#3354), and a comment on "Add epigraphs" (#700).
+When each is settled, the transcription changes: the biography into `bibinfo/author`; the
+notice and the DOI into `bibinfo`, out of Section 2; an `epigraph` for the blockquote in
+the introduction; a rebuild for the asterisk.  A break between passages (the centered
+asterisk before the closing paragraph, now `<p><md>*</md></p>`) waits for a later
+decision on structure; a vague issue recording the question is drafted for Rob.  The five
+corrections to the skill from the upstream notes, and a pitfall on an article's copyright
+notice, are in the working tree of `textbook-grinstead-snell`, with the uncommitted skill
+batch; `tests/run.sh` passes.
+
 ## State of the third run (2026-09-16): corpus/arxiv/2607.05283, PDF only, complete
 
 `runs/2026-09-16-bharathram-burau-faithful/` — Bharathram, Birman, Brendle, "The Burau
