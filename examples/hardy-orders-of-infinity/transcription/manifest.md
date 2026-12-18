@@ -62,6 +62,15 @@ Fig. 1, page 3: a line drawing in the scan, beside a paragraph in small type, no
 words.  Cropped from the scan with `pdftool.py crop` (raster, so one panel).  The crop
 keeps a faint vertical rule at its right edge from the page.
 
+Recreated in PreFigure (Zach asked for it, 2026-12-18).  Read off a 600-dpi render of the
+crop: the axes, the four ordinates (columns of dark pixels at the foot), and each curve
+sampled every 20 pixels across, the curves told apart by their order in each column.
+phi1 and phi2 are splines through 9 and 8 of those points; f is a polyline P1 P2 P3 P4 and
+its last point, since its pieces are straight in the drawing.  Hardy's text fixes which
+curve each P lies on (f = phi1 at x1, x3; f = phi2 at x2, x4), and the points were placed
+on those curves.  Labels are set by PreFigure in math italic; the original's P, O, X, Y
+are sans serif: typography.
+
 ## 8. Render risks
 
 Constructs whose appearance depends on a font feature; verify each in every built output.

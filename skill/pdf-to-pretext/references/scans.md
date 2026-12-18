@@ -58,8 +58,21 @@ wrong.  Tell a damaged letter from an OCR error by the image, never by the sense
 
 A figure of a scan is part of a page picture.  `pdftool.py crop` cuts it out, as PDF and
 SVG, as it cuts a raster figure from any PDF; check the crop's edges, since a scan's
-margins are not where the page's coordinates say.  A clean redrawing (PreFigure) is a
-later bonus, as for any figure.
+margins are not where the page's coordinates say.
+
+A redrawing in PreFigure is worth more for a scan than for a born-digital paper, since the
+crop is a blurred picture that a screen reader cannot describe.  A scan's line drawing is
+all one color, so `trace-curve.py` cannot tell its curves apart where they cross.  Instead,
+render the crop at 600 dpi and sample it column by column: in each column of pixels, the
+runs of dark pixels are the lines it crosses, and their order from the top names them.
+Sample every 20 pixels; take the axes and the vertical and horizontal lines from rows and
+columns that are dark along most of their length.  Measure the diagram in those pixels
+(one unit, a hundred), so the numbers can be checked against the render.  Where the text
+says a point lies on a curve, put it there.  Then lay a render of the built diagram
+beside the crop, and correct until nothing differs by more than a line's width.  The
+PreFigure diagrams are generated before the builds with
+`pretext -c prefigure -f svg` and `-f pdf` (`-p` the publication file, `-d
+generated-assets/prefigure`); the PDF format needs `rsvg-convert`.
 
 ## Comparing with the original
 

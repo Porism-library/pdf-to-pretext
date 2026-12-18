@@ -13,6 +13,7 @@ pretext commit: abbc3d0 (2026-12-18)
 | 1 | 21:04 | 21:10 | manifest; zooms to settle symbols |
 | 2 | 21:10 | 21:13 | three sections |
 | 3 | 21:13 | 21:20 | validate, build PDF, compare, page-by-page reading |
+| figure | 21:20 | 21:40 | Fig. 1 recreated in PreFigure, compared with the crop side by side |
 
 Scan: transcription/scan.pdf (scan-with-text).  Text layer: Tesseract 5.3.4, language eng;
 see transcription/original-ocr-report.md.
@@ -44,6 +45,11 @@ images.  Symbols settled at 300 to 600 dpi (manifest, sections 5 and 11).
   marks "H." and "1—2".  On a scan, compare.py's score is a floor set by the OCR.
 - Every page of the build read beside the original.
 
-Differences that remain: numbering of the figure (Figure 2.1 for Fig. 1); the relation with
+Fig. 1 is now a PreFigure diagram (manifest, section 7), with annotations for a screen
+reader; its PDF needed rsvg-convert, installed for it.  Read beside the crop: every line,
+point, and label is where the original has it, to within a line's width.
+
+Differences that remain: numbering of the figure (Figure 2.1 for Fig. 1); the figure's
+labels are in math italic where the original's capitals are sans serif; the relation with
 a bar is drawn with `\genfrac`, a little smaller than Hardy's; the figure is placed after
 its paragraph rather than beside it.

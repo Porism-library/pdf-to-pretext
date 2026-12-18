@@ -61,10 +61,59 @@
                 <!-- Original: Fig. 1, beside the paragraph above -->
                 <figure xml:id="figure-staircase">
                     <caption/>
-                    <image source="figure-staircase" width="45%">
+                    <image width="55%">
+                        <shortdescription>Three increasing curves, phi one, f, and phi two, with f zigzagging between the other two.</shortdescription>
                         <description>
-                            <p>Axes O X and O Y.  Three increasing curves rise from the lower left: <m>\phi_1</m>, the steepest, <m>\phi_2</m>, the flattest, and <m>f</m> between them.  Points <m>P_1</m> and <m>P_3</m> lie on the upper curve and <m>P_2</m> and <m>P_4</m> on the lower, joined by straight segments that zigzag between the curves.  Vertical lines drop from the points to the abscissae <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>x_4</m> on the axis O X.</p>
+                            <p>Axes O X and O Y.  Two increasing curves rise from the lower left, <m>\phi_1</m> above and steeper, <m>\phi_2</m> below.  The graph of <m>f</m> is a staircase of straight segments running between them: from <m>P_1</m> on <m>\phi_1</m> down to <m>P_2</m> on <m>\phi_2</m>, up to <m>P_3</m> on <m>\phi_1</m>, down to <m>P_4</m> on <m>\phi_2</m>, and then steeply up past <m>\phi_2</m> toward <m>\phi_1</m>.  Vertical lines drop from the four points to <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>x_4</m> on the axis O X.</p>
                         </description>
+                        <!-- Recreated in PreFigure from the scan (manifest section 7).  Coordinates are the  -->
+                        <!-- figure's own, measured on a 600-dpi render of the crop: one unit is 100 pixels,  -->
+                        <!-- from O.  The curves pass through points read off the render; P1 and P3 lie on    -->
+                        <!-- phi1, P2 and P4 on phi2.  The crop stays in assets/.                             -->
+                        <prefigure xmlns="https://prefigure.org" label="figure-staircase-diagram">
+                            <diagram dimensions="(300,462)" margins="(26,28,34,10)">
+                                <definition>P1=(0.52,2.265)</definition>
+                                <definition>P2=(1.44,2.495)</definition>
+                                <definition>P3=(2.18,4.485)</definition>
+                                <definition>P4=(4.34,5.615)</definition>
+                                <coordinates bbox="(0,0,7.2,11.1)">
+                                    <line at="axis-x" endpoints="((0,0),(6.745,0))" thickness="1.5"/>
+                                    <line at="axis-y" endpoints="((0,0),(0,11.05))" thickness="1.5"/>
+                                    <spline at="phi-one" points="(P1,(0.845,2.625),(1.445,3.435),P3,(2.845,5.44),(3.445,6.44),(4.045,7.6),(4.645,8.935),(5.255,10.555))" stroke="black" thickness="2"/>
+                                    <spline at="phi-two" points="((0.52,1.61),P2,(2.245,3.275),(3.245,4.31),P4,(4.845,6.29),(5.245,6.91),(5.625,7.505))" stroke="black" thickness="1.5"/>
+                                    <polygon at="graph-f" points="(P1,P2,P3,P4,(5.355,9.755))" stroke="black" thickness="1.5"/>
+                                    <line at="ordinate-one" endpoints="((0.52,0),P1)" thickness="1.5"/>
+                                    <line at="ordinate-two" endpoints="((1.44,0),P2)" thickness="1.5"/>
+                                    <line at="ordinate-three" endpoints="((2.18,0),P3)" thickness="1.5"/>
+                                    <line at="ordinate-four" endpoints="((4.34,0),P4)" thickness="1.5"/>
+                                    <label anchor="(0,0)" alignment="sw" offset="(-3,-3)"><m>\mathrm{O}</m></label>
+                                    <label anchor="(6.745,0)" alignment="se" offset="(2,-3)"><m>\mathrm{X}</m></label>
+                                    <label anchor="(0,11.05)" alignment="w" offset="(-4,-6)"><m>\mathrm{Y}</m></label>
+                                    <label anchor="(0.52,0)" alignment="s"><m>x_1</m></label>
+                                    <label anchor="(1.44,0)" alignment="s"><m>x_2</m></label>
+                                    <label anchor="(2.18,0)" alignment="s"><m>x_3</m></label>
+                                    <label anchor="(4.34,0)" alignment="s"><m>x_4</m></label>
+                                    <label anchor="P1" alignment="w"><m>P_1</m></label>
+                                    <label anchor="P2" alignment="se"><m>P_2</m></label>
+                                    <label anchor="P3" alignment="nw"><m>P_3</m></label>
+                                    <label anchor="P4" alignment="se"><m>P_4</m></label>
+                                    <label anchor="(5.255,10.555)" alignment="ne"><m>\phi_1</m></label>
+                                    <label anchor="(5.355,9.2)" alignment="e"><m>f</m></label>
+                                    <label anchor="(5.625,7.505)" alignment="se"><m>\phi_2</m></label>
+                                </coordinates>
+                                <annotations>
+                                    <annotation ref="figure" text="Two increasing curves, phi one above and phi two below, and the graph of f, a staircase of straight segments running between them.">
+                                        <annotation ref="phi-one" text="The curve phi one, the upper and steeper, rising from P one through P three."/>
+                                        <annotation ref="phi-two" text="The curve phi two, the lower, rising through P two and P four."/>
+                                        <annotation ref="graph-f" text="The graph of f: from P one on phi one down to P two on phi two, up to P three on phi one, down to P four on phi two, then steeply upward."/>
+                                        <annotation ref="ordinate-one" text="A vertical line from x one on the axis up to P one."/>
+                                        <annotation ref="ordinate-two" text="A vertical line from x two on the axis up to P two."/>
+                                        <annotation ref="ordinate-three" text="A vertical line from x three on the axis up to P three."/>
+                                        <annotation ref="ordinate-four" text="A vertical line from x four on the axis up to P four."/>
+                                    </annotation>
+                                </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <p>

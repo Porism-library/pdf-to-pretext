@@ -19,6 +19,9 @@ it and checked against the page images, and the mathematics was read from the im
 - `transcription/manifest.md`: the judgments a scan of an old book asks for (articles
   with no titles, a relation sign with no Unicode character, alpha against italic a, a
   printer's broken letter kept as printed).
+- The figure was cropped from the scan (`assets/`) and then redrawn as a PreFigure
+  diagram, which is what the source holds; the generated diagram is in
+  `generated-assets/`, so the example builds without PreFigure installed.
 - `transcription/upstream-notes.md`: what this taught the skill, now in
   `references/scans.md`.
 
