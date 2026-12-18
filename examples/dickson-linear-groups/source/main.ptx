@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Leonard Eugene Dickson, Linear Groups, with an Exposition of the Galois Field Theory, -->
+<!-- Leipzig: Teubner, 1901.  Scan (from microfilm): University of California Libraries, Internet Archive   -->
+<!-- item lineargroupswith00dickrich.  Public domain in the US.                                             -->
+<!-- Test excerpt: First Part, Chapter I, articles 1 to 4 (printed pages 3 and 4).                          -->
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <macros>
+        </macros>
+    </docinfo>
+    <article xml:id="article-linear-groups-finite-fields">
+        <!-- Original: Chapter I. Definition and properties of finite fields -->
+        <title>Definition and Properties of Finite Fields</title>
+        <!-- Articles 1 to 4 have numbers and no titles; each is a section with an empty title. -->
+        <!-- Original: 1 -->
+        <xi:include href="sections/section-congruence.ptx"/>
+        <!-- Original: 2 -->
+        <xi:include href="sections/section-polygon-diagram.ptx"/>
+        <!-- Original: 3 -->
+        <xi:include href="sections/section-operations-on-classes.ptx"/>
+        <!-- Original: 4 -->
+        <xi:include href="sections/section-fermat.ptx"/>
+    </article>
+</pretext>

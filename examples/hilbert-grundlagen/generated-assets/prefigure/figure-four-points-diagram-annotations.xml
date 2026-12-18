@@ -1,0 +1,48 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="figure-four-points-diagram-figure" speech2="A straight line with the points A, B, C and D marked on it, from left to right.">
+      <grouped>figure-four-points-diagram-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>figure-four-points-diagram-tick-a</active>
+        <active>figure-four-points-diagram-tick-b</active>
+        <active>figure-four-points-diagram-tick-c</active>
+        <active>figure-four-points-diagram-tick-d</active>
+      </children>
+      <components>
+        <active>figure-four-points-diagram-tick-a</active>
+        <active>figure-four-points-diagram-tick-b</active>
+        <active>figure-four-points-diagram-tick-c</active>
+        <active>figure-four-points-diagram-tick-d</active>
+      </components>
+    </annotation>
+    <annotation id="figure-four-points-diagram-tick-a" speech2="The point A.">
+      <active>figure-four-points-diagram-tick-a</active>
+      <position>1</position>
+      <parents>
+        <grouped>figure-four-points-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-four-points-diagram-tick-b" speech2="The point B.">
+      <active>figure-four-points-diagram-tick-b</active>
+      <position>2</position>
+      <parents>
+        <grouped>figure-four-points-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-four-points-diagram-tick-c" speech2="The point C.">
+      <active>figure-four-points-diagram-tick-c</active>
+      <position>3</position>
+      <parents>
+        <grouped>figure-four-points-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-four-points-diagram-tick-d" speech2="The point D.">
+      <active>figure-four-points-diagram-tick-d</active>
+      <position>4</position>
+      <parents>
+        <grouped>figure-four-points-diagram-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: E. T. Whittaker and G. N. Watson, A Course of Modern Analysis, second edition,   -->
+<!-- Cambridge University Press, 1915.  Scan: University of Toronto (Gerstein), Internet Archive item   -->
+<!-- courseofmodernan00whituoft.  Public domain in the US.                                              -->
+<!-- Test excerpt: Chapter II, sections 2·1 to 2·2 (printed pages 11 and 12).                           -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <macros>
+        </macros>
+    </docinfo>
+    <article xml:id="article-modern-analysis-convergence">
+        <!-- Original: Chapter II. The theory of convergence -->
+        <title>The Theory of Convergence</title>
+        <!-- Original: 2·1 -->
+        <xi:include href="sections/section-limit-of-sequence.ptx"/>
+        <!-- Original: 2·2 -->
+        <xi:include href="sections/section-increasing-sequence.ptx"/>
+    </article>
+</pretext>

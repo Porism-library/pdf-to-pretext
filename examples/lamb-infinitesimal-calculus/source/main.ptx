@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Horace Lamb, An Elementary Course of Infinitesimal Calculus, Cambridge University  -->
+<!-- Press, 1902 (as dated by the scan's record).  Scan: Cornell University Library, Internet Archive     -->
+<!-- item cu31924031219375.  Public domain in the US.  Test excerpt: Chapter I, Art. 4 (pages 5 to 8).    -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <macros>
+        </macros>
+    </docinfo>
+    <article xml:id="article-infinitesimal-calculus-perimeter">
+        <!-- Original: Chapter I. Continuity (the chapter; the excerpt is its Art. 4) -->
+        <title>Continuity</title>
+        <!-- Original: Art. 4 -->
+        <xi:include href="sections/section-perimeter-of-circle.ptx"/>
+    </article>
+</pretext>

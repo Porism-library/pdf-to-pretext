@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-axiome-der-anordnung" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Die Axiomgruppe II: Axiome der Anordnung</title>
+    <p>
+        <!-- Original: the footnote hangs on the section heading, where PreTeXt allows none -->
+        Die Axiome dieser Gruppe<fn>Diese Axiome hat zuerst <em>M. Pasch</em> in seinen Vorlesungen über neuere Geometrie, Leipzig 1882, ausführlich untersucht. Insbesondere rührt das Axiom <xref ref="axiom-pasch" text="title"/> von <em>M. Pasch</em> her.</fn> definiren den Begriff <q>zwischen</q> und ermöglichen auf Grund dieses Begriffes die <em>Anordnung</em> der Punkte auf einer Geraden, in einer Ebene und im Raume.
+    </p>
+    <!-- Original: the run-in heads "Erklärung" and "Definition" are set in spaced type -->
+    <p>
+        <em>Erklärung.</em> Die Punkte einer Geraden stehen in gewissen Beziehungen zu einander, zu deren Beschreibung uns insbesondere das Wort <q><em>zwischen</em></q> dient.
+        <dl width="narrow">
+            <li xml:id="axiom-between-reversed">
+                <title>II 1</title>
+                <p>Wenn <m>A</m>, <m>B</m>, <m>C</m> Punkte einer Geraden sind, und <m>B</m> zwischen <m>A</m> und <m>C</m> liegt, so liegt <m>B</m> auch zwischen <m>C</m> und <m>A</m>.</p>
+                <!-- Original: Fig. 1, beside II 1 -->
+                <figure xml:id="figure-three-points">
+                <caption/>
+                <image width="55%">
+                    <shortdescription>Eine Gerade mit den Punkten A, B, C.</shortdescription>
+                    <description><p>Eine Gerade, auf der von links nach rechts die Punkte <m>A</m>, <m>B</m>, <m>C</m> markiert sind.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="figure-three-points-diagram">
+                    <diagram dimensions="(234,40)" margins="(2,2,2,2)">
+                        <coordinates bbox="(0,-0.5,14.64,2.0)">
+                            <line at="line" endpoints="((0,0),(14.64,0))" thickness="1.5"/>
+                            <line at="tick-a" endpoints="((2.095,-0.1),(2.095,0.1))" thickness="1.5"/><line at="tick-b" endpoints="((5.225,-0.1),(5.225,0.1))" thickness="1.5"/><line at="tick-c" endpoints="((10.36,-0.1),(10.36,0.1))" thickness="1.5"/>
+                            <label anchor="(2.095,0.15)" alignment="n"><m>A</m></label><label anchor="(5.225,0.15)" alignment="n"><m>B</m></label><label anchor="(10.36,0.15)" alignment="n"><m>C</m></label>
+                        </coordinates>
+                        <annotations>
+                            <annotation ref="figure" text="A straight line with the points A, B and C marked on it, from left to right.">
+                                <annotation ref="tick-a" text="The point A."/><annotation ref="tick-b" text="The point B."/><annotation ref="tick-c" text="The point C."/>
+                            </annotation>
+                        </annotations>
+                    </diagram>
+                </prefigure>
+                </image>
+            </figure>
+            </li>
+            <li xml:id="axiom-between-exists">
+                <title>II 2</title>
+                <p>Wenn <m>A</m> und <m>C</m> zwei Punkte einer Geraden sind, so giebt es stets wenigstens einen Punkt <m>B</m>, der zwischen <m>A</m> und <m>C</m> liegt und wenigstens einen Punkt <m>D</m>, so dass <m>C</m> zwischen <m>A</m> und <m>D</m> liegt.</p>
+                <!-- Original: Fig. 2, beside II 2 -->
+                <figure xml:id="figure-four-points">
+                <caption/>
+                <image width="60%">
+                    <shortdescription>Eine Gerade mit den Punkten A, B, C, D.</shortdescription>
+                    <description><p>Eine Gerade, auf der von links nach rechts die Punkte <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> markiert sind.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="figure-four-points-diagram">
+                    <diagram dimensions="(245,40)" margins="(2,2,2,2)">
+                        <coordinates bbox="(0,-0.5,15.33,2.0)">
+                            <line at="line" endpoints="((0,0),(15.33,0))" thickness="1.5"/>
+                            <line at="tick-a" endpoints="((2.7,-0.1),(2.7,0.1))" thickness="1.5"/><line at="tick-b" endpoints="((7.44,-0.1),(7.44,0.1))" thickness="1.5"/><line at="tick-c" endpoints="((9.505,-0.1),(9.505,0.1))" thickness="1.5"/><line at="tick-d" endpoints="((13.15,-0.1),(13.15,0.1))" thickness="1.5"/>
+                            <label anchor="(2.7,0.15)" alignment="n"><m>A</m></label><label anchor="(7.44,0.15)" alignment="n"><m>B</m></label><label anchor="(9.505,0.15)" alignment="n"><m>C</m></label><label anchor="(13.15,0.15)" alignment="n"><m>D</m></label>
+                        </coordinates>
+                        <annotations>
+                            <annotation ref="figure" text="A straight line with the points A, B, C and D marked on it, from left to right.">
+                                <annotation ref="tick-a" text="The point A."/><annotation ref="tick-b" text="The point B."/><annotation ref="tick-c" text="The point C."/><annotation ref="tick-d" text="The point D."/>
+                            </annotation>
+                        </annotations>
+                    </diagram>
+                </prefigure>
+                </image>
+            </figure>
+            </li>
+            <li xml:id="axiom-between-unique">
+                <title>II 3</title>
+                <p>Unter irgend drei Punkten einer Geraden giebt es stets einen und nur einen, der zwischen den beiden andern liegt.</p>
+            </li>
+            <li xml:id="axiom-four-points">
+                <title>II 4</title>
+                <p>Irgend vier Punkte <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> einer Geraden können stets so angeordnet werden, dass <m>B</m> zwischen <m>A</m> und <m>C</m> und auch zwischen <m>A</m> und <m>D</m> und ferner <m>C</m> zwischen <m>A</m> und <m>D</m> und auch zwischen <m>B</m> und <m>D</m> liegt.</p>
+            </li>
+        </dl>
+    </p>
+    <p>
+        <em>Definition.</em> Das System zweier Punkte <m>A</m> und <m>B</m>, die auf einer Geraden <m>a</m> liegen, nennen wir eine <em>Strecke</em> und bezeichnen dieselbe mit <m>AB</m> oder <m>BA</m>.
+        Die Punkte zwischen <m>A</m> und <m>B</m> heissen Punkte der Strecke <m>AB</m> oder auch <em>innerhalb</em> der Strecke <m>AB</m> gelegen; alle übrigen Punkte der Geraden <m>a</m> heissen <em>ausserhalb</em> der Strecke <m>AB</m> gelegen.
+        Die Punkte <m>A</m>, <m>B</m> heissen <em>Endpunkte</em> der Strecke <m>AB</m>.
+        <dl width="narrow">
+            <li xml:id="axiom-pasch">
+                <title>II 5</title>
+                <p>Es seien <m>A</m>, <m>B</m>, <m>C</m> drei nicht in gerader Linie gelegene Punkte und <m>a</m> eine Gerade in der Ebene <m>ABC</m>, die keinen der Punkte <m>A</m>, <m>B</m>, <m>C</m> trifft: wenn dann die Gerade <m>a</m> durch einen Punkt innerhalb der Strecke <m>AB</m> geht, so geht sie stets entweder durch einen Punkt der Strecke <m>BC</m> oder durch einen Punkt der Strecke <m>AC</m>.</p>
+                <!-- Original: Fig. 3, beside II 5 -->
+                <figure xml:id="figure-pasch">
+                <caption/>
+                <image width="40%">
+                    <shortdescription>Ein Dreieck ABC und eine Gerade a, die die Seiten AB und BC schneidet.</shortdescription>
+                    <description><p>Ein Dreieck <m>ABC</m>, <m>A</m> links, <m>B</m> rechts, <m>C</m> oben; eine Gerade <m>a</m> geht durch einen Punkt innerhalb der Strecke <m>AB</m> und durch einen Punkt der Strecke <m>BC</m>.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="figure-pasch-diagram">
+                    <diagram dimensions="(200,175)" margins="(14,6,14,6)">
+                        <definition>A=(0,0)</definition>
+                        <definition>B=(8.35,0)</definition>
+                        <definition>C=(5.9,4.0)</definition>
+                        <coordinates bbox="(-0.6,-3.0,9.0,5.8)">
+                            <polygon at="triangle" points="(A,B,C)" closed="yes" stroke="black" thickness="1.5"/>
+                            <line at="line-a" endpoints="((7.53,5.59),(4.37,-2.8))" thickness="1.5"/>
+                            <label anchor="A" alignment="w"><m>A</m></label>
+                            <label anchor="B" alignment="e"><m>B</m></label>
+                            <label anchor="C" alignment="n" offset="(0,4)"><m>C</m></label>
+                            <label anchor="(4.5,-2.3)" alignment="w"><m>a</m></label>
+                        </coordinates>
+                        <annotations>
+                            <annotation ref="figure" text="A triangle A B C, with A at the left, B at the right, and C above, nearer B; and a straight line a that crosses the side A B between A and B and the side B C between B and C, missing the side A C.">
+                                <annotation ref="triangle" text="The triangle A B C."/>
+                                <annotation ref="line-a" text="The line a, steep, crossing A B and B C."/>
+                            </annotation>
+                        </annotations>
+                    </diagram>
+                </prefigure>
+                </image>
+            </figure>
+            </li>
+        </dl>
+    </p>
+    <p>
+        Die Axiome <xref first="axiom-between-reversed" last="axiom-four-points" text="title"/> enthalten nur Aussagen über die Punkte auf einer Geraden und mögen daher die <em>linearen Axiome der Gruppe</em> II heissen; das Axiom <xref ref="axiom-pasch" text="title"/> enthält eine Aussage über die Elemente der ebenen Geometrie und heisse daher das <em>ebene Axiom der Gruppe</em> II.
+    </p>
+</section>

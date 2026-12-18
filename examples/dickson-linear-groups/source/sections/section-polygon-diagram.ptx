@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-polygon-diagram">
+    <title/>
+    <p>
+        An instructive diagram is furnished by the regular polygon of <m>p</m> sides inscribed in a circle.
+        Denote the vertices taken in positive order (counter-clockwise) by <m>C_0</m>, <m>C_1</m>, <m>\ldots</m>, <m>C_{p-1}</m>.
+        Regarding <m>C_0</m> to be the origin, we take as the plot of any given integer <m>\pm m</m> that vertex which is obtained by counting off from the origin <m>m</m> of the divisions on the circle in the positive or the negative direction according to the sign of <m>\pm m</m>.
+        All integers of the form <m>lp + r</m> (<m>l = 0, \pm 1, \pm 2, \ldots</m>) are evidently plotted by the one point <m>C_r</m>, so that congruent integers give rise to the same point.
+        The <m>p</m> classes of residues modulo <m>p</m> are represented unambiguously by the <m>p</m> vertices of the polygon.
+    </p>
+</section>

@@ -21,11 +21,22 @@ and how far to trust them; the passes are the same.
   (`pdftool.py fonts` shows only the OCR's own invisible font), so symbols that look alike
   are settled by zooming, at 600 dpi when 300 is not enough, and by comparing the glyph
   with a known one on the same page.
+- **How good, in numbers.**  On five books of 1899 to 1915 (English, one German, one
+  scanned from microfilm), Tesseract got wrong between none and 1 in 100 words of
+  English prose, and 3 in 100 of German, where most errors were labels ("II" as "Il",
+  "§ 3" as "88").  Words that the OCR splits at a line break or a page turn are joined by
+  hand.
+- **Other languages.**  `new-transcription.sh ... --lang deu` (Tesseract's names: deu,
+  fra, ita, lat, and `eng+deu` for a mixture).  The language data is a package of its own
+  (`tesseract-ocr-deu` and so on); `check-setup.sh` lists what is installed.
 - **A confidence for every word.**  `transcription/original-ocr-report.md` gives each
   page's mean confidence and lists every word below 60 with its box, in the pixels of the
   150-dpi page images, ready for `pdftool.py zoom`.  Most entries are mathematics and need
   nothing.  A page whose mean confidence is far below its neighbours' is a bad scan of
-  that page, or a page in another language, and is read with special care.
+  that page, or a page in another language, and is read with special care.  But the
+  report cannot catch a misreading made consistently: on one page of Hilbert's
+  Grundlagen, Tesseract read every c as e ("Streeke") at high confidence.  Reading the
+  prose against the image is the check; the report only says where to look first.
 
 The scan itself is kept as `transcription/scan.pdf`; `original.pdf` is the same pages with
 the new text layer.  A text layer that came with the scan (a library's, a digitizer's) is
@@ -50,6 +61,18 @@ wrong.  Tell a damaged letter from an OCR error by the image, never by the sense
 - An old book numbers its articles (1, 2, 3, ...) with no titles and cites them as "§ 2".
   An article is a division with an empty title (`<title/>`), which validates and prints
   the number alone; the citation is an `xref`.
+- Old signs with a modern equivalent of the same meaning are set in the modern form and
+  the difference recorded: =|= (not equal, with a vertical stroke) is `\neq`.
+- Run-in heads ("Example. —", "Corollary. —", "Fermat's Theorem. —") become the matching
+  block, titled with the name when there is one.  When no "Proof" is printed, the argument
+  is plain paragraphs after the block, not a `proof`, which would add the word.  Spaced
+  run-in heads that are not a block's name ("Erklärung") stay words of the paragraph.
+- A footnote on a heading: PreTeXt allows none in a `title`.  Hang it on the first words
+  of the division and record the move.
+- Text between a division's heading and its first subdivision (2·1 before 2·11) goes in
+  an `introduction`.
+- Labels the text cites, such as axioms "II 1" to "II 5", are a narrow `dl` titled with
+  the labels and cited with `xref text="title"`; a range is `xref first= last=`.
 - Notation of the time may have no Unicode character and no LaTeX command (a relation
   sign with a bar added, a symbol of the author's own).  Build it in a macro from what
   MathJax and LaTeX share, verify it in the build, and record the difference.
@@ -74,12 +97,28 @@ PreFigure diagrams are generated before the builds with
 `pretext -c prefigure -f svg` and `-f pdf` (`-p` the publication file, `-d
 generated-assets/prefigure`); the PDF format needs `rsvg-convert`.
 
+When the text says how a figure is constructed (points on a circle, tangents at them, a
+point dividing a segment), recover the construction's few parameters from the
+measurements, check the residuals, and draw the construction exactly: a circle fitted to
+four vertices of Lamb's inscribed polygon missed them by a pixel, and the tangents
+computed from it fell on the drawn ones.  Where the drawing departs from the
+construction (further points that are not the arcs' midpoints), keep the drawing.
+Labels are math (`<m>A</m>`); `\mathsf{}` when the original's capitals are sans serif.
+Keep a diagram's `dimensions` near its printed size in points, or its labels come out
+too small for the lines.
+
 ## Comparing with the original
 
 `compare.py` reads the original's text layer, which on a scan is the OCR's.  Its
 similarity is therefore a floor: every formula is counted as absent, and its list of
 lost symbols is the OCR's guesses at mathematics.  Account for them as such in the
 notes, and rely on reading the pages side by side.
+
+## Excerpts
+
+A scan's page numbers are not the book's.  Find the excerpt's pages on a contact sheet of
+page images, and check its first and last page before laying out the project: a division
+that runs onto the next page is easy to cut short.
 
 ## Books
 

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="figure-polygons-diagram-figure" viewBox="0 0 268 248" style="aspect-ratio: 268 / 248;">
+  <defs>
+    <clipPath id="figure-polygons-diagram-__clipPath-0">
+      <rect x="4.0" y="4.0" width="260.0" height="240.0"/>
+    </clipPath>
+    <clipPath id="figure-polygons-diagram-__clipPath-1">
+      <rect x="4.0" y="4.0" width="260.0" height="240.0"/>
+    </clipPath>
+  </defs>
+  <path id="figure-polygons-diagram-circle" d="M 195.5 135.5 L 195.3 130.1 L 194.8 124.7 L 194.0 119.4 L 192.9 114.1 L 191.4 108.9 L 189.7 103.8 L 187.6 98.9 L 185.2 94.0 L 182.6 89.4 L 179.6 84.9 L 176.4 80.6 L 173.0 76.6 L 169.3 72.8 L 165.4 69.2 L 161.3 65.9 L 156.9 62.8 L 152.4 60.1 L 147.8 57.6 L 143.0 55.5 L 138.1 53.7 L 133.1 52.1 L 128.0 51.0 L 122.8 50.1 L 117.7 49.6 L 112.4 49.4 L 107.2 49.6 L 102.0 50.1 L 96.9 51.0 L 91.8 52.1 L 86.8 53.7 L 81.9 55.5 L 77.1 57.6 L 72.4 60.1 L 67.9 62.8 L 63.6 65.9 L 59.5 69.2 L 55.6 72.8 L 51.9 76.6 L 48.4 80.6 L 45.2 84.9 L 42.3 89.4 L 39.7 94.0 L 37.3 98.9 L 35.2 103.8 L 33.4 108.9 L 32.0 114.1 L 30.9 119.4 L 30.0 124.7 L 29.5 130.1 L 29.4 135.5 L 29.5 140.9 L 30.0 146.3 L 30.9 151.6 L 32.0 156.9 L 33.4 162.1 L 35.2 167.2 L 37.3 172.1 L 39.7 176.9 L 42.3 181.6 L 45.2 186.1 L 48.4 190.3 L 51.9 194.4 L 55.6 198.2 L 59.5 201.8 L 63.6 205.1 L 67.9 208.1 L 72.4 210.9 L 77.1 213.3 L 81.9 215.5 L 86.8 217.3 L 91.8 218.8 L 96.9 220.0 L 102.0 220.9 L 107.2 221.4 L 112.4 221.5 L 117.7 221.4 L 122.8 220.9 L 128.0 220.0 L 133.1 218.8 L 138.1 217.3 L 143.0 215.5 L 147.8 213.3 L 152.4 210.9 L 156.9 208.1 L 161.3 205.1 L 165.4 201.8 L 169.3 198.2 L 173.0 194.4 L 176.4 190.3 L 179.6 186.1 L 182.6 181.6 L 185.2 176.9 L 187.6 172.1 L 189.7 167.2 L 191.4 162.1 L 192.9 156.9 L 194.0 151.6 L 194.8 146.3 L 195.3 140.9 L 195.5 135.5 Z" stroke="black" stroke-width="1" fill="none"/>
+  <path id="figure-polygons-diagram-inscribed-four" d="M 49.1 79.8 L 171.8 75.3 L 142.5 215.7 L 44.5 185.0 Z" stroke="black" stroke-width="2.5" fill="none" clip-path="url(#figure-polygons-diagram-__clipPath-1)"/>
+  <path id="figure-polygons-diagram-circumscribed-four" d="M 108.1 7.9 L 259.7 168.5 L 81.9 240.1 L 7.5 130.5 Z" stroke="black" stroke-width="2.5" fill="none" clip-path="url(#figure-polygons-diagram-__clipPath-1)"/>
+  <path id="figure-polygons-diagram-inscribed-eight" d="M 49.1 79.8 L 94.6 51.5 L 171.8 75.3 L 193.8 152.8 L 142.5 215.7 L 97.2 220.1 L 44.5 185.0 L 29.4 137.6 Z" stroke="black" stroke-width="1" fill="none" clip-path="url(#figure-polygons-diagram-__clipPath-1)"/>
+  <line id="figure-polygons-diagram-tangent-1" x1="67.3" y1="57.7" x2="139.6" y2="41.2" stroke="black" stroke-width="1" fill="none"/>
+  <line id="figure-polygons-diagram-tangent-2" x1="202.7" y1="108.0" x2="184.7" y2="198.7" stroke="black" stroke-width="1" fill="none"/>
+  <line id="figure-polygons-diagram-tangent-3" x1="120.4" y1="224.6" x2="63.9" y2="213.6" stroke="black" stroke-width="1" fill="none"/>
+  <line id="figure-polygons-diagram-tangent-4" x1="30.0" y1="163.7" x2="28.6" y2="104.8" stroke="black" stroke-width="1" fill="none"/>
+</svg>

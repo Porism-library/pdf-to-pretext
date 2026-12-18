@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-fermat">
+    <title/>
+    <!-- Original: "Fermat's Theorem. —", run in at the start of article 4, unnumbered -->
+    <theorem xml:id="theorem-fermat">
+        <title>Fermat's Theorem</title>
+        <statement>
+            <p>If an integer <m>a</m> be not divisible by a prime number <m>p</m>, then <m>a^{p-1} \equiv 1 \pmod{p}</m>.</p>
+        </statement>
+        
+    </theorem>
+    <!-- Original: the argument follows unlabelled; no "Proof" is printed -->
+    <p>
+        Since the integers <m>a</m>, <m>2a</m>, <m>3a</m>, <m>\ldots</m>, <m>(p - 1)a</m> are all distinct modulo <m>p</m>, their residues must be identical, apart from their order, with the integers <m>1</m>, <m>2</m>, <m>3</m>, <m>\ldots</m>, <m>p - 1</m>.
+    </p>
+    <p>
+        Forming the product of the integers in each set, we have
+        <md>a^{p-1} \cdot 1 \cdot 2 \cdot 3 \ldots (p - 1) \equiv 1 \cdot 2 \cdot 3 \ldots (p - 1) \pmod{p}.</md>
+    </p>
+        
+    <!-- Original: "Corollary. —", unnumbered -->
+    <corollary xml:id="corollary-unique-solution">
+        <statement>
+            <p>If <m>a</m> be not divisible by the prime number <m>p</m>, there exists an unique solution of the congruence <m>ax \equiv b \pmod{p}</m>.</p>
+        </statement>
+        
+    </corollary>
+    <!-- Original: the argument follows unlabelled; no "Proof" is printed -->
+    <p>
+        Applying the theorem just proven, the solution is evidently
+        <md>x \equiv a^{p-2} b \pmod{p}.</md>
+    </p>
+        
+</section>

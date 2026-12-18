@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="figure-tangents-diagram-figure" width="410" height="268" viewBox="0 0 410 268">
+  <defs>
+    <clipPath id="figure-tangents-diagram-__clipPath-0">
+      <rect x="16.0" y="14.0" width="380.0" height="240.0"/>
+    </clipPath>
+    <clipPath id="figure-tangents-diagram-__clipPath-1">
+      <rect x="16.0" y="14.0" width="380.0" height="240.0"/>
+    </clipPath>
+  </defs>
+  <line id="figure-tangents-diagram-radius-p" x1="24.3" y1="134.0" x2="339.7" y2="18.1" stroke="black" stroke-width="1.5" fill="none"/>
+  <line id="figure-tangents-diagram-radius-q" x1="24.3" y1="134.0" x2="339.7" y2="249.9" stroke="black" stroke-width="1.5" fill="none"/>
+  <line id="figure-tangents-diagram-line-ot" x1="24.3" y1="134.0" x2="383.1" y2="134.0" stroke="black" stroke-width="1" fill="none"/>
+  <line id="figure-tangents-diagram-chord-pq" x1="339.7" y1="18.1" x2="339.7" y2="249.9" stroke="black" stroke-width="2" fill="none"/>
+  <path id="figure-tangents-diagram-tangents" d="M 339.7 18.1 L 383.1 134.0 L 339.7 249.9" stroke="black" stroke-width="2" fill="none" clip-path="url(#figure-tangents-diagram-__clipPath-1)"/>
+  <path id="figure-tangents-diagram-arc-paq" d="M 339.8 249.9 L 340.6 247.7 L 341.4 245.4 L 342.2 243.2 L 342.9 241.0 L 343.7 238.7 L 344.5 236.5 L 345.2 234.2 L 345.9 232.0 L 346.6 229.7 L 347.3 227.4 L 347.9 225.2 L 348.6 222.9 L 349.2 220.6 L 349.8 218.3 L 350.4 216.0 L 351.0 213.7 L 351.6 211.4 L 352.1 209.1 L 352.6 206.8 L 353.1 204.5 L 353.6 202.2 L 354.1 199.9 L 354.6 197.5 L 355.0 195.2 L 355.5 192.9 L 355.9 190.5 L 356.3 188.2 L 356.7 185.9 L 357.0 183.5 L 357.4 181.2 L 357.7 178.8 L 358.0 176.5 L 358.3 174.1 L 358.6 171.8 L 358.8 169.4 L 359.1 167.1 L 359.3 164.7 L 359.5 162.4 L 359.7 160.0 L 359.9 157.7 L 360.1 155.3 L 360.2 152.9 L 360.3 150.6 L 360.4 148.2 L 360.5 145.8 L 360.6 143.5 L 360.7 141.1 L 360.7 138.7 L 360.7 136.4 L 360.8 134.0 L 360.7 131.6 L 360.7 129.3 L 360.7 126.9 L 360.6 124.5 L 360.5 122.2 L 360.4 119.8 L 360.3 117.4 L 360.2 115.1 L 360.1 112.7 L 359.9 110.3 L 359.7 108.0 L 359.5 105.6 L 359.3 103.3 L 359.1 100.9 L 358.8 98.6 L 358.6 96.2 L 358.3 93.9 L 358.0 91.5 L 357.7 89.2 L 357.4 86.8 L 357.0 84.5 L 356.7 82.1 L 356.3 79.8 L 355.9 77.5 L 355.5 75.1 L 355.0 72.8 L 354.6 70.5 L 354.1 68.1 L 353.6 65.8 L 353.1 63.5 L 352.6 61.2 L 352.1 58.9 L 351.6 56.6 L 351.0 54.3 L 350.4 52.0 L 349.8 49.7 L 349.2 47.4 L 348.6 45.1 L 347.9 42.8 L 347.3 40.6 L 346.6 38.3 L 345.9 36.0 L 345.2 33.8 L 344.5 31.5 L 343.7 29.3 L 342.9 27.0 L 342.2 24.8 L 341.4 22.6 L 340.6 20.3 L 339.8 18.1" stroke="black" stroke-width="1" fill="none"/>
+  <g id="figure-tangents-diagram-__label-0" transform="translate(17.3,134.0) translate(-13.3,-6.7)">
+    <g id="figure-tangents-diagram-__g-0">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.320px" height="13.360px" role="img" focusable="false" viewBox="0 -716 736 738" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-tangents-diagram-MJX-2-NCM-SS-1D5AE" d="M367-22C460-22 536 17 596 95C651 166 679 250 679 345C679 405 675 448 667 474C656 514 629 559 587 608C525 680 452 716 368 716C275 716 199 676 139 597C84 524 56 440 56 345C56 250 84 167 139 95C199 17 275-22 367-22M367 645C436 645 490 613 531 550C566 495 583 432 583 360C583 285 566 217 533 158C493 86 438 50 368 50C297 50 242 86 202 157C169 216 152 284 152 360C152 432 169 495 204 550C245 613 299 645 367 645Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="TeXAtom" data-mjx-texclass="ORD">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="sans-serif" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\mathsf{O};texclass:ORD" data-semantic-speech="sans serif upper O">
+                <use data-c="1D5AE" xlink:href="#figure-tangents-diagram-MJX-2-NCM-SS-1D5AE"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-tangents-diagram-__label-1" transform="translate(339.7,14.1) translate(-5.8,-12.6)">
+    <g id="figure-tangents-diagram-__g-1">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="11.568px" height="12.560px" role="img" focusable="false" viewBox="0 -694 639 694" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-tangents-diagram-MJX-3-NCM-SS-1D5AF" d="M352 286C412 286 465 305 510 342C558 381 582 431 582 490C582 551 557 601 507 640C461 676 407 694 345 694L96 694L96 0L191 0L191 286M494 490C494 401 416 351 323 351L188 351L188 631L323 631C418 631 494 581 494 490Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="TeXAtom" data-mjx-texclass="ORD">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="sans-serif" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\mathsf{P};texclass:ORD" data-semantic-speech="sans serif upper P">
+                <use data-c="1D5AF" xlink:href="#figure-tangents-diagram-MJX-3-NCM-SS-1D5AF"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-tangents-diagram-__label-2" transform="translate(339.7,253.9) translate(-6.7,-0.0)">
+    <g id="figure-tangents-diagram-__g-2">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -2.264px" width="13.320px" height="15.224px" role="img" focusable="false" viewBox="0 -716 736 841" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-tangents-diagram-MJX-4-NCM-SS-1D5B0" d="M536 35C631 112 679 215 679 345C679 440 651 523 596 596C536 676 460 716 368 716C275 716 199 676 139 597C84 524 56 440 56 345C56 250 84 166 139 94C199 16 275-23 367-23C400-23 431-17 460-6L545-125L656-125M367 645C437 645 493 611 534 543C569 486 586 420 586 345C586 240 554 157 490 97L413 199L316 199L417 55C405 50 389 48 368 48C298 48 242 81 201 148C166 205 149 270 149 345C149 418 166 484 201 542C242 611 298 645 367 645Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="TeXAtom" data-mjx-texclass="ORD">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="sans-serif" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\mathsf{Q};texclass:ORD" data-semantic-speech="sans serif upper Q">
+                <use data-c="1D5B0" xlink:href="#figure-tangents-diagram-MJX-4-NCM-SS-1D5B0"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-tangents-diagram-__label-3" transform="translate(390.1,134.0) translate(0.0,-6.2)">
+    <g id="figure-tangents-diagram-__g-3">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="12.328px" height="12.456px" role="img" focusable="false" viewBox="0 -688 681 688" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-tangents-diagram-MJX-5-NCM-SS-1D5B3" d="M644 616L644 688L36 688L36 616L190 616C198 617 204 617 208 617L293 617L293 0L388 0L388 617L472 617C476 617 482 617 490 616Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="TeXAtom" data-mjx-texclass="ORD">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="sans-serif" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\mathsf{T};texclass:ORD" data-semantic-speech="sans serif upper T">
+                <use data-c="1D5B3" xlink:href="#figure-tangents-diagram-MJX-5-NCM-SS-1D5B3"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-tangents-diagram-__label-4" transform="translate(333.7,142.0) translate(-12.8,-0.0)">
+    <g id="figure-tangents-diagram-__g-4">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="12.816px" height="12.560px" role="img" focusable="false" viewBox="0 -694 708 694" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-tangents-diagram-MJX-6-NCM-SS-1D5AD" d="M526 89L224 694L96 694L96 0L181 0L181 605L483 0L611 0L611 694L526 694Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="TeXAtom" data-mjx-texclass="ORD">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="sans-serif" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\mathsf{N};texclass:ORD" data-semantic-speech="sans serif upper N">
+                <use data-c="1D5AD" xlink:href="#figure-tangents-diagram-MJX-6-NCM-SS-1D5AD"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-tangents-diagram-__label-5" transform="translate(354.8,142.0) translate(-12.1,-0.0)">
+    <g id="figure-tangents-diagram-__g-5">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="12.072px" height="12.560px" role="img" focusable="false" viewBox="0 -694 667 694" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-tangents-diagram-MJX-7-NCM-SS-1D5A0" d="M540 0L640 0L379 694L287 694L26 0L108 0L184 202L465 202M324 603C329 584 339 554 353 514L441 265L207 265L270 439C299 522 317 576 324 603Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="TeXAtom" data-mjx-texclass="ORD">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="sans-serif" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\mathsf{A};texclass:ORD" data-semantic-speech="sans serif upper A">
+                <use data-c="1D5A0" xlink:href="#figure-tangents-diagram-MJX-7-NCM-SS-1D5A0"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+</svg>

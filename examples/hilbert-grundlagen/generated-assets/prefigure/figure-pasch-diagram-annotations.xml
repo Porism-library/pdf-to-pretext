@@ -1,0 +1,30 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="figure-pasch-diagram-figure" speech2="A triangle A B C, with A at the left, B at the right, and C above, nearer B; and a straight line a that crosses the side A B between A and B and the side B C between B and C, missing the side A C.">
+      <grouped>figure-pasch-diagram-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>figure-pasch-diagram-triangle</active>
+        <active>figure-pasch-diagram-line-a</active>
+      </children>
+      <components>
+        <active>figure-pasch-diagram-triangle</active>
+        <active>figure-pasch-diagram-line-a</active>
+      </components>
+    </annotation>
+    <annotation id="figure-pasch-diagram-triangle" speech2="The triangle A B C.">
+      <active>figure-pasch-diagram-triangle</active>
+      <position>1</position>
+      <parents>
+        <grouped>figure-pasch-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-pasch-diagram-line-a" speech2="The line a, steep, crossing A B and B C.">
+      <active>figure-pasch-diagram-line-a</active>
+      <position>2</position>
+      <parents>
+        <grouped>figure-pasch-diagram-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-operations-on-classes">
+    <title/>
+    <p>
+        From the numerical identities
+        <md>
+            <mrow>(lp + r) \pm (tp + s) \amp = (l \pm t)p + (r \pm s),</mrow>
+            <mrow>(lp + r)(tp + s) \amp = (ltp + ls + rt)p + rs,</mrow>
+        </md>
+        we obtain the following formulae for the addition, subtraction and multiplication of classes of residues:
+        <md>C_r \pm C_s = C_{r \pm s}, \quad C_r \cdot C_s = C_{rs}.</md>
+    </p>
+    <!-- Original: "C_s =|= C_0", the older form of the sign for "not equal", set as \neq -->
+    <p>
+        If two given classes <m>C_r</m> and <m>C_s</m>, <m>C_s \neq C_0</m>, lead uniquely to a third class <m>C_x</m> such that <m>C_r = C_s C_x</m>, then <m>C_x</m> is said to be the quotient of <m>C_r</m> by <m>C_s</m> and the following notation employed
+        <md>C_x = C_r / C_s.</md>
+        The condition for the quotient is evidently identical with the condition that there exist a solution <m>x</m> of the equation
+        <!-- Original: 1) -->
+        <md><mrow xml:id="equation-quotient-condition" number="yes">r = sx + mp.</mrow></md>
+    </p>
+    <p>
+        In order that a solution <m>x</m> shall exist for <m>r</m> and <m>s</m> arbitrary integers such that <m>s</m> is not divisible by <m>p</m>, it is necessary and sufficient that <m>p</m> be a prime number.
+        To prove the condition necessary, let <m>p = p_1 p_2</m>, where <m>p_1 \gt 1</m>, <m>p_2 \gt 1</m>.
+        Then <xref ref="equation-quotient-condition"/> can not always be satisfied; for example, when <m>s = p_1</m> and <m>r</m> is not divisible by <m>p_1</m>.
+        The condition that <m>p</m> be a prime is, moreover, a sufficient one by the corollary of <xref ref="section-fermat"/>.
+        Hence the division of classes of residues, the divisor being other than the class <m>C_0</m>, is <em>always</em> possible if, and only if, the modulus <m>p</m> be a prime number.
+    </p>
+    <p>
+        In particular, these remarks show that the classes of residues with respect to a prime modulus may be combined by the rational operations of algebra and that each result is itself one of the classes of residues.
+        For example, let <m>p = 3</m>.
+        Then
+        <md>C_1 + C_2 = C_0,\ C_2 + C_2 = C_1,\ C_2 \cdot C_2 = C_1,\ C_2/C_1 = C_2,\ C_2/C_2 = C_1,\ C_1/C_2 = C_2.</md>
+    </p>
+</section>
