@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-bounded-ratios" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title/>
+    <p>
+        If a positive constant <m>\delta</m> can be found such that <m>f \gt \delta\phi</m> for all sufficiently large values of <m>x</m>, we shall write
+        <md>f \succcurlyeq \phi;</md>
+        and if a positive constant <m>\Delta</m> can be found such that <m>f \lt \Delta\phi</m> for all sufficiently large values of <m>x</m>, we shall write
+        <md>f \preccurlyeq \phi.</md>
+        If <m>f \succcurlyeq \phi</m> and <m>f \preccurlyeq \phi</m>, then <m>f \asymp \phi</m>.
+    </p>
+    <p>
+        It is however important to observe (i) that <m>f \succcurlyeq \phi</m> is not logically equivalent to the negation of <m>f \prec \phi</m><fn>The relations <m>f \succcurlyeq \phi</m>, <m>f \prec \phi</m> are mutually exclusive but not exhaustive: <m>f \succcurlyeq \phi</m> implies the negation of <m>f \prec \phi</m>, but the converse is not true.</fn> and (ii) that it is not logically equivalent to the alternative <q><m>f \succ \phi</m> <em>or</em> <m>f \asymp \phi</m>.</q>
+        Thus, in the example discussed at the end of <xref ref="section-rate-of-increase"/>, <m>\phi_1 \succcurlyeq f \succcurlyeq \phi_2</m>, but no one of the relations <m>\phi_1 \succ f</m>, etc. holds.
+        If however we know that one of the relations <m>f \succ \phi</m>, <m>f \asymp \phi</m>, <m>f \prec \phi</m> <em>must</em> hold, then these various assertions <em>are</em> logically equivalent.
+    </p>
+    <p>
+        The reader will be able to prove without difficulty that the symbols <m>\succ</m>, <m>\asymp</m>, <m>\prec</m> satisfy the following theorems.
+        <md>
+            <mrow>&amp;\text{If } f \succ \phi,\ \phi \succcurlyeq \psi,\ \text{then } f \succ \psi.</mrow>
+            <mrow>&amp;\text{If } f \succcurlyeq \phi,\ \phi \succ \psi,\ \text{then } f \succ \psi.</mrow>
+            <mrow>&amp;\text{If } f \succcurlyeq \phi,\ \phi \succcurlyeq \psi,\ \text{then } f \succcurlyeq \psi.</mrow>
+            <mrow>&amp;\text{If } f \asymp \phi,\ \phi \asymp \psi,\ \text{then } f \asymp \psi.</mrow>
+            <mrow>&amp;\text{If } f \succcurlyeq \phi,\ \text{then } f + \phi \asymp f.</mrow>
+            <mrow>&amp;\text{If } f \succ \phi,\ \text{then } f - \phi \asymp f.</mrow>
+            <mrow>&amp;\text{If } f \succ \phi,\ f_1 \succ \phi_1,\ \text{then } f + f_1 \succ \phi + \phi_1.</mrow>
+            <mrow>&amp;\text{If } f \succ \phi,\ f_1 \asymp \phi_1,\ \text{then } f + f_1 \succcurlyeq \phi + \phi_1.</mrow>
+            <mrow>&amp;\text{If } f \asymp \phi,\ f_1 \asymp \phi_1,\ \text{then } f + f_1 \asymp \phi + \phi_1.</mrow>
+            <mrow>&amp;\text{If } f \succ \phi,\ f_1 \succcurlyeq \phi_1,\ \text{then } f f_1 \succ \phi \phi_1.</mrow>
+            <mrow>&amp;\text{If } f \asymp \phi,\ f_1 \asymp \phi_1,\ \text{then } f f_1 \asymp \phi \phi_1.</mrow>
+        </md>
+        Many other obvious results of the same character might be stated, but these seem the most important.
+        The reader will find it instructive to state for himself a series of similar theorems involving also the symbols <m>\asympeq</m> and <m>\sim</m>.
+    </p>
+</section>

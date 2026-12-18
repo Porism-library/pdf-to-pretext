@@ -58,13 +58,22 @@ for module in numpy scipy PIL; do
     fi
 done
 
+echo "For scanned documents (OCR):"
+if have tesseract; then
+    ok "tesseract $(tesseract --version 2>/dev/null | head -1 | cut -d' ' -f2), languages: $(tesseract --list-langs 2>/dev/null | tail -n +2 | grep -v osd | tr '\n' ' ')"
+else
+    note "tesseract" "needed only for a scan with no text layer of its own"
+    package tesseract-ocr tesseract tesseract
+fi
+
 echo "Network: api.crossref.org and api.datacite.org for looking up DOIs; PreTeXt's HTML"
 echo "build downloads some of its static files."
 
 if [ -n "$packages" ]; then
     echo
-    echo "A TeX distribution is a program for the whole machine and cannot be installed from"
-    echo "here.  The person whose machine this is can install it with one command:"
+    echo "A TeX distribution, and Tesseract for scans, are programs for the whole machine and"
+    echo "cannot be installed from here.  The person whose machine this is can install what is"
+    echo "missing with one command:"
     if have apt-get; then echo "    sudo apt-get install$packages"
     elif have dnf; then echo "    sudo dnf install$packages"
     elif have brew; then echo "    brew install$packages"

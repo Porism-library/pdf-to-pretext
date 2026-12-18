@@ -22,7 +22,11 @@
         validation/               scripts/validate.sh <directory>   (the report, and the
                                   assembled source that count-items.py reads)
     transcription/
-        original.pdf              the document being transcribed
+        original.pdf              the document being transcribed (for a scan: the scan
+                                  with a text layer made by scripts/ocr.py)
+        scan.pdf                  a scan, as it was given (scans only)
+        original-ocr-report.md    each page's OCR confidence, and the doubtful words
+        original-ocr.tsv          every word the OCR read, its confidence and its box
         original.txt              its text layer, layout kept
         pages/                    page-01.png, page-02.png, ... at 150 dpi
         manifest.md               pass 1

@@ -16,6 +16,22 @@ A local server was serving the third demonstration at `http://127.0.0.1:8020/` f
 that directory); it does not survive a restart, and the explorable diagrams need a server,
 not a `file:` URL.
 
+
+## 2026-12-18: scans (on Zach's fork, branch `ocr-for-scans`)
+
+A first OCR front end, for scans of public-domain books and papers.  `scripts/ocr.py`
+(Tesseract, page by page, the scan's pictures kept untouched, any earlier text layer
+replaced, a per-word confidence report in the units of `pdftool.py zoom`) is run by
+`new-transcription.sh` whenever `ocr.py check` finds a scan.  `check-setup.sh` reports
+Tesseract; `references/scans.md` says what OCR can be trusted with and what a scan of an
+old book asks for; `tests/run.sh` has a check that needs no network.  Tested on
+G. H. Hardy, Orders of Infinity (1910), Cornell's scan: the whole 84 pages read in 29 s,
+and Chapter I articles 1 to 3 transcribed as `examples/hardy-orders-of-infinity`.  Not yet
+run here: the full `tests/run.sh`, and every HTML build, since the machine it was made on
+could not reach runestone.academy.  Open questions: a book mode (a chapter is an article
+for now), and whether Tesseract's reading of italics and small capitals should be helped
+(a second language model, or a pass that rereads low-confidence words at higher dpi).
+
 ## What exists
 
 - `CLAUDE.md` — the rules and every decision Rob made on 2026-09-03; read it first.

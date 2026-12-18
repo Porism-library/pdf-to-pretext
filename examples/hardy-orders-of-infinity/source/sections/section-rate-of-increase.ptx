@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-rate-of-increase" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title/>
+    <p>
+        The notion of the <q>order</q> or the <q>rate of increase</q> of a function is essentially a relative one.
+        If we wish to say that <q>the rate of increase of <m>f(x)</m> is so and so</q> all we can say is that it is greater than, equal to, or less than that of some other function <m>\phi(x)</m>.
+    </p>
+    <p>
+        Let us suppose that <m>f</m> and <m>\phi</m> are two functions of the continuous variable <m>x</m>, defined for all values of <m>x</m> greater than a given value <m>x_0</m>.
+        Let us suppose further that <m>f</m> and <m>\phi</m> are positive, continuous, and steadily increasing functions which tend to infinity with <m>x</m>; and let us consider the ratio <m>f/\phi</m>.
+        We must distinguish four cases:
+        <ol marker="(i)">
+            <li>
+                <p>
+                    If <m>f/\phi \to \infty</m> with <m>x</m>, we shall say that the rate of increase, or simply the <em>increase</em>, of <m>f</m> is greater than that of <m>\phi</m>, and shall write
+                    <md>f \succ \phi.</md>
+                </p>
+            </li>
+            <li>
+                <p>
+                    If <m>f/\phi \to 0</m>, we shall say that the increase of <m>f</m> is less than that of <m>\phi</m>, and write
+                    <md>f \prec \phi.</md>
+                </p>
+            </li>
+            <li>
+                <p>
+                    If <m>f/\phi</m> remains, for all values of <m>x</m> however large, between two fixed positive numbers <m>\delta</m>, <m>\Delta</m>, so that <m>0 \lt \delta \lt f/\phi \lt \Delta</m>, we shall say that the increase of <m>f</m> is equal to that of <m>\phi</m>, and write
+                    <md>f \asymp \phi.</md>
+                </p>
+                <p>
+                    It may happen, in this case, that <m>f/\phi</m> actually tends to a definite limit.
+                    If this is so, we shall write
+                    <md>f \asympeq \phi.</md>
+                </p>
+                <p>
+                    Finally, if this limit is <em>unity</em>, we shall write
+                    <md>f \sim \phi.</md>
+                </p>
+                <p>
+                    When we can compare the increase of <m>f</m> with that of some standard function <m>\phi</m> by means of a relation of the type <m>f \asymp \phi</m>, we shall say that <m>\phi</m> <em>measures</em>, or simply <em>is</em>, the increase of <m>f</m>.
+                    Thus we shall say that the increase of <m>2x^2 + x + 3</m> is <m>x^2</m>.
+                </p>
+                <p>
+                    It usually happens in applications that <m>f/\phi</m> is monotonic (<ie/> steadily increasing or steadily decreasing) as well as <m>f</m> and <m>\phi</m> themselves.
+                    It is clear that in this case <m>f/\phi</m> must tend to infinity, or zero, or to a positive limit: so that one of the three cases indicated above must occur, and we must have <m>f \succ \phi</m> or <m>f \prec \phi</m> or <m>f \asympeq \phi</m> (not merely <m>f \asymp \phi</m>).
+                    We shall see in a moment that this is not true in general.
+                </p>
+            </li>
+            <li>
+                <p>
+                    It may happen that <m>f/\phi</m> neither tends to infinity nor to zero, nor remains between fixed positive limits.
+                </p>
+                <!-- Original: the next two paragraphs are set in smaller type, the first beside Fig. 1 -->
+                <p>
+                    Suppose, for example, that <m>\phi_1</m>, <m>\phi_2</m> are two continuous and increasing functions such that <m>\phi_1 \succ \phi_2</m>.
+                    A glance at the figure (<xref ref="figure-staircase"/>) will probably show with sufficient clearness how we can construct, by means of a <q>staircase</q> of straight or curved lines, running backwards and forwards between the graphs of <m>\phi_1</m> and <m>\phi_2</m>, the graph of a steadily increasing function <m>f</m> such that <m>f = \phi_1</m> for <m>x = x_1, x_3, \dots</m> and <m>f = \phi_2</m> for <m>x = x_2, x_4, \dots</m>.
+                    Then <m>f/\phi_1 = 1</m> for
+                    <md>x = x_1, x_3, \dots,</md>
+                    but assumes for <m>x = x_2, x_4, \dots</m> values which decrease beyond all limit; while <m>f/\phi_2 = 1</m> for <m>x = x_2, x_4, \dots</m>, but assumes for <m>x = x_1, x_3, \dots</m> values which increase beyond all limit; and <m>f/\phi</m>, where <m>\phi</m> is a function such that <m>\phi_1 \succ \phi \succ \phi_2</m>, as <eg/> <m>\phi = \sqrt{(\phi_1 \phi_2)}</m>, assumes both values which increase beyond all limit and values which decrease beyond all limit.
+                </p>
+                <!-- Original: Fig. 1, beside the paragraph above -->
+                <figure xml:id="figure-staircase">
+                    <caption/>
+                    <image source="figure-staircase" width="45%">
+                        <description>
+                            <p>Axes O X and O Y.  Three increasing curves rise from the lower left: <m>\phi_1</m>, the steepest, <m>\phi_2</m>, the flattest, and <m>f</m> between them.  Points <m>P_1</m> and <m>P_3</m> lie on the upper curve and <m>P_2</m> and <m>P_4</m> on the lower, joined by straight segments that zigzag between the curves.  Vertical lines drop from the points to the abscissae <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>x_4</m> on the axis O X.</p>
+                        </description>
+                    </image>
+                </figure>
+                <p>
+                    Later on (v. § 3) we shall meet with cases of this kind in which the functions are defined by explicit analytical formulae.
+                </p>
+            </li>
+        </ol>
+    </p>
+</section>

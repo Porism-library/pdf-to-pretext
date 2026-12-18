@@ -1,6 +1,6 @@
 ---
 name: pdf-to-pretext
-description: Transcribe a mathematics research article from a PDF into valid, fully PreTeXt-native source, with every word and every formula as the author wrote them, then validate it, build it to HTML and PDF, and compare the result with the original. Use this whenever someone wants to convert, transcribe, port, or move a paper, preprint, arXiv article, or journal PDF into PreTeXt, including when they only say "turn this PDF into PreTeXt" or ask for an accessible or HTML version of a paper they have only as a PDF.
+description: Transcribe a mathematics research article from a PDF into valid, fully PreTeXt-native source, with every word and every formula as the author wrote them, then validate it, build it to HTML and PDF, and compare the result with the original. Use this whenever someone wants to convert, transcribe, port, or move a paper, preprint, arXiv article, or journal PDF into PreTeXt, including when they only say "turn this PDF into PreTeXt" or ask for an accessible or HTML version of a paper they have only as a PDF, and for scans of old, public-domain papers and books.
 ---
 
 # PDF to PreTeXt
@@ -47,15 +47,17 @@ Three rules follow from it.
    pass on to the person.
    PreTeXt changes from week to week, which is why the script is run each time; the
    notes' header records the commit that was used.
-3. **Inputs.** The PDF, always, and it must have a text layer: a scan without one is
-   outside this skill. The LaTeX source when it exists, as the primary text. Never an
+3. **Inputs.** The PDF, always. The LaTeX source when it exists, as the primary text.
+   A scan (pages that are pictures) is read by Tesseract when the project is laid out,
+   and its words are then trusted less: read `references/scans.md` before pass 1. Never an
    HTML rendering of the paper (arXiv's, a journal's): that is another party's
    conversion, with its own errors. `scripts/pdftool.py` does everything the skill asks
    of a PDF (text, the position of every line, the font of every run, page images, zooms,
    pictures, crops); run it with no arguments for the list.
 4. **The project.** `scripts/new-transcription.sh <paper.pdf> <directory> <model-id>`
-   lays out the project, copies the original in, renders its pages at 150 dpi, extracts
-   its text, and begins the notes. `references/project-layout.md` says what goes where:
+   lays out the project, copies the original in (giving a scan a text layer of its own;
+   `--lang deu` and the like for a document not in English), renders its pages at 150
+   dpi, extracts its text, and begins the notes. `references/project-layout.md` says what goes where:
    PreTeXt source in `source/`, the publication file in `publication/`, figures in
    `assets/`, builds in `output/`, your working papers in `transcription/`.
 
@@ -107,7 +109,8 @@ Read `references/pitfalls.md` first; it is short, and each entry is a mistake al
 once. Then, one file per section in `source/sections/`, with the page images open:
 
 - Prose from the text layer, hyphenation and ligatures repaired, running heads and page
-  numbers removed. Never paraphrase.
+  numbers removed. Never paraphrase. On a scan the text layer is OCR: check it against
+  the page image as `references/scans.md` says.
 - Mathematics from the page image (or the LaTeX source). Where a formula is dense, render
   that part of the page again at 300 dpi before trusting a subscript:
   `scripts/pdftool.py zoom transcription/original.pdf N LEFT TOP WIDTH HEIGHT transcription/zoom/NAME.png`,
@@ -209,3 +212,4 @@ from those entries only: show the draft, and leave the filing to the person you 
 | `references/macros.md` | in pass 1, for `docinfo/macros`, and when the paper loads a LaTeX package for its notation |
 | `references/csl-bibliography.md` | for the bibliography and its DOIs |
 | `references/figures.md` | when the paper has figures |
+| `references/scans.md` | before pass 1, when the document is a scan |

@@ -13,7 +13,8 @@ Usage: pdftool.py info   <file.pdf>
        pdftool.py lines  <file.pdf> <page>
            every line of the page with where it sits (points): top, bottom, left, right
        pdftool.py fonts  <file.pdf> <page>
-           every line of the page, each run of text with the font that sets it
+           every line of the page, each run of text with the font that sets it (on a scan, only
+           the invisible font of the OCR, which says nothing)
        pdftool.py render <file.pdf> <directory> [dpi]
            every page as page-NN.png (150 dpi unless given)
        pdftool.py zoom   <file.pdf> <page> <left> <top> <width> <height> <out.png> [dpi]

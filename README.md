@@ -11,6 +11,8 @@ HTML, EPUB, braille, and print.
 - Claude Code: you can type `claude` at a terminal.
 - A TeX distribution with `xelatex`.  If it is missing, the skill gives you the one
   command that installs it.
+- For scanned documents only, [Tesseract](https://github.com/tesseract-ocr/tesseract),
+  which reads the words of a page picture.  The skill gives you the command for it too.
 
 That is all.  The first time it is used, the skill gets PreTeXt itself and builds a
 Python environment for it, in `~/.local/share/pdf-to-pretext`, and it keeps both up to
