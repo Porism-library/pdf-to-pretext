@@ -32,6 +32,21 @@ could not reach runestone.academy.  Open questions: a book mode (a chapter is an
 for now), and whether Tesseract's reading of italics and small capitals should be helped
 (a second language model, or a pass that rereads low-confidence words at higher dpi).
 
+Later the same day, nine more scans, each a small excerpt in `examples/` with its notes:
+Hilbert (German), Dickson (microfilm), Lamb and Whittaker & Watson; then Birkhoff's
+four-colour paper (Annals of Mathematics 14, 1912: a journal article), Lebesgue's
+Leçons sur l'intégration (French), Veblen & Young's Projective Geometry (many figures,
+three redrawn in PreFigure from constructions), Peirce's Short Table of Integrals (a
+dense table of numbers, every value checked against scipy) and Gauss's Disquisitiones
+(Latin, long s).  Prose words wrong in the OCR: about 1% in English, French and German,
+19% in the Latin of 1801; mathematics always comes from reading the page.  What they
+taught is in `references/scans.md` (repeated errors, the scan's own text layer as a
+second reading, readers' pencil marks, old typography, figures by construction, tables)
+and `references/pitfalls.md`.  `new-transcription.sh` now also extracts a scan's own text
+layer to `transcription/library.txt`; `setup.sh` installs PreFigure and `check-setup.sh`
+reports it.  `tests/run.sh` passes up to its trial HTML build, which still needs
+runestone.academy.
+
 ## What exists
 
 - `CLAUDE.md` — the rules and every decision Rob made on 2026-09-03; read it first.

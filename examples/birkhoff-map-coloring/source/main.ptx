@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: George D. Birkhoff, A Determinant Formula for the Number of Ways of  -->
+<!-- Coloring a Map, Annals of Mathematics, Second Series, 14 (1912-1913), pages 42 to 46.  -->
+<!-- Scan: Internet Archive item sim_annals-of-mathematics_1912-1913_14 (from microfilm),  -->
+<!-- pages 44 to 48 of the scan.  Public domain in the US (published 1912).                 -->
+<!-- The working papers of the transcription are in ../transcription: manifest.md, notes.md -->
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <macros>
+        </macros>
+    </docinfo>
+
+    <article xml:id="article-determinant-formula-coloring">
+        <title>A Determinant Formula for the Number of Ways of Coloring a Map</title>
+
+        <frontmatter>
+            <bibinfo>
+                <!-- Original: the byline under the title; the institution and the date are -->
+                <!-- printed at the end of the article (manifest, section 11)               -->
+                <author>
+                    <personname>George D. Birkhoff</personname>
+                    <institution>Princeton University</institution>
+                </author>
+                <date>May 4, 1912</date>
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+        </frontmatter>
+
+        <!-- The article has no divisions: its paragraphs follow the title directly. -->
+        <p>
+            Suppose that a finite set of two-dimensional regions making up a simply or multiply connected closed surface are given, so that these form a <term>map <m>M</m></term>.
+            Each of these regions may be taken to be limited by closed curves, formed by a finite number of continuous <term>boundary lines</term> which the region has in common with other regions.
+            The ends of these lines, at which three or more regions meet, are called <term>vertices</term> of the map.
+            A <term>coloring</term> of the map consists in attributing to each region a color different from that of any region having in common with it a boundary line, but not necessarily different from that of a region meeting it at a vertex.
+        </p>
+        <p>
+            The following fact will first be proved: <em>The number of ways of coloring the given map <m>M</m> in <m>\lambda</m> colors (<m>\lambda = 1, 2, \cdots</m>) is given by a polynomial <m>P(\lambda)</m> of degree <m>n</m>, where <m>n</m> is the number of regions of the map <m>M</m>.</em>
+            In fact let <m>m_i (i = 1, 2, \cdots, n)</m> be the number of ways of coloring the map by using exactly <m>i</m> colors <em>when mere permutations of the colors are disregarded.</em>
+            With this definition it is clear that
+            <md>m_i \cdot \lambda \cdot (\lambda - 1) \cdots (\lambda - i + 1)</md>
+            represents the number of ways of coloring the given map in exactly <m>i</m> of the <m>\lambda</m> colors <em>counting two colorings as distinct when they are obtained by a permutation one from the other</em>; for, of the <m>i</m> colors used, the first may be chosen in <m>\lambda</m> ways, the second in <m>\lambda - 1</m> ways, and so on.
+            If <m>\lambda</m> is less than <m>i</m> the above term reduces to zero.
+        </p>
+        <p>
+            But the total number of ways of coloring the given map in <m>\lambda</m> colors is the sum of the number of ways of coloring it with <m>1, 2, \cdots, n</m> of these colors, since no more than <m>n</m> colors can be used.
+            Accordingly the total number of ways is represented by
+            <md>P(\lambda) = m_1\lambda + m_2\lambda(\lambda - 1) + \cdots + m_n\lambda(\lambda - 1) \cdots (\lambda - n + 1)</md>
+            for all values of <m>\lambda</m>.
+            It is clear that in general <m>m_1 = 0</m> inasmuch as for <m>n \gt 1</m> no map can be colored in a single color, and that <m>m_n = 1</m> since there is only one way of coloring <m>M</m> in <m>n</m> colors if permutation of the colors be disregarded.
+        </p>
+        <p>
+            In order to proceed to the effective determination of <m>P(\lambda)</m> we consider the total number <m>\mu - 1</m> of ways of forming from the map <m>M^{(1)} = M</m> <term>submaps</term> <m>M^{(2)}, \cdots, M^{(k)}</m> of <m>n - 1</m> regions, <m>M^{(k+1)}, \cdots, M^{(l)}</m> of <m>n - 2</m> regions, and so on to <m>M^{(\mu)}</m> of one region, by successive coalescence of regions adjacent along a boundary line.
+            Such a coalescence may be indicated by the removal of all the common boundary lines of the two regions which coalesce.
+            The maps <m>M^{(2)}, \cdots, M^{(k)}</m> are obtained by one such step, the maps <m>M^{(k+1)}, \cdots, M^{(l)}</m> by two such steps, and so on.
+        </p>
+        <p>
+            At this point we introduce the symbol <m>(i, k)</m> to denote the number of ways of breaking down the map <m>M</m> in <m>n</m> regions to a submap of <m>i</m> regions by <m>k</m> simple or multiple coalescences, i. e., by picking out maps <m>M, M^{(a_1)}, \cdots, M^{(a_k)}</m>, each but the first being a submap of the preceding one, and the last one having <m>i</m> regions.
+            It is apparent that we have <m>(i, k) = 0</m> for <m>k \gt n - i</m>, and that <m>(i, n - i)</m> represents the number of ways of making <m>n - i</m> successive simple coalescences.
+            By definition we take <m>(n, 0) = 1</m> and <m>(i, 0) = 0</m> for <m>i \lt n</m>.
+        </p>
+        <p>
+            Let now one of the <m>\lambda</m> colors be placed at random on each of the regions of any map <m>M^{(i)}</m> of the <m>\mu</m> maps above defined.
+            Each one of these arrangements will color <em>one and one only</em> of the maps <m>M^{(i)}</m> and its submaps <m>M^{(i_1)}, M^{(i_2)}, \cdots</m>, namely that one obtained by a coalescence of all adjacent regions which receive the same colors.
+            In consequence if we let <m>\sigma_1, \sigma_2, \cdots, \sigma_\mu</m> denote the number of ways of coloring <m>M^{(1)}, M^{(2)}, \cdots, M^{(\mu)}</m> respectively in <m>\lambda</m> colors, we will have
+            <md>\lambda^{n_i} = \sigma_i + \sigma_{i_1} + \cdots \qquad (i = 1, 2, \cdots, \mu),</md>
+            in which the symbol <m>n_i</m> denotes the number of regions in <m>M^{(i)}</m>, and <m>\lambda^{n_i}</m> is then the total number of ways of giving one of the <m>\lambda</m> colors to each region; on the right appear the numbers <m>\sigma_i, \sigma_{i_1}, \sigma_{i_2}, \cdots</m> corresponding to <m>M^{(i)}</m> and its submaps <m>M^{(i_1)}, M^{(i_2)}, \cdots</m>.
+            Let <m>\epsilon_{ij}</m> for <m>i \neq j</m> be 1 or 0 according as <m>M^{(i)}</m> does or does not contain <m>M^{(j)}</m> as a submap, and let <m>\epsilon_{ii}</m> be 1; we may write the above equations in the form
+            <md>\lambda^{n_i} = \sum_{j=1}^{\mu} \epsilon_{ij}\sigma_j \qquad (i = 1, 2, \cdots, \mu).</md>
+        </p>
+        <p>
+            This set of <m>\mu</m> equations is linear in the <m>\mu</m> quantities <m>\sigma_1, \cdots, \sigma_\mu</m>.
+            If we observe that because of the arrangement of the submaps of <m>M</m> according to a decreasing number of regions we have <m>i_1 \gt i, i_2 \gt i, \cdots</m> in the above equations, it becomes clear that <m>\epsilon_{ij} = 0</m> for <m>i \gt j</m>.
+            Thus the determinant of this system of equations is 1 and therefore solving for <m>\sigma_1 = P(\lambda)</m> we obtain
+            <md>P(\lambda) = \begin{vmatrix} \lambda^{n_1}, \amp \epsilon_{12}, \amp \cdots, \amp \epsilon_{1n} \\ \lambda^{n_2}, \amp \epsilon_{22}, \amp \cdots, \amp \epsilon_{2n} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ \lambda^{n_\mu}, \amp \epsilon_{\mu 2}, \amp \cdots, \amp \epsilon_{\mu n} \end{vmatrix}</md>
+            a determinant formula for the number of ways of coloring the map in <m>\lambda</m> colors.
+        </p>
+        <p>
+            This determinant is of the order <m>\mu</m>, approximately of the magnitude <m>n!</m>.
+            Furthermore it might be proved that the quantities <m>\epsilon_{ij}</m> determine the constitution of the map, so that if the determinant were written in full the structure of the complete map might be deduced from it.
+            These two facts show the complicated character of the determinant.
+        </p>
+        <p>
+            The evaluation of this determinant may be carried out in terms of the symbols <m>(i, k)</m> previously introduced.
+            To this end let us consider a typical term
+            <md>\pm \lambda^{n_j} \epsilon_{\alpha 2} \epsilon_{\beta 3} \cdots \epsilon_{\kappa \mu}</md>
+            where the <m>-</m> or <m>+</m> sign is taken according as <m>j, \alpha, \beta, \cdots, \kappa</m> gives an odd or even permutation of <m>1, 2, \cdots \mu</m>, i. e., according as the substitution
+            <md>\begin{pmatrix} 1 \amp 2 \amp \cdots \amp \mu \\ j \amp \alpha \amp \cdots \amp \kappa \end{pmatrix}</md>
+            is the product of an odd or an even number of transpositions.
+        </p>
+        <p>
+            Any such term either reduces to zero or to <m>\pm \lambda^{n_j}</m>.
+            We shall consider how terms not zero may arise.
+        </p>
+        <p>
+            If the above substitution is not the identical substitution it may always be decomposed into a product of cyclic substitutions <m>(\rho_1, \rho_2, \cdots, \rho_k)</m> composed of <m>k</m> elements and changing <m>\rho_1</m> to <m>\rho_2</m>, <m>\rho_2</m> to <m>\rho_3</m>, <m>\cdots</m>, <m>\rho_k</m> to <m>\rho_1</m>.
+            Such a cyclic substitution must contain the element 1; else there arises in the term a product of factors
+            <md>\epsilon_{ab}, \epsilon_{bc}, \cdots, \epsilon_{la}</md>
+            which is zero necessarily since we cannot have simultaneously <m>a \lt b</m>, <m>b \lt c, \cdots, l \lt a</m>.
+            <em>It follows that the substitution degenerates into a single cyclic substitution at most, containing the element 1.</em>
+        </p>
+        <p>
+            The corresponding term is thus of the form
+            <md>\pm \lambda^{n_j} \epsilon_{ja} \epsilon_{ab} \cdots \epsilon_{l1} \epsilon_{mm} \epsilon_{pp} \cdots,</md>
+            where the <m>+</m> or <m>-</m> sign is to be taken according as the cyclic substitution <m>(1, j, a, \cdots, l)</m> contains an odd or an even number of elements.
+            Conversely to every product of this sort which is not zero we have a single term not zero of the determinant.
+        </p>
+        <p>
+            Suppose now that we attempt to obtain the sum of all the terms of this kind for a given <m>n_j = i</m> and a given number of elements <m>k + 1</m> of this cyclic substitution.
+            If none of the factors <m>\epsilon_{ja}, \epsilon_{ab}, \cdots</m> are to be zero the map <m>M^{(j)}</m> contains <m>M^{(a)}</m> as a submap, the map <m>M^{(a)}</m> contains <m>M^{(b)}</m> as a submap, and so on.
+            Thus we obtain a sequence of <m>k + 1</m> maps <m>M, M^{(j)}, M^{(a)}, \cdots, M^{(l)}</m>, each after the first a submap of the preceding one.
+            Consequently there is one and only one such term corresponding to each way of breaking down <m>M</m> in <m>k</m> steps to some submap of <m>i</m> regions, and each such term has the same sign as <m>(-1)^k</m>.
+        </p>
+        <p>
+            The stated terms therefore are <m>(-1)^k (i, k) \lambda^i</m> in value and the final formula for the number of ways of coloring the given map in <m>\lambda</m> colors is
+            <md>P(\lambda) = \sum_{i=1}^{n} \lambda^i \sum_{k=0}^{n-i} (-1)^k (i, k).</md>
+        </p>
+        <p>
+            The term in <m>\lambda^n</m>, corresponding to the identical substitution, has the proper coefficient unity according to our previous convention by which the symbol <m>(n, 0)</m> has the value 1.
+        </p>
+        <p>
+            As a first example of the formula we take the very simple case of a map of three regions which are adjacent each to each.
+            We will have
+            <md>(2, 1) = 3, \quad (1, 1) = 1, \quad (1, 2) = 3,</md>
+            and
+            <md>P(\lambda) = (3, 0)\lambda^3 - (2, 1)\lambda^2 + [-(1, 1) + (1, 2)]\lambda = \lambda(\lambda - 1)(\lambda - 2).</md>
+            The validity of this formula may be verified at once by noticing that we can color any one of these three regions in <m>\lambda</m> colors, a second region in the <m>\lambda - 1</m> remaining colors, and the third region in the <m>\lambda - 2</m> colors left after the first two regions are colored.
+        </p>
+        <p>
+            As a second example we take the case of a map in five regions formed by a ring of three regions bounding an interior and exterior region.
+            In this case the symbols <m>(i, k)</m> which enter have the values
+            <md>\begin{array}{llll} (4, 1) = 9, \amp (3, 1) = 22, \amp (3, 2) = 51; \amp \\ (2, 1) = 14, \amp (2, 2) = 125, \amp (2, 3) = 150; \amp \\ (1, 1) = 1, \amp (1, 2) = 45, \amp (1, 3) = 176, \amp (1, 4) = 150 \end{array}</md>
+            so that
+            <md>P(\lambda) = \lambda^5 - 9\lambda^4 + 29\lambda^3 - 39\lambda^2 + 18\lambda = \lambda(\lambda - 1)(\lambda - 2)(\lambda - 3)^2</md>
+            In this case also the validity of the formula may be at once verified, for the three regions of the ring must be in three distinct colors, while the interior and exterior regions may be in any fourth color different from these three colors.
+        </p>
+        <p>
+            Even in this second case the value of the symbols <m>(i, k)</m> is not immediately obtained; and if we have a somewhat more complicated map, for example the map formed by twelve five-sided regions on the sphere, a considerable computation would be necessary to determine <m>P(\lambda)</m> directly from the formula, or from the map itself.
+        </p>
+    </article>
+</pretext>

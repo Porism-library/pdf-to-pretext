@@ -1,0 +1,48 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="figure-assumption-a3-diagram-figure" speech2="The configuration of Assumption A 3: points A, B, C not on a line, D on the line BC, E on the line CA, and the point F common to the lines AB and DE.">
+      <grouped>figure-assumption-a3-diagram-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>figure-assumption-a3-diagram-line-abf</active>
+        <active>figure-assumption-a3-diagram-line-cea</active>
+        <active>figure-assumption-a3-diagram-line-cdb</active>
+        <active>figure-assumption-a3-diagram-line-edf</active>
+      </children>
+      <components>
+        <active>figure-assumption-a3-diagram-line-abf</active>
+        <active>figure-assumption-a3-diagram-line-cea</active>
+        <active>figure-assumption-a3-diagram-line-cdb</active>
+        <active>figure-assumption-a3-diagram-line-edf</active>
+      </components>
+    </annotation>
+    <annotation id="figure-assumption-a3-diagram-line-abf" speech2="The line through A, B and F.">
+      <active>figure-assumption-a3-diagram-line-abf</active>
+      <position>1</position>
+      <parents>
+        <grouped>figure-assumption-a3-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-assumption-a3-diagram-line-cea" speech2="The line through C, E and A.">
+      <active>figure-assumption-a3-diagram-line-cea</active>
+      <position>2</position>
+      <parents>
+        <grouped>figure-assumption-a3-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-assumption-a3-diagram-line-cdb" speech2="The line through C, D and B.">
+      <active>figure-assumption-a3-diagram-line-cdb</active>
+      <position>3</position>
+      <parents>
+        <grouped>figure-assumption-a3-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-assumption-a3-diagram-line-edf" speech2="The line through E, D and F.">
+      <active>figure-assumption-a3-diagram-line-edf</active>
+      <position>4</position>
+      <parents>
+        <grouped>figure-assumption-a3-diagram-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

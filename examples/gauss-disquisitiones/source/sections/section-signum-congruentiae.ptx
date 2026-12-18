@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-signum-congruentiae">
+    <title/>
+    <p>
+        Omnia numeri dati <m>a</m> residua secundum modulum <m>m</m> sub formula <m>a + km</m> comprehenduntur, designante <m>k</m> numerum integrum indeterminatum.
+        Propositionum quas post trademus faciliores nullo negotio hinc demonstrari possunt: sed istarum quidem veritatem aeque facile quiuis intuendo poterit perspicere.
+    </p>
+    <p>
+        Numerorum congruentiam hoc signo, <m>\equiv</m>, in posterum denotabimus, modulum vbi opus erit in clausulis adiungentes, <m>-16 \equiv 9 \pod{\text{mod. } 5}</m>, <m>-7 \equiv 15 \pod{\text{mod. } 11}</m><fn>Hoc signum propter magnam analogiam quae inter aequalitatem atque congruentiam inuenitur adoptauimus. Ob eandem cauſsam ill. Le Gendre in comment. infra saepius laudanda ipsum aequalitatis signum pro congruentia retinuit, quod nos ne ambiguitas oriatur imitari dubitauimus.</fn>.
+    </p>
+</section>

@@ -35,7 +35,8 @@ mkdir -p "$project/assets" "$project/generated-assets"
 work=$project/transcription
 # A scan keeps its own file as scan.pdf, and original.pdf is the same scan with a text
 # layer made here, which is what every later step reads.  A text layer that came with the
-# scan (a library's or a digitizer's OCR) is replaced, so the words have one known source.
+# scan (a library's or a digitizer's OCR) is replaced, so the words have one known source;
+# it is kept beside them as library.txt, a second reading to compare with (references/scans.md).
 kind=$("$PRETEXT_PYTHON" "$skill/scripts/ocr.py" check "$paper" | tail -1)
 if [ "$kind" = digital ]; then
     cp "$paper" "$work/original.pdf"
@@ -43,6 +44,9 @@ else
     cp "$paper" "$work/scan.pdf"
     echo "This is a scan ($kind); reading it with Tesseract, language $lang ..."
     "$PRETEXT_PYTHON" "$skill/scripts/ocr.py" run "$work/scan.pdf" "$work/original.pdf" --lang "$lang"
+    if [ "$kind" = scan-with-text ]; then
+        "$skill/scripts/extract-text.sh" "$work/scan.pdf" "$work/library.txt"
+    fi
 fi
 "$skill/scripts/render-pages.sh" "$work/original.pdf" "$work/pages" 150
 "$skill/scripts/extract-text.sh" "$work/original.pdf" "$work/original.txt"
@@ -59,6 +63,9 @@ fi
     if [ "$kind" != digital ]; then
         echo "Scan: transcription/scan.pdf ($kind).  Text layer: Tesseract $(tesseract --version 2>/dev/null | head -1 | cut -d' ' -f2), language $lang;"
         echo "see transcription/original-ocr-report.md."
+        if [ "$kind" = scan-with-text ]; then
+            echo "The scan's own text layer, a second reading: transcription/library.txt."
+        fi
         echo
     fi
     echo "## Pass 1"
@@ -75,5 +82,8 @@ if [ "$words" -lt $((pages * 50)) ]; then
 fi
 if [ "$kind" != digital ]; then
     echo "OCR report: $work/original-ocr-report.md (read references/scans.md before pass 1)"
+    if [ "$kind" = scan-with-text ]; then
+        echo "the scan's own text layer, for comparison: $work/library.txt"
+    fi
 fi
 echo "page images: $work/pages/$(ls "$work/pages" | head -1) ... $(ls "$work/pages" | tail -1)"

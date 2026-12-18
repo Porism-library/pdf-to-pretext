@@ -8,7 +8,8 @@
 #   - gets a clone of PreTeXtBook/pretext if no PreTeXt is found, or updates the clone it
 #     got before;
 #   - builds a Python environment there with PreTeXt's requirements and the packages the
-#     figure scripts use (numpy, scipy, Pillow), and keeps it in step with the clone.
+#     figure scripts use (numpy, scipy, Pillow) and PreFigure (prefig), which draws the
+#     redrawn figures, and keeps it in step with the clone.
 # A clone or a Python you named yourself (the environment, or config.local in the
 # skill's directory) is used as it is and never changed.
 #
@@ -71,7 +72,7 @@ else
     else
         echo "Bringing the Python environment in $venv up to date ..."
     fi
-    if install -r "$PRETEXT_HOME/pretext/requirements.txt" numpy scipy pillow; then
+    if install -r "$PRETEXT_HOME/pretext/requirements.txt" numpy scipy pillow prefig; then
         PRETEXT_PYTHON=$venv/bin/python3
     else
         echo "The installation failed.  Without pip this script cannot fill the environment:"

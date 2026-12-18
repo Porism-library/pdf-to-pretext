@@ -44,6 +44,14 @@ New entries go under the heading they fit, one entry to a paragraph.
 - **Run-in headings.**  A bold run-in heading begins a `paragraphs` that runs to the next
   heading.
 
+- **Lists live in paragraphs.**  An `ol`, `ul`, or `dl` is not allowed directly in a
+  section or a proof; it goes inside a `p`, which may also hold the words that introduce
+  it.
+- **Italic statements.**  PreTeXt sets the statement of a theorem italic itself; an `em`
+  around it there turns it upright.  Leave the statement plain.
+- **Figures numbered with theorems.**  Without `<figures distinct="yes">` in the
+  publication file, Figure 1 follows Theorem 4 as Figure 5 (`numbering.md`).
+
 - **The comment before a section.**  A section is a file of its own, and a comment before
   the root element of an included file is lost in assembly.  Its `<!-- Original: ... -->`
   goes in `main.ptx`, before the `xi:include`.

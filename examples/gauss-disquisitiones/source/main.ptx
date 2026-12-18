@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Carl Friedrich Gauss, Disquisitiones Arithmeticae, Leipzig: Fleischer,  -->
+<!-- 1801.  Scan: Smithsonian Libraries, Internet Archive item disquisitionesa00gaus.  Public  -->
+<!-- domain.  Test excerpt: Sectio Prima, articles 1 to 5 (printed pages 1 to 4, pages 29 to  -->
+<!-- 32 of the scan).                                                                         -->
+<!-- The working papers of the transcription are in ../transcription: manifest.md, notes.md   -->
+<pretext xml:lang="la" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <macros>
+        </macros>
+    </docinfo>
+
+    <article xml:id="article-de-numerorum-congruentia">
+        <!-- Original: Sectio Prima. De numerorum congruentia in genere. (under the book's title, -->
+        <!-- Disquisitiones Arithmeticae, at the head of page 1)                                  -->
+        <title>De numerorum congruentia in genere</title>
+
+        <!-- Gauss numbers the articles of the book 1, 2, 3, ... with no titles.  A section    -->
+        <!-- here is one article, its title left empty, so that PreTeXt's numbers are Gauss's. -->
+        <!-- Original: 1 -->
+        <xi:include href="sections/section-congruentia-definitio.ptx"/>
+        <!-- Original: 2 -->
+        <xi:include href="sections/section-signum-congruentiae.ptx"/>
+        <!-- Original: 3 -->
+        <xi:include href="sections/section-numeri-successiui.ptx"/>
+        <!-- Original: 4 -->
+        <xi:include href="sections/section-residua-minima.ptx"/>
+        <!-- Original: 5 -->
+        <xi:include href="sections/section-proprietates-congruorum.ptx"/>
+    </article>
+</pretext>

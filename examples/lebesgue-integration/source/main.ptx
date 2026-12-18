@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Henri Lebesgue, Leçons sur l'intégration et la recherche des fonctions    -->
+<!-- primitives, Paris: Gauthier-Villars, 1904 (Collection de monographies sur la théorie des    -->
+<!-- fonctions).  Scan: University of Toronto (Gerstein), Internet Archive item                  -->
+<!-- leonssurlint00lebeuoft.  Public domain in the US (published 1904).                          -->
+<!-- Test excerpt: Chapitre I, article I (printed pages 1 to 7, pages 15 to 21 of the scan).     -->
+<!-- The working papers of the transcription are in ../transcription: manifest.md, notes.md      -->
+<pretext xml:lang="fr-FR" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <macros>
+        </macros>
+    </docinfo>
+
+    <article xml:id="article-integrale-avant-riemann">
+        <!-- Original: Chapitre I. L'intégrale avant Riemann (the chapter; the excerpt is its article I) -->
+        <title>L'intégrale avant Riemann</title>
+
+        <!-- Original: I. -->
+        <xi:include href="sections/section-integration-fonctions-continues.ptx"/>
+    </article>
+</pretext>

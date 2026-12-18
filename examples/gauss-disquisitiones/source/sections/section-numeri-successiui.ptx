@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-numeri-successiui">
+    <title/>
+    <!-- Original: "Theor." run in after the article's number -->
+    <theorem xml:id="theorem-unicus-congruus">
+        <statement>
+            <p>
+                Propositis <m>m</m> numeris integris successiuis, <m>a, a + 1, a + 2 \dots a + m - 1</m>, alioque <m>A</m>, illorum aliquis huic secundum modulum <m>m</m> congruus erit, et quidem vnicus tantum.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Si enim <m>\frac{A - a}{m}</m> integer, erit <m>a \equiv A</m>, sin fractus, sit integer proxime maior, (aut quando est negatiuus, proxime <em>minor</em>, si ad signum non respiciatur) <m>= k</m>, cadetque <m>A + km</m> inter <m>a</m> et <m>a + m</m>, quare erit numerus quaesitus.
+        Et manifestum est omnes quotientes <m>\frac{a - A}{m}</m>, <m>\frac{a + 1 - A}{m}</m>, <m>\frac{a + 2 - A}{m}</m> etc. inter <m>k - 1</m> et <m>k + 1</m> sitos esse; quare plures quam vnus integri esse nequeunt.
+    </p>
+</section>

@@ -58,6 +58,19 @@ for module in numpy scipy PIL; do
     fi
 done
 
+echo "For figures redrawn in PreFigure:"
+if "$PRETEXT_PYTHON" -c "import prefig" 2>/dev/null; then
+    ok "PreFigure (prefig) $("$PRETEXT_PYTHON" -m pip show prefig 2>/dev/null | sed -n 's/^Version: //p')"
+else
+    note "PreFigure (prefig)" "run $skill/scripts/setup.sh, which installs it"
+fi
+if have rsvg-convert; then
+    ok "rsvg-convert (PreFigure's PDF format)"
+else
+    note "rsvg-convert" "needed only for the PDF of a PreFigure diagram"
+    package librsvg2-bin librsvg2-tools librsvg
+fi
+
 echo "For scanned documents (OCR):"
 if have tesseract; then
     ok "tesseract $(tesseract --version 2>/dev/null | head -1 | cut -d' ' -f2), languages: $(tesseract --list-langs 2>/dev/null | tail -n +2 | grep -v osd | tr '\n' ' ')"
