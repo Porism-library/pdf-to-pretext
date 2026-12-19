@@ -11,7 +11,7 @@
 # The order: the environment; config.local; a directory "pretext" beside the repository
 # that holds the skill; the data directory; and, for the Python, plain python3.
 # The skill's directory is found through symbolic links, so the skill may be a copy or a
-# link in ~/.claude/skills.
+# link in ~/.claude/skills (Claude Code) or ~/.agents/skills (Codex).
 skill=$(python3 -c 'import os, sys; print(os.path.dirname(os.path.dirname(os.path.realpath(sys.argv[1]))))' "${BASH_SOURCE[0]}")
 data=${XDG_DATA_HOME:-$HOME/.local/share}/pdf-to-pretext
 home_from_environment=${PRETEXT_HOME:-}

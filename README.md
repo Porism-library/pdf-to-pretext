@@ -1,6 +1,7 @@
 # pdf-to-pretext
 
-A skill for [Claude Code](https://claude.com/claude-code) that transcribes a mathematics
+A skill for [Claude Code](https://claude.com/claude-code) and
+[Codex](https://developers.openai.com/codex) that transcribes a mathematics
 research article from its PDF into [PreTeXt](https://pretextbook.org): every word and
 every formula as the author wrote them, in PreTeXt's own structure, validated, built to
 HTML and PDF, and compared with the original.  From that source PreTeXt makes accessible
@@ -8,7 +9,8 @@ HTML, EPUB, braille, and print.
 
 ## What you need
 
-- Claude Code: you can type `claude` at a terminal.
+- Claude Code (you can type `claude` at a terminal), or Codex (the `codex` command or the
+  Codex app).
 - A TeX distribution with `xelatex`.  If it is missing, the skill gives you the one
   command that installs it.
 - For scanned documents only, [Tesseract](https://github.com/tesseract-ocr/tesseract),
@@ -50,6 +52,21 @@ Either way the skill is then available in every directory.  To have it in one pr
 only, put the copy or the link in `.claude/skills/` inside that project's directory
 instead.
 
+**In Codex**, skills are found in `~/.agents/skills/` for every project, and in
+`.agents/skills/` inside one project's directory.  Copy or link the same directory there:
+
+```
+mkdir -p ~/.agents/skills
+ln -s ~/src/pdf-to-pretext/skill/pdf-to-pretext ~/.agents/skills/pdf-to-pretext
+```
+
+Codex runs commands in a sandbox that may write only in the project and has no network,
+so run `scripts/setup.sh` once yourself, in a terminal, before the first transcription:
+it is the step that downloads PreTeXt.  After that the skill works offline, except for
+the HTML build, which fetches Runestone's files.  Ask Codex to keep going to the end of
+each pass; it otherwise tends to stop early in a long task, and use a strong model: a light
+one misreads relation symbols that look alike.
+
 There is nothing more to install by hand.  If you would like to see it get ready before
 you give it a paper, run `~/.claude/skills/pdf-to-pretext/scripts/setup.sh`: it gets
 PreTeXt, builds the Python environment, checks for TeX, and builds a small trial
@@ -61,7 +78,7 @@ Python in a file `config.local` in the skill's directory (`PRETEXT_HOME=...` and
 
 ## A first transcription
 
-In the directory where you want the result, start Claude Code and say:
+In the directory where you want the result, start Claude Code (or Codex) and say:
 
 ```
 Use the pdf-to-pretext skill to transcribe the PDF at <path> into a new directory <name>.
