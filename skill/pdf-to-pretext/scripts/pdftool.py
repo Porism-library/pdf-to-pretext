@@ -15,8 +15,9 @@ Usage: pdftool.py info   <file.pdf>
        pdftool.py fonts  <file.pdf> <page>
            every line of the page, each run of text with the font that sets it (on a scan, only
            the invisible font of the OCR, which says nothing)
-       pdftool.py render <file.pdf> <directory> [dpi]
-           every page as page-NN.png (150 dpi unless given)
+       pdftool.py render <file.pdf> <directory> [dpi] [--pages FIRST-LAST]
+           every page as page-NN.png (150 dpi unless given); with --pages, only those
+           pages (one number, or FIRST-LAST), named as in a whole render
        pdftool.py zoom   <file.pdf> <page> <left> <top> <width> <height> <out.png> [dpi]
            one region of a page, rendered at 300 dpi unless given.  The box is in the
            pixels of the 150-dpi page image, where you will have read it off.
@@ -190,13 +191,26 @@ def page_pixels(doc, number, dpi, clip=None):
                                       clip=pymupdf.Rect(*clip) if clip else None)
 
 
-def render(path, directory, dpi=150):
+def page_range(spec, count):
+    """FIRST-LAST (or one number) as a range of page numbers inside 1..count."""
+    first, _, last = spec.partition("-")
+    try:
+        first, last = int(first), int(last or first)
+    except ValueError:
+        sys.exit("--pages takes a page number or FIRST-LAST, not {!r}".format(spec))
+    if not 1 <= first <= last <= count:
+        sys.exit("--pages {}: the PDF has pages 1 to {}".format(spec, count))
+    return range(first, last + 1)
+
+
+def render(path, directory, dpi=150, pages=None):
     doc = document(path)
     os.makedirs(directory, exist_ok=True)
     width = max(2, len(str(doc.page_count)))
-    for number in range(1, doc.page_count + 1):
+    numbers = page_range(pages, doc.page_count) if pages else range(1, doc.page_count + 1)
+    for number in numbers:
         page_pixels(doc, number, dpi).save(os.path.join(directory, "page-{:0{}d}.png".format(number, width)))
-    return doc.page_count
+    return len(numbers)
 
 
 def zoom(path, number, left, top, width, height, out, dpi=300, read_at=150):
@@ -318,7 +332,13 @@ def main(arguments):
     elif command == "lost":
         print(lost_glyphs(rest[0]))
     elif command == "render":
-        print("pages rendered:", render(rest[0], rest[1], int(rest[2]) if len(rest) > 2 else 150))
+        pages = None
+        if "--pages" in rest:
+            at = rest.index("--pages")
+            if at + 1 >= len(rest):
+                sys.exit("--pages takes a page number or FIRST-LAST")
+            pages, rest = rest[at + 1], rest[:at] + rest[at + 2:]
+        print("pages rendered:", render(rest[0], rest[1], int(rest[2]) if len(rest) > 2 else 150, pages))
     elif command == "zoom":
         zoom(rest[0], int(rest[1]), *[float(v) for v in rest[2:6]], rest[6], int(rest[7]) if len(rest) > 7 else 300)
     elif command == "lines":

@@ -64,6 +64,11 @@ Three rules follow from it.
 In this file, a path that begins `scripts/` or `references/` is in the skill's own
 directory; every other path is in the project.
 
+A page image or a zoom is a PNG file: look at it with your agent's way of seeing an image
+(Claude Code reads it with the Read tool; Codex opens it with `view_image`). Reading its
+text with a command is no substitute. `scripts/pdftool.py render ... --pages FIRST-LAST`
+renders only some pages, when a whole render is more than a question needs.
+
 PreTeXt is run only through its own script, by `scripts/validate.sh` and
 `scripts/build.sh`. When the script fails, correct the source if the source is at fault,
 and otherwise record the defect (see "Finishing"); do not make the output some other way.
