@@ -1,0 +1,56 @@
+name: Propose a rule
+description: A new rule for the skill, or a change to one, that would help on many documents.
+title: "[rule] "
+labels: [proposed-rule]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A rule that fits one document and misleads on the next ten does harm, so the most useful part of a proposal is the case for it being general. If you have the fix ready, a pull request with the changed sentence is welcome too (see CONTRIBUTING.md).
+
+        **Quoting.** Public-domain text can be quoted. For anything still under copyright, describe the construct or invent a few lines that show it.
+  - type: textarea
+    id: rule
+    attributes:
+      label: The rule
+      description: The sentence or paragraph you would add or change, as the skill would say it.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What goes wrong without it. Give the reason, since the skill follows reasons better than orders.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where it would go
+      options:
+        - references/pitfalls.md (a mistake to avoid)
+        - A reference file (an element or a convention)
+        - SKILL.md (a change to the procedure)
+        - A script or the template
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Where it would have helped
+      description: Documents or issues where this came up. Two documents by different authors make a much stronger case than one.
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Where it could mislead
+      description: Optional. Kinds of document where the rule would be wrong, and how the skill could tell them apart.
+  - type: checkboxes
+    id: quoting
+    attributes:
+      label: Quoting
+      options:
+        - label: Nothing in this issue quotes a document that is still under copyright.
+          required: true
