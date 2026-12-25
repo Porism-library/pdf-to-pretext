@@ -7,7 +7,9 @@ file says how to carry it back so that it can be accepted quickly.
 
 **A report.**  The skill keeps `transcription/upstream-notes.md` in every project and
 offers to draft an issue from it.  An entry there already has the form wanted: what the
-skill says now, what happened, what was done, and the change proposed.
+skill says now, what happened, what was done, and the change proposed.  The issue
+forms [Something went wrong](../../issues/new?template=something-went-wrong.yml) and
+[Propose a rule](../../issues/new?template=proposed-rule.yml) ask for exactly these.
 
 **A change.**  A pull request with the corrected sentence, script, or template, and a
 case that shows it (below).

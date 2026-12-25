@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A mistake in one Porism edition
+    url: https://porism-library.github.io/porism-catalog/contribute/#report
+    about: A misread symbol or broken display in a published book is fixed in that book. Use the "Report a problem" link on its page.
+  - name: PreTeXt itself misbehaves
+    url: https://github.com/PreTeXtBook/pretext/issues
+    about: A build that fails on valid source, or an element that renders wrongly, belongs to PreTeXt, with a minimal source.

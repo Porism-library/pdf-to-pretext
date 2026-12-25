@@ -1,0 +1,75 @@
+name: Something went wrong
+description: The skill did the wrong thing, or left you to work something out, on a real document.
+title: "[report] "
+labels: [skill-report]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for carrying a lesson back. The best report says what the skill says now, what happened, what was done about it, and the change you would make. If the transcription kept `transcription/upstream-notes.md`, its entries already have this shape: paste one in.
+
+        **Quoting.** A public-domain book (everything Porism lists) can be quoted freely. For anything still under copyright, do not paste a page, a crop, a sentence or a formula: describe the construct, or write a few lines of your own that show it.
+  - type: input
+    id: document
+    attributes:
+      label: Document
+      description: Title and year, with a link to the scan, the book repository or its page if there is one.
+      placeholder: "Hardy, Orders of Infinity (1910), https://github.com/porism-library/hardy-orders-infinity-1910"
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The page of the original, and the chapter, section or file of the transcription.
+      placeholder: "p. 23 of the scan; source/ch-2.ptx, the display after (4)"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem is it?
+      description: The test for the skill is whether the same thing would trip a different document by different authors. One author's habit is the document's own.
+      options:
+        - The skill lacks something it should have told me
+        - The skill says something wrong
+        - OCR or the scan pipeline (text layer, confidence, page images)
+        - A script or the template (validate, build, crop, compare)
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: skill-says
+    attributes:
+      label: What the skill says now
+      description: The sentence or rule that applied, with its file (SKILL.md, references/pitfalls.md, ...), or "nothing" if it is silent.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: What the transcription did, and what it should have done. A short source fragment or a screenshot of the build helps.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: What was done about it
+      description: How it was settled in this document, if it was.
+  - type: textarea
+    id: proposed
+    attributes:
+      label: The change you would make
+      description: Optional. A sentence for the skill, with the reason. The skill is read by a model that follows reasons better than orders.
+  - type: input
+    id: run
+    attributes:
+      label: Run details
+      description: Agent and model, the branch or commit of the skill, and the Porism job id if a worker did it.
+      placeholder: "Claude Code, claude-opus-5-5, ocr-for-scans @ c704db4, job hardy-orders-infinity-1910/ch-2"
+  - type: checkboxes
+    id: quoting
+    attributes:
+      label: Quoting
+      options:
+        - label: Nothing in this issue quotes a document that is still under copyright.
+          required: true
