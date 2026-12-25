@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-orders-of-greatness" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title/>
+    <p>
+        The notions of the <q>order of greatness</q> or <q>order of smallness</q> of a function <m>f(n)</m> of a positive integral variable <m>n</m>, when <m>n</m> is <q>large,</q> or of a function <m>f(x)</m> of a continuous variable <m>x</m>, when <m>x</m> is <q>large</q> or <q>small</q> or <q>nearly equal to <m>a</m>,</q> are of the greatest importance even in the most elementary stages of mathematical analysis<fn>See, for instance, my <pubtitle>Course of pure mathematics</pubtitle>, pp. 168 <foreign>et seq.</foreign>, 183 <foreign>et seq.</foreign>, 344 <foreign>et seq.</foreign>, 350.</fn>.
+        The student soon learns that as <m>x</m> tends to infinity (<m>x \to \infty</m>) then also <m>x^2 \to \infty</m>, and moreover that <m>x^2</m> tends to infinity <em>more rapidly than <m>x</m></em>, <ie/> that the ratio <m>x^2/x</m> tends to infinity as well; and that <m>x^3</m> tends to infinity more rapidly than <m>x^2</m>, and so on indefinitely: and it is not long before he begins to appreciate the idea of a <q>scale of infinity</q> (<m>x^n</m>) formed by the functions <m>x, x^2, x^3, \dots, x^n, \dots</m>.
+        This scale he may supplement and to some extent complete by the interpolation of fractional powers of <m>x</m>, and, when he is familiar with the elements of the theory of the logarithmic and exponential functions, of irrational powers: and so he obtains a scale (<m>x^\alpha</m>), where <m>\alpha</m> is any positive number, formed by all possible positive powers of <m>x</m>.
+        He then learns that there are functions whose rates of increase cannot be measured by any of the functions of this scale: that <m>\log x</m>, for example, tends to infinity more slowly, and <m>e^x</m> more rapidly, than <em>any</em> power of <m>x</m>; and tbat <m>x/(\log x)</m> tends to infinity more slowly than <m>x</m>, but more rapidly than any power of <m>x</m> less than the first.
+    </p>
+    <p>
+        As we proceed further in analysis, and come into contact with its most modern developments, such as the theory of Fourier's series, the theory of integral functions, or the theory of singular points of analytic functions, the importance of these ideas becomes greater and greater.
+        It is the systematic study of them, the investigation of general theorems concerning them and ready methods of handling them, that is the subject of Paul du Bois-Reymond's <foreign xml:lang="de">Infinitärcalcül</foreign> or <q>calculus of infinities.</q>
+    </p>
+</section>

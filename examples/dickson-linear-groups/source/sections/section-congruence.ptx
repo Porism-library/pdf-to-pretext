@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-congruence">
+    <title/>
+    <p>
+        If the difference of two integers <m>t</m> and <m>r</m> be divisible by a third integer <m>p</m>, then <m>t</m> and <m>r</m> are said to be <term>congruent modulo <m>p</m></term>, or <term>according to the modulus <m>p</m></term>.
+        This property is expressed by the following notation due to Gauss:
+        <md>t \equiv r \pmod{p}.</md>
+        For example, <m>7 \equiv 1 \pmod{3}</m>, <m>7 \equiv 2 \pmod{5}</m>.
+    </p>
+    <p>
+        The totality of integers congruent modulo <m>p</m> with a given positive integer <m>r \lt p</m> is given by the formula
+        <md>lp + r \quad (l = 0, \pm 1, \pm 2, \ldots).</md>
+        This totality, which will be designated <m>C_r</m>, is said to form <term>a class of residues modulo <m>p</m></term>; it includes every integer which gives the residue <m>r</m> when divided by <m>p</m>.
+        It follows that the <m>p</m> classes <m>C_0</m>, <m>C_1</m>, <m>C_2</m>, <m>\ldots</m>, <m>C_{p-1}</m> include every integer, positive or negative.
+        They are therefore said to form <term>a complete system of classes of residues modulo <m>p</m></term>.
+    </p>
+    <!-- Original: "Example. —" (unnumbered) -->
+    <example xml:id="example-residues-modulo-three">
+        <p>
+            The three classes <m>C_0</m>, <m>C_1</m>, <m>C_2</m> form a complete system of classes of residues modulo 3; indeed, every integer falls under one of the three forms <m>3l</m>, <m>3l + 1</m>, <m>3l + 2</m>.
+        </p>
+    </example>
+</section>

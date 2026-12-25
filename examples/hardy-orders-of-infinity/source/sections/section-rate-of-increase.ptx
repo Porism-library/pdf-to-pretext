@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-rate-of-increase" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title/>
+    <p>
+        The notion of the <q>order</q> or the <q>rate of increase</q> of a function is essentially a relative one.
+        If we wish to say that <q>the rate of increase of <m>f(x)</m> is so and so</q> all we can say is that it is greater than, equal to, or less than that of some other function <m>\phi(x)</m>.
+    </p>
+    <p>
+        Let us suppose that <m>f</m> and <m>\phi</m> are two functions of the continuous variable <m>x</m>, defined for all values of <m>x</m> greater than a given value <m>x_0</m>.
+        Let us suppose further that <m>f</m> and <m>\phi</m> are positive, continuous, and steadily increasing functions which tend to infinity with <m>x</m>; and let us consider the ratio <m>f/\phi</m>.
+        We must distinguish four cases:
+        <ol marker="(i)">
+            <li>
+                <p>
+                    If <m>f/\phi \to \infty</m> with <m>x</m>, we shall say that the rate of increase, or simply the <em>increase</em>, of <m>f</m> is greater than that of <m>\phi</m>, and shall write
+                    <md>f \succ \phi.</md>
+                </p>
+            </li>
+            <li>
+                <p>
+                    If <m>f/\phi \to 0</m>, we shall say that the increase of <m>f</m> is less than that of <m>\phi</m>, and write
+                    <md>f \prec \phi.</md>
+                </p>
+            </li>
+            <li>
+                <p>
+                    If <m>f/\phi</m> remains, for all values of <m>x</m> however large, between two fixed positive numbers <m>\delta</m>, <m>\Delta</m>, so that <m>0 \lt \delta \lt f/\phi \lt \Delta</m>, we shall say that the increase of <m>f</m> is equal to that of <m>\phi</m>, and write
+                    <md>f \asymp \phi.</md>
+                </p>
+                <p>
+                    It may happen, in this case, that <m>f/\phi</m> actually tends to a definite limit.
+                    If this is so, we shall write
+                    <md>f \asympeq \phi.</md>
+                </p>
+                <p>
+                    Finally, if this limit is <em>unity</em>, we shall write
+                    <md>f \sim \phi.</md>
+                </p>
+                <p>
+                    When we can compare the increase of <m>f</m> with that of some standard function <m>\phi</m> by means of a relation of the type <m>f \asymp \phi</m>, we shall say that <m>\phi</m> <em>measures</em>, or simply <em>is</em>, the increase of <m>f</m>.
+                    Thus we shall say that the increase of <m>2x^2 + x + 3</m> is <m>x^2</m>.
+                </p>
+                <p>
+                    It usually happens in applications that <m>f/\phi</m> is monotonic (<ie/> steadily increasing or steadily decreasing) as well as <m>f</m> and <m>\phi</m> themselves.
+                    It is clear that in this case <m>f/\phi</m> must tend to infinity, or zero, or to a positive limit: so that one of the three cases indicated above must occur, and we must have <m>f \succ \phi</m> or <m>f \prec \phi</m> or <m>f \asympeq \phi</m> (not merely <m>f \asymp \phi</m>).
+                    We shall see in a moment that this is not true in general.
+                </p>
+            </li>
+            <li>
+                <p>
+                    It may happen that <m>f/\phi</m> neither tends to infinity nor to zero, nor remains between fixed positive limits.
+                </p>
+                <!-- Original: the next two paragraphs are set in smaller type, the first beside Fig. 1 -->
+                <p>
+                    Suppose, for example, that <m>\phi_1</m>, <m>\phi_2</m> are two continuous and increasing functions such that <m>\phi_1 \succ \phi_2</m>.
+                    A glance at the figure (<xref ref="figure-staircase"/>) will probably show with sufficient clearness how we can construct, by means of a <q>staircase</q> of straight or curved lines, running backwards and forwards between the graphs of <m>\phi_1</m> and <m>\phi_2</m>, the graph of a steadily increasing function <m>f</m> such that <m>f = \phi_1</m> for <m>x = x_1, x_3, \dots</m> and <m>f = \phi_2</m> for <m>x = x_2, x_4, \dots</m>.
+                    Then <m>f/\phi_1 = 1</m> for
+                    <md>x = x_1, x_3, \dots,</md>
+                    but assumes for <m>x = x_2, x_4, \dots</m> values which decrease beyond all limit; while <m>f/\phi_2 = 1</m> for <m>x = x_2, x_4, \dots</m>, but assumes for <m>x = x_1, x_3, \dots</m> values which increase beyond all limit; and <m>f/\phi</m>, where <m>\phi</m> is a function such that <m>\phi_1 \succ \phi \succ \phi_2</m>, as <eg/> <m>\phi = \sqrt{(\phi_1 \phi_2)}</m>, assumes both values which increase beyond all limit and values which decrease beyond all limit.
+                </p>
+                <!-- Original: Fig. 1, beside the paragraph above -->
+                <figure xml:id="figure-staircase">
+                    <caption/>
+                    <image width="55%">
+                        <shortdescription>Three increasing curves, phi one, f, and phi two, with f zigzagging between the other two.</shortdescription>
+                        <description>
+                            <p>Axes O X and O Y.  Two increasing curves rise from the lower left, <m>\phi_1</m> above and steeper, <m>\phi_2</m> below.  The graph of <m>f</m> is a staircase of straight segments running between them: from <m>P_1</m> on <m>\phi_1</m> down to <m>P_2</m> on <m>\phi_2</m>, up to <m>P_3</m> on <m>\phi_1</m>, down to <m>P_4</m> on <m>\phi_2</m>, and then steeply up past <m>\phi_2</m> toward <m>\phi_1</m>.  Vertical lines drop from the four points to <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>x_4</m> on the axis O X.</p>
+                        </description>
+                        <!-- Recreated in PreFigure from the scan (manifest section 7).  Coordinates are the  -->
+                        <!-- figure's own, measured on a 600-dpi render of the crop: one unit is 100 pixels,  -->
+                        <!-- from O.  The curves pass through points read off the render; P1 and P3 lie on    -->
+                        <!-- phi1, P2 and P4 on phi2.  The crop stays in assets/.                             -->
+                        <prefigure xmlns="https://prefigure.org" label="figure-staircase-diagram">
+                            <diagram dimensions="(300,462)" margins="(26,28,34,10)">
+                                <definition>P1=(0.52,2.265)</definition>
+                                <definition>P2=(1.44,2.495)</definition>
+                                <definition>P3=(2.18,4.485)</definition>
+                                <definition>P4=(4.34,5.615)</definition>
+                                <coordinates bbox="(0,0,7.2,11.1)">
+                                    <line at="axis-x" endpoints="((0,0),(6.745,0))" thickness="1.5"/>
+                                    <line at="axis-y" endpoints="((0,0),(0,11.05))" thickness="1.5"/>
+                                    <spline at="phi-one" points="(P1,(0.845,2.625),(1.445,3.435),P3,(2.845,5.44),(3.445,6.44),(4.045,7.6),(4.645,8.935),(5.255,10.555))" stroke="black" thickness="2"/>
+                                    <spline at="phi-two" points="((0.52,1.61),P2,(2.245,3.275),(3.245,4.31),P4,(4.845,6.29),(5.245,6.91),(5.625,7.505))" stroke="black" thickness="1.5"/>
+                                    <polygon at="graph-f" points="(P1,P2,P3,P4,(5.355,9.755))" stroke="black" thickness="1.5"/>
+                                    <line at="ordinate-one" endpoints="((0.52,0),P1)" thickness="1.5"/>
+                                    <line at="ordinate-two" endpoints="((1.44,0),P2)" thickness="1.5"/>
+                                    <line at="ordinate-three" endpoints="((2.18,0),P3)" thickness="1.5"/>
+                                    <line at="ordinate-four" endpoints="((4.34,0),P4)" thickness="1.5"/>
+                                    <label anchor="(0,0)" alignment="sw" offset="(-3,-3)"><m>\mathrm{O}</m></label>
+                                    <label anchor="(6.745,0)" alignment="se" offset="(2,-3)"><m>\mathrm{X}</m></label>
+                                    <label anchor="(0,11.05)" alignment="w" offset="(-4,-6)"><m>\mathrm{Y}</m></label>
+                                    <label anchor="(0.52,0)" alignment="s"><m>x_1</m></label>
+                                    <label anchor="(1.44,0)" alignment="s"><m>x_2</m></label>
+                                    <label anchor="(2.18,0)" alignment="s"><m>x_3</m></label>
+                                    <label anchor="(4.34,0)" alignment="s"><m>x_4</m></label>
+                                    <label anchor="P1" alignment="w"><m>P_1</m></label>
+                                    <label anchor="P2" alignment="se"><m>P_2</m></label>
+                                    <label anchor="P3" alignment="nw"><m>P_3</m></label>
+                                    <label anchor="P4" alignment="se"><m>P_4</m></label>
+                                    <label anchor="(5.255,10.555)" alignment="ne"><m>\phi_1</m></label>
+                                    <label anchor="(5.355,9.2)" alignment="e"><m>f</m></label>
+                                    <label anchor="(5.625,7.505)" alignment="se"><m>\phi_2</m></label>
+                                </coordinates>
+                                <annotations>
+                                    <annotation ref="figure" text="Two increasing curves, phi one above and phi two below, and the graph of f, a staircase of straight segments running between them.">
+                                        <annotation ref="phi-one" text="The curve phi one, the upper and steeper, rising from P one through P three."/>
+                                        <annotation ref="phi-two" text="The curve phi two, the lower, rising through P two and P four."/>
+                                        <annotation ref="graph-f" text="The graph of f: from P one on phi one down to P two on phi two, up to P three on phi one, down to P four on phi two, then steeply upward."/>
+                                        <annotation ref="ordinate-one" text="A vertical line from x one on the axis up to P one."/>
+                                        <annotation ref="ordinate-two" text="A vertical line from x two on the axis up to P two."/>
+                                        <annotation ref="ordinate-three" text="A vertical line from x three on the axis up to P three."/>
+                                        <annotation ref="ordinate-four" text="A vertical line from x four on the axis up to P four."/>
+                                    </annotation>
+                                </annotations>
+                            </diagram>
+                        </prefigure>
+                    </image>
+                </figure>
+                <p>
+                    Later on (v. § 3) we shall meet with cases of this kind in which the functions are defined by explicit analytical formulae.
+                </p>
+            </li>
+        </ol>
+    </p>
+</section>

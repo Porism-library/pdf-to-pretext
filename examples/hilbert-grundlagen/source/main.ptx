@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: David Hilbert, Grundlagen der Geometrie, in: Festschrift zur Feier der Enthüllung   -->
+<!-- des Gauss-Weber-Denkmals in Göttingen, Leipzig: Teubner, 1899.  Scan: Wellesley College Library,       -->
+<!-- Internet Archive item grundlagendergeo00hilb.  Public domain in the US.                               -->
+<!-- Test excerpt: Kapitel I, § 3 (printed pages 6 and 7).                                                 -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <macros>
+        </macros>
+    </docinfo>
+    <article xml:id="article-grundlagen-axiome-der-anordnung">
+        <!-- Original: Kapitel I. Die fünf Axiomgruppen (the chapter; the excerpt is its § 3) -->
+        <title>Die fünf Axiomgruppen</title>
+        <!-- Original: § 3 -->
+        <xi:include href="sections/section-axiome-der-anordnung.ptx"/>
+    </article>
+</pretext>

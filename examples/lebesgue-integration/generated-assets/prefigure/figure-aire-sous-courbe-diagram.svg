@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="figure-aire-sous-courbe-diagram-figure" width="324" height="314" viewBox="0 0 324 314">
+  <defs>
+    <clipPath id="figure-aire-sous-courbe-diagram-__clipPath-0">
+      <rect x="14.0" y="8.0" width="300.0" height="290.0"/>
+    </clipPath>
+    <clipPath id="figure-aire-sous-courbe-diagram-__clipPath-1">
+      <rect x="14.0" y="8.0" width="300.0" height="290.0"/>
+    </clipPath>
+    <marker id="figure-aire-sous-courbe-diagram-arrow-head-end-0d8_None_24_60-black" markerWidth="3.6" markerHeight="3.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse" refX="2.6" refY="1.6">
+      <path d="M 3.6 1.6L 0.0 3.2L 0.7 2.0L 0.7 1.2L 0.0 0.0Z" fill="black" stroke="none"/>
+    </marker>
+    <marker id="figure-aire-sous-courbe-diagram-arrow-head-end-0d8_None_24_60-black-outline" markerWidth="7.6" markerHeight="7.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse" refX="4.6" refY="3.6">
+      <path d="M 6.4 5.4 L 2.8 7.0 A 2 2 0 0 1 0.0 5.2 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 6.4 1.8 A 2 2 0 0 1 6.4 5.4 Z" fill="white" stroke="none"/>
+    </marker>
+  </defs>
+  <line id="figure-aire-sous-courbe-diagram-axis-x" x1="14.0" y1="264.6" x2="314.0" y2="264.6" stroke="black" stroke-width="1" fill="none"/>
+  <line id="figure-aire-sous-courbe-diagram-axis-y" x1="43.7" y1="298.0" x2="43.7" y2="28.0" stroke="black" stroke-width="1" fill="none"/>
+  <path id="figure-aire-sous-courbe-diagram-curve-gamma" d="M 68.8 141.9 L 71.2 138.0 L 73.5 134.2 L 75.7 130.7 L 77.9 127.4 L 80.0 124.3 L 82.2 121.2 L 84.4 118.1 L 86.5 115.0 L 88.7 112.0 L 90.9 109.3 L 93.0 106.7 L 95.2 104.3 L 97.4 102.1 L 99.5 99.9 L 101.7 97.7 L 103.9 95.5 L 106.0 93.3 L 108.2 91.3 L 110.4 89.3 L 112.5 87.4 L 114.7 85.6 L 116.9 84.0 L 119.0 82.4 L 121.2 81.1 L 123.4 79.9 L 125.5 78.8 L 127.7 77.9 L 129.9 77.7 L 132.0 78.0 L 134.2 78.6 L 136.4 79.4 L 138.5 80.6 L 140.7 82.2 L 142.9 84.2 L 145.0 86.4 L 147.2 89.0 L 149.4 91.7 L 151.5 94.5 L 153.7 97.2 L 155.9 99.9 L 158.0 102.3 L 160.2 104.4 L 162.4 106.3 L 164.5 107.8 L 166.7 108.9 L 168.9 109.7 L 171.0 110.5 L 173.2 111.1 L 175.4 110.9 L 177.5 110.0 L 179.7 109.1 L 181.8 108.5 L 184.0 107.9 L 186.2 107.2 L 188.3 106.4 L 190.5 105.5 L 192.7 104.6 L 194.8 103.7 L 197.0 102.7 L 199.2 101.7 L 201.3 100.7 L 203.5 99.7 L 205.7 98.6 L 207.8 97.5 L 210.0 96.4 L 212.2 95.2 L 214.3 94.1 L 216.5 92.9 L 218.7 91.6 L 220.8 90.4 L 223.0 89.1 L 225.2 87.8 L 227.3 86.6 L 229.5 85.3 L 231.7 84.0 L 233.8 82.8 L 236.0 81.4 L 238.2 80.1 L 240.3 78.7 L 242.5 77.3 L 244.7 75.9 L 246.8 74.4 L 249.0 72.9 L 251.2 71.5 L 253.3 70.0 L 255.5 68.5 L 257.7 67.0 L 259.8 65.5 L 262.0 64.0 L 264.2 62.4 L 266.3 60.9 L 268.5 59.4 L 270.7 57.9 L 272.8 56.4 L 275.0 55.0 L 277.2 53.6 L 279.3 52.3 L 281.0 51.1 L 282.1 50.0" stroke="black" stroke-width="1.6" fill="none" clip-path="url(#figure-aire-sous-courbe-diagram-__clipPath-1)"/>
+  <line id="figure-aire-sous-courbe-diagram-ordinate-a" x1="68.8" y1="264.6" x2="68.8" y2="141.9" stroke="black" stroke-width="1" fill="none"/>
+  <line id="figure-aire-sous-courbe-diagram-ordinate-b" x1="231.2" y1="264.6" x2="231.2" y2="83.1" stroke="black" stroke-width="1" fill="none"/>
+  <line id="figure-aire-sous-courbe-diagram-ordinate-c" x1="244.0" y1="264.6" x2="244.0" y2="77.2" stroke="black" stroke-width="1" fill="none"/>
+  <line id="figure-aire-sous-courbe-diagram-upper-bound" x1="115.3" y1="77.8" x2="188.5" y2="77.8" stroke="black" stroke-width="0.8" stroke-dasharray="2 2" fill="none"/>
+  <line id="figure-aire-sous-courbe-diagram-lower-bound" x1="115.3" y1="111.2" x2="188.5" y2="111.2" stroke="black" stroke-width="0.8" stroke-dasharray="2 2" fill="none"/>
+  <line id="figure-aire-sous-courbe-diagram-interval-left" x1="115.3" y1="264.6" x2="115.3" y2="77.8" stroke="black" stroke-width="0.8" stroke-dasharray="2 2" fill="none"/>
+  <line id="figure-aire-sous-courbe-diagram-interval-right" x1="188.5" y1="264.6" x2="188.5" y2="77.8" stroke="black" stroke-width="0.8" stroke-dasharray="2 2" fill="none"/>
+  <line id="figure-aire-sous-courbe-diagram-height-lower" x1="128.5" y1="263.6" x2="128.5" y2="112.2" stroke="black" stroke-width="0.8" stroke-dasharray="4 3" fill="none" marker-end="url(#figure-aire-sous-courbe-diagram-arrow-head-end-0d8_None_24_60-black)" marker-start="url(#figure-aire-sous-courbe-diagram-arrow-head-end-0d8_None_24_60-black)"/>
+  <line id="figure-aire-sous-courbe-diagram-height-upper" x1="178.3" y1="263.6" x2="178.3" y2="78.8" stroke="black" stroke-width="0.8" stroke-dasharray="4 3" fill="none" marker-end="url(#figure-aire-sous-courbe-diagram-arrow-head-end-0d8_None_24_60-black)" marker-start="url(#figure-aire-sous-courbe-diagram-arrow-head-end-0d8_None_24_60-black)"/>
+  <line id="figure-aire-sous-courbe-diagram-height-upper-extension" x1="178.3" y1="77.8" x2="178.3" y2="72.1" stroke="black" stroke-width="0.8" stroke-dasharray="2 2" fill="none"/>
+  <line id="figure-aire-sous-courbe-diagram-interval-length" x1="116.3" y1="247.5" x2="187.5" y2="247.5" stroke="black" stroke-width="0.8" stroke-dasharray="4 3" fill="none" marker-end="url(#figure-aire-sous-courbe-diagram-arrow-head-end-0d8_None_24_60-black)" marker-start="url(#figure-aire-sous-courbe-diagram-arrow-head-end-0d8_None_24_60-black)"/>
+  <g id="figure-aire-sous-courbe-diagram-__label-0" transform="translate(37.7,270.6) translate(-9.0,-0.0)">
+    <g id="figure-aire-sous-courbe-diagram-__g-0">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="9.048px" height="12.456px" role="img" focusable="false" viewBox="0 -666 500 688" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-aire-sous-courbe-diagram-MJX-2-NCM-N-30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:0" data-semantic-speech="0">
+              <use data-c="30" xlink:href="#figure-aire-sous-courbe-diagram-MJX-2-NCM-N-30"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-aire-sous-courbe-diagram-__label-1" transform="translate(68.8,268.6) translate(-4.8,-0.0)">
+    <g id="figure-aire-sous-courbe-diagram-__g-1">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="9.576px" height="8.200px" role="img" focusable="false" viewBox="0 -442 529 453" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-aire-sous-courbe-diagram-MJX-3-NCM-I-1D44E" d="M498 144C498 153 493 158 482 158C474 158 468 151 465 137C445 58 421 18 394 18C377 18 368 32 368 60C368 73 372 97 381 132L438 357C443 376 445 387 445 392C445 412 434 422 412 422C391 422 377 410 370 387C349 424 319 442 281 442C216 442 159 409 109 343C63 281 40 217 40 150C40 63 91-11 175-11C218-11 260 12 300 58C311 20 345-11 392-11C461-11 482 70 498 144M341 374C350 353 355 339 355 330C355 326 354 321 353 314L304 122C301 111 294 99 285 87C248 41 212 18 177 18C138 18 118 48 118 107C118 131 124 167 136 215C157 300 187 357 224 388C244 405 263 413 282 413C309 413 329 400 341 374Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:a" data-semantic-speech="a">
+              <use data-c="1D44E" xlink:href="#figure-aire-sous-courbe-diagram-MJX-3-NCM-I-1D44E"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-aire-sous-courbe-diagram-__label-2" transform="translate(228.9,268.6) translate(-3.9,-0.0)">
+    <g id="figure-aire-sous-courbe-diagram-__g-2">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="7.768px" height="12.760px" role="img" focusable="false" viewBox="0 -694 429 705" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-aire-sous-courbe-diagram-MJX-4-NCM-I-1D44F" d="M281 445C245 445 209 428 174 394L243 679C241 688 238 694 226 694C193 694 120 685 107 684C92 682 84 675 84 660C84 650 93 645 112 645C131 645 157 646 157 632C157 628 152 608 143 571L63 249C52 207 47 173 47 148C47 62 93-11 175-11C240-11 297 22 347 89C392 151 415 216 415 283C415 370 364 445 281 445M279 415C318 415 337 385 337 326C337 299 331 263 319 218C297 133 268 75 233 44C213 27 194 19 175 19C134 19 114 51 114 115C114 137 119 170 129 214L151 304C154 319 159 330 165 338C204 389 242 415 279 415Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:b" data-semantic-speech="b">
+              <use data-c="1D44F" xlink:href="#figure-aire-sous-courbe-diagram-MJX-4-NCM-I-1D44F"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-aire-sous-courbe-diagram-__label-3" transform="translate(243.3,268.6) translate(-3.9,-0.0)">
+    <g id="figure-aire-sous-courbe-diagram-__g-3">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="7.840px" height="8.200px" role="img" focusable="false" viewBox="0 -442 433 453" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-aire-sous-courbe-diagram-MJX-5-NCM-I-1D450" d="M328 325C328 300 341 287 368 287C404 287 427 318 427 354C427 410 368 442 308 442C239 442 176 412 122 353C68 294 41 229 41 159C41 61 106-11 204-11C257-11 304 2 345 27C379 48 404 69 420 90C427 99 430 106 430 109C430 120 425 126 414 126C409 126 404 122 398 114C365 70 324 42 277 30C246 22 223 18 206 18C149 18 121 53 121 122C121 184 150 274 174 317C198 361 249 413 308 413C346 413 372 402 386 381C355 378 328 358 328 325Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:c" data-semantic-speech="c">
+              <use data-c="1D450" xlink:href="#figure-aire-sous-courbe-diagram-MJX-5-NCM-I-1D450"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-aire-sous-courbe-diagram-__label-4" transform="translate(303.7,268.6) translate(-5.2,-0.0)">
+    <g id="figure-aire-sous-courbe-diagram-__g-4">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="10.352px" height="8.200px" role="img" focusable="false" viewBox="0 -442 572 453" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-aire-sous-courbe-diagram-MJX-6-NCM-I-1D465" d="M527 373C527 419 482 442 432 442C389 442 355 419 329 373C308 419 273 442 222 442C173 442 133 419 101 374C74 335 60 306 60 287C60 278 65 273 75 273C84 273 90 278 92 287C111 345 153 413 220 413C253 413 269 392 269 351C269 330 251 252 216 118C199 51 169 18 126 18C112 18 99 21 88 26C114 36 127 54 127 80C127 106 114 119 87 119C54 119 29 91 29 58C29 12 76-11 125-11C167-11 201 12 228 58C247 12 283-11 335-11C383-11 423 12 455 57C482 96 496 125 496 144C496 153 491 158 481 158C472 158 467 153 464 144C447 87 402 18 337 18C304 18 287 38 287 79C287 92 292 120 303 165L337 300C356 375 387 413 431 413C445 413 458 410 469 405C442 396 429 378 429 351C429 325 443 312 470 312C502 312 527 341 527 373Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:x" data-semantic-speech="x">
+              <use data-c="1D465" xlink:href="#figure-aire-sous-courbe-diagram-MJX-6-NCM-I-1D465"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-aire-sous-courbe-diagram-__label-5" transform="translate(36.7,24.0) translate(-8.9,-5.9)">
+    <g id="figure-aire-sous-courbe-diagram-__g-5">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.712px" width="8.872px" height="11.712px" role="img" focusable="false" viewBox="0 -442 490 647" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-aire-sous-courbe-diagram-MJX-7-NCM-I-1D466" d="M163 442C118 442 83 417 58 367C39 328 29 301 29 286C29 277 34 272 45 272C59 272 60 278 64 293C87 372 119 412 160 412C173 412 180 403 180 385C180 369 175 346 164 317C126 214 107 145 107 108C107 32 154-13 231-13C264-13 295-1 323 23C288-109 233-175 158-175C124-175 101-164 89-142C129-140 149-121 149-85C149-60 136-47 109-47C72-47 50-78 50-115C50-170 100-205 158-205C273-205 367-99 392-1L486 377C489 388 490 396 490 401C490 421 479 431 458 431C442 431 429 423 420 408C414 387 409 369 406 354L342 97C332 61 279 16 234 16C196 16 177 41 177 92C177 134 194 198 227 284C240 319 247 343 247 357C247 406 212 442 163 442Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:y" data-semantic-speech="y">
+              <use data-c="1D466" xlink:href="#figure-aire-sous-courbe-diagram-MJX-7-NCM-I-1D466"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-aire-sous-courbe-diagram-__label-6" transform="translate(62.8,139.9) translate(-12.1,-6.3)">
+    <g id="figure-aire-sous-courbe-diagram-__g-6">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="12.072px" height="12.560px" role="img" focusable="false" viewBox="0 -694 667 694" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-aire-sous-courbe-diagram-MJX-8-NCM-SS-1D5A0" d="M540 0L640 0L379 694L287 694L26 0L108 0L184 202L465 202M324 603C329 584 339 554 353 514L441 265L207 265L270 439C299 522 317 576 324 603Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="TeXAtom" data-mjx-texclass="ORD">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="sans-serif" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\mathsf{A};texclass:ORD" data-semantic-speech="sans serif upper A">
+                <use data-c="1D5A0" xlink:href="#figure-aire-sous-courbe-diagram-MJX-8-NCM-SS-1D5A0"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-aire-sous-courbe-diagram-__label-7" transform="translate(227.2,77.1) translate(-12.1,-12.6)">
+    <g id="figure-aire-sous-courbe-diagram-__g-7">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="12.072px" height="12.560px" role="img" focusable="false" viewBox="0 -694 667 694" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-aire-sous-courbe-diagram-MJX-9-NCM-SS-1D5A1" d="M434 364C504 385 583 437 583 518C583 573 554 618 497 651C448 680 393 694 334 694L97 694L97 0L361 0C422 0 477 16 526 48C582 84 610 131 610 190C610 283 517 345 434 364M307 631C350 631 390 623 427 606C475 585 499 555 499 517C499 498 497 485 492 477C485 464 470 449 445 432C409 407 360 394 297 394L187 394L187 631M325 326C371 326 414 315 453 293C499 267 522 233 522 191C522 150 500 117 455 93C418 73 378 63 333 63L187 63L187 326Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="TeXAtom" data-mjx-texclass="ORD">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="sans-serif" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\mathsf{B};texclass:ORD" data-semantic-speech="sans serif upper B">
+                <use data-c="1D5A1" xlink:href="#figure-aire-sous-courbe-diagram-MJX-9-NCM-SS-1D5A1"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-aire-sous-courbe-diagram-__label-8" transform="translate(243.0,69.2) translate(-5.8,-13.0)">
+    <g id="figure-aire-sous-courbe-diagram-__g-8">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="11.568px" height="12.976px" role="img" focusable="false" viewBox="0 -706 639 717" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-aire-sous-courbe-diagram-MJX-10-NCM-SS-1D5A2" d="M491 0C516 7 548 23 587 46L580 124C542 97 511 80 486 72C461 64 428 60 387 60C318 60 262 92 219 155C181 211 162 275 162 347C162 419 181 483 219 540C262 603 318 635 387 635C450 635 508 616 561 579L577 669C515 694 452 706 387 706C294 706 216 669 154 595C95 525 66 442 66 347C66 252 95 169 154 100C216 26 294-11 387-11C429-11 464-7 491 0Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="TeXAtom" data-mjx-texclass="ORD">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="sans-serif" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\mathsf{C};texclass:ORD" data-semantic-speech="sans serif upper C">
+                <use data-c="1D5A2" xlink:href="#figure-aire-sous-courbe-diagram-MJX-10-NCM-SS-1D5A2"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-aire-sous-courbe-diagram-__label-9" transform="translate(283.9,38.7) translate(-5.7,-6.2)">
+    <g id="figure-aire-sous-courbe-diagram-__g-9">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="11.312px" height="12.304px" role="img" focusable="false" viewBox="0 -680 625 680" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-aire-sous-courbe-diagram-MJX-11-NCM-N-393" d="M274 641L376 641C443 641 487 626 509 596C538 555 541 520 550 450L583 450L554 680L33 680L33 641L61 641C96 641 117 639 124 634C131 629 135 617 135 599L135 81C135 63 131 51 124 46C117 41 96 39 61 39L33 39L33 0C59 2 110 3 187 3C274 3 330 2 356 0L356 39L320 39C267 39 238 44 233 55C231 60 230 69 230 82L230 606C230 641 236 641 274 641Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="greekletter" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\Gamma" data-semantic-speech="normal upper Gamma">
+              <use data-c="393" xlink:href="#figure-aire-sous-courbe-diagram-MJX-11-NCM-N-393"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-aire-sous-courbe-diagram-__label-10" transform="translate(135.5,182.8) translate(0.0,-7.7)">
+    <g id="figure-aire-sous-courbe-diagram-__g-10">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -2.856px" width="11.312px" height="15.416px" role="img" focusable="false" viewBox="0 -694 625 851.8" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-aire-sous-courbe-diagram-MJX-12-NCM-I-1D459" d="M173 632L49 119C46 105 44 93 44 84C44 31 83-11 136-11C185-11 220 41 241 145C241 154 236 159 225 159C217 159 211 152 208 138C188 59 165 19 138 19C121 19 113 33 113 60C113 75 115 91 119 107L258 679L258 683C255 690 249 694 242 694C210 694 136 685 124 684C109 682 102 674 102 659C102 650 111 645 130 645C147 645 173 645 173 632Z"/>
+          <path id="figure-aire-sous-courbe-diagram-MJX-12-NCM-I-1D456" d="M284 621C284 648 271 661 244 661C216 661 188 633 188 605C188 578 202 565 229 565C257 565 284 593 284 621M259 138C237 59 205 19 164 19C151 19 144 28 144 47C144 64 173 150 232 306C240 329 244 347 244 360C244 409 210 445 161 445C118 445 84 420 59 369C39 328 29 301 29 288C29 279 34 275 45 275C58 275 60 281 64 295C87 375 118 415 158 415C171 415 178 406 178 387C178 373 175 357 168 338C145 275 121 208 101 155C86 115 78 88 78 74C78 25 114-11 162-11C205-11 239 14 264 64C283 103 293 130 293 145C293 154 288 159 277 159C274 159 259 150 259 138Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="msub" data-semantic-type="subscript" data-semantic-role="latinletter" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:l_i" data-semantic-speech="l Subscript i">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:l" data-semantic-speech="l" data-semantic-prefix="Base">
+                <use data-c="1D459" xlink:href="#figure-aire-sous-courbe-diagram-MJX-12-NCM-I-1D459"/>
+              </g>
+              <g data-mml-node="mi" transform="translate(331,-150) scale(0.707)" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:i" data-semantic-speech="i" data-semantic-prefix="Subscript">
+                <use data-c="1D456" xlink:href="#figure-aire-sous-courbe-diagram-MJX-12-NCM-I-1D456"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-aire-sous-courbe-diagram-__label-11" transform="translate(171.3,171.0) translate(-15.7,-7.7)">
+    <g id="figure-aire-sous-courbe-diagram-__g-11">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -2.856px" width="15.728px" height="15.416px" role="img" focusable="false" viewBox="0 -694 869 851.8" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-aire-sous-courbe-diagram-MJX-13-NCM-SS-1D5AB" d="M94 0L499 0L499 73L233 71L189 71L189 694L94 694Z"/>
+          <path id="figure-aire-sous-courbe-diagram-MJX-13-NCM-I-1D456" d="M284 621C284 648 271 661 244 661C216 661 188 633 188 605C188 578 202 565 229 565C257 565 284 593 284 621M259 138C237 59 205 19 164 19C151 19 144 28 144 47C144 64 173 150 232 306C240 329 244 347 244 360C244 409 210 445 161 445C118 445 84 420 59 369C39 328 29 301 29 288C29 279 34 275 45 275C58 275 60 281 64 295C87 375 118 415 158 415C171 415 178 406 178 387C178 373 175 357 168 338C145 275 121 208 101 155C86 115 78 88 78 74C78 25 114-11 162-11C205-11 239 14 264 64C283 103 293 130 293 145C293 154 288 159 277 159C274 159 259 150 259 138Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="msub" data-semantic-type="subscript" data-semantic-role="latinletter" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:\mathsf{L}_i" data-semantic-speech="sans serif upper L Subscript i">
+              <g data-mml-node="TeXAtom" data-mjx-texclass="ORD">
+                <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="sans-serif" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:\mathsf{L};texclass:ORD" data-semantic-speech="sans serif upper L" data-semantic-prefix="Base">
+                  <use data-c="1D5AB" xlink:href="#figure-aire-sous-courbe-diagram-MJX-13-NCM-SS-1D5AB"/>
+                </g>
+              </g>
+              <g data-mml-node="mi" transform="translate(575,-150) scale(0.707)" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:i" data-semantic-speech="i" data-semantic-prefix="Subscript">
+                <use data-c="1D456" xlink:href="#figure-aire-sous-courbe-diagram-MJX-13-NCM-I-1D456"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-aire-sous-courbe-diagram-__label-12" transform="translate(152.0,242.5) translate(-7.0,-15.7)">
+    <g id="figure-aire-sous-courbe-diagram-__g-12">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -2.856px" width="13.952px" height="15.744px" role="img" focusable="false" viewBox="0 -712 771 869.8" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-aire-sous-courbe-diagram-MJX-14-NCM-I-1D6FF" d="M452 664C452 679 444 689 428 693C377 706 339 712 315 712C244 712 201 672 201 606C201 567 220 511 259 438C156 412 76 321 51 220C46 199 43 178 43 159C43 121 52 87 71 58C101 12 145-11 202-11C244-11 282 8 317 47C372 110 400 190 400 285C400 346 380 402 339 453L332 462C267 546 235 602 235 630C235 636 236 641 239 645C249 663 265 672 288 671C305 671 326 663 351 648C382 629 401 620 408 620C430 620 452 638 452 664M111 131C111 188 125 243 154 297C185 357 225 395 274 410C296 372 311 333 320 294C323 279 324 262 324 245C324 217 321 191 315 166C290 68 252 19 203 19C146 19 111 66 111 131Z"/>
+          <path id="figure-aire-sous-courbe-diagram-MJX-14-NCM-I-1D456" d="M284 621C284 648 271 661 244 661C216 661 188 633 188 605C188 578 202 565 229 565C257 565 284 593 284 621M259 138C237 59 205 19 164 19C151 19 144 28 144 47C144 64 173 150 232 306C240 329 244 347 244 360C244 409 210 445 161 445C118 445 84 420 59 369C39 328 29 301 29 288C29 279 34 275 45 275C58 275 60 281 64 295C87 375 118 415 158 415C171 415 178 406 178 387C178 373 175 357 168 338C145 275 121 208 101 155C86 115 78 88 78 74C78 25 114-11 162-11C205-11 239 14 264 64C283 103 293 130 293 145C293 154 288 159 277 159C274 159 259 150 259 138Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="msub" data-semantic-type="subscript" data-semantic-role="greekletter" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:\delta_i" data-semantic-speech="delta Subscript i">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="greekletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:\delta" data-semantic-speech="delta" data-semantic-prefix="Base">
+                <use data-c="1D6FF" xlink:href="#figure-aire-sous-courbe-diagram-MJX-14-NCM-I-1D6FF"/>
+              </g>
+              <g data-mml-node="mi" transform="translate(477,-150) scale(0.707)" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:i" data-semantic-speech="i" data-semantic-prefix="Subscript">
+                <use data-c="1D456" xlink:href="#figure-aire-sous-courbe-diagram-MJX-14-NCM-I-1D456"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+</svg>

@@ -38,9 +38,9 @@ the maintainers' `runs/`), and the paths in the papers are of that time.
 From the root of the repository:
 
 ```
-skill/pdf-to-pretext/scripts/validate.sh examples/sylow-subgraphs
-skill/pdf-to-pretext/scripts/build.sh examples/sylow-subgraphs html
-skill/pdf-to-pretext/scripts/build.sh examples/sylow-subgraphs pdf
+skill/scan-to-pretext/scripts/validate.sh examples/sylow-subgraphs
+skill/scan-to-pretext/scripts/build.sh examples/sylow-subgraphs html
+skill/scan-to-pretext/scripts/build.sh examples/sylow-subgraphs pdf
 ```
 
 The builds go to `examples/sylow-subgraphs/output/`.

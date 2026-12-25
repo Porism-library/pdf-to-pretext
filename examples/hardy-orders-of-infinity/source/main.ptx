@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: G. H. Hardy, Orders of Infinity: the 'Infinitärcalcül' of Paul du Bois-Reymond, -->
+<!-- Cambridge Tracts in Mathematics and Mathematical Physics 12, Cambridge University Press, 1910.    -->
+<!-- Scan: Cornell University Library, Internet Archive item cu31924001523426.  Public domain in the US. -->
+<!-- This is a test excerpt: Chapter I, articles 1 to 3 (printed pages 1 to 4).                       -->
+<!-- The working papers of the transcription are in ../transcription: manifest.md, notes.md -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <macros>
+        \newcommand{\asympeq}{\mathrel{\genfrac{}{}{0.4pt}{2}{\smile}{\frown}}}
+        </macros>
+    </docinfo>
+
+    <article xml:id="article-orders-of-infinity-introduction">
+        <!-- Original: I. Introduction (the chapter's own heading; the excerpt has no title page) -->
+        <title>Introduction</title>
+
+        <!-- Hardy numbers the articles of a chapter 1, 2, 3, ... with no titles.  A section here -->
+        <!-- is one article, its title left empty, so that PreTeXt's numbers are the original's. -->
+        <!-- Original: 1 -->
+        <xi:include href="sections/section-orders-of-greatness.ptx"/>
+        <!-- Original: 2 -->
+        <xi:include href="sections/section-rate-of-increase.ptx"/>
+        <!-- Original: 3 -->
+        <xi:include href="sections/section-bounded-ratios.ptx"/>
+    </article>
+</pretext>

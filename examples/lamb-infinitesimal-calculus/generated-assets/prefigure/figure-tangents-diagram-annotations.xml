@@ -1,0 +1,66 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="figure-tangents-diagram-figure" speech2="A centre O at the left and two points P and Q of a circle about it at the right, one above the other; the arc P A Q bulges to the right of the chord P Q.  The tangents at P and Q meet at T on the line O T, which crosses the chord P Q at N and the arc at A.">
+      <grouped>figure-tangents-diagram-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>figure-tangents-diagram-radius-p</active>
+        <active>figure-tangents-diagram-radius-q</active>
+        <active>figure-tangents-diagram-line-ot</active>
+        <active>figure-tangents-diagram-chord-pq</active>
+        <active>figure-tangents-diagram-tangents</active>
+        <active>figure-tangents-diagram-arc-paq</active>
+      </children>
+      <components>
+        <active>figure-tangents-diagram-radius-p</active>
+        <active>figure-tangents-diagram-radius-q</active>
+        <active>figure-tangents-diagram-line-ot</active>
+        <active>figure-tangents-diagram-chord-pq</active>
+        <active>figure-tangents-diagram-tangents</active>
+        <active>figure-tangents-diagram-arc-paq</active>
+      </components>
+    </annotation>
+    <annotation id="figure-tangents-diagram-radius-p" speech2="The radius O P.">
+      <active>figure-tangents-diagram-radius-p</active>
+      <position>1</position>
+      <parents>
+        <grouped>figure-tangents-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-tangents-diagram-radius-q" speech2="The radius O Q.">
+      <active>figure-tangents-diagram-radius-q</active>
+      <position>2</position>
+      <parents>
+        <grouped>figure-tangents-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-tangents-diagram-line-ot" speech2="The line O T, through N and A.">
+      <active>figure-tangents-diagram-line-ot</active>
+      <position>3</position>
+      <parents>
+        <grouped>figure-tangents-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-tangents-diagram-chord-pq" speech2="The chord P Q, a side of the inscribed polygon.">
+      <active>figure-tangents-diagram-chord-pq</active>
+      <position>4</position>
+      <parents>
+        <grouped>figure-tangents-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-tangents-diagram-tangents" speech2="The tangents P T and T Q.">
+      <active>figure-tangents-diagram-tangents</active>
+      <position>5</position>
+      <parents>
+        <grouped>figure-tangents-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-tangents-diagram-arc-paq" speech2="The arc P A Q of the circle.">
+      <active>figure-tangents-diagram-arc-paq</active>
+      <position>6</position>
+      <parents>
+        <grouped>figure-tangents-diagram-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

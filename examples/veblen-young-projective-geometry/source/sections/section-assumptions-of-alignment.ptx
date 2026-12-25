@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-assumptions-of-alignment">
+    <title>The assumptions of alignment</title>
+    <p>
+        In the following treatment of projective geometry we have chosen the point and the line as undefined elements.
+        We consider a <em>class</em> (cf. § 2, p. 2) the elements of which we call <em>points</em>, and certain <em>undefined classes of points</em> which we call <em>lines</em>.
+        Here the words <em>point</em> and <em>line</em> are to be regarded as mere symbols devoid of all content except as implied in the assumptions (presently to be made) concerning them, and which <em>may represent any elements for which the latter may be valid propositions.</em>
+        In other words, these elements are not to be considered as having properties in common with the points and lines of ordinary Euclidean geometry, except in so far as such properties are formal logical consequences of explicitly stated assumptions.
+    </p>
+    <p>
+        We shall in the future generally use the capital letters of the alphabet, as <m>A, B, C, P</m>, etc., as names for points, and the small letters, as <m>a, b, c, l</m>, etc., as names for lines.
+        If <m>A</m> and <m>B</m> denote the same point, this will be expressed by the relation <m>A = B</m>; if they represent distinct points, by the relation <m>A \neq B</m>.
+        If <m>A = B</m>, it is sometimes said that <m>A</m> <em>coincides with</em> <m>B</m>, or that <m>A</m> <em>is coincident with</em> <m>B</m>.
+        The same remarks apply to two lines, or indeed to any two elements of the same kind.
+    </p>
+    <p>
+        All the relations used are defined in general logical terms, mainly by means of the relation of <em>belonging to a class</em> and the notion of <em>one-to-one correspondence</em>.
+        In case a point is an element of one of the classes of points which we call lines, we shall express this relation by any one of the phrases: the point <em>is on</em> or <em>lies on</em> or <em>is a point of</em> the line, or <em>is united with</em> the line; the line <em>passes through</em> or <em>contains</em> or <em>is united with</em> the point.
+        We shall often find it convenient to use also the phrase <em>the line is on the point</em> to express this relation.
+        Indeed, all the assumptions and theorems in this chapter will be stated consistently in this way.
+        The reader will quickly become accustomed to this <q>on</q> language, which is introduced with the purpose of exhibiting in its most elegant form one of the most far-reaching theorems of projective geometry (Theorem 11).
+        Two lines which have a point in common are said to <em>intersect in</em> or to <em>meet in</em> that point, or to <em>be on a common point.</em>
+        Also, if two distinct points lie on the same line, the line is said to <em>join</em> the points.
+        Points which are on the same line are said to be <em>collinear</em>; points which are not on the same line are said to be <em>noncollinear.</em>
+        Lines which are on the same point (i.e. contain the same point) are said to be <em>copunctal</em>, or <em>concurrent.</em><fn>The object of this paragraph is simply to define the terms in common use in terms of the general logical notion of belonging to a class. In later portions of this book we may omit the explicit definition of such common terms when such definition is obvious.</fn>
+    </p>
+    <p>
+        Concerning points and lines we now make the following assumptions:
+    </p>
+    <p>
+        The Assumptions of Alignment, A:
+    <dl width="narrow">
+        <li xml:id="assumption-two-points-line-exists">
+            <title>A 1</title>
+            <p>
+                <em>If <m>A</m> and <m>B</m> are distinct points, there is at least one line on both <m>A</m> and <m>B</m>.</em>
+            </p>
+        </li>
+        <li xml:id="assumption-two-points-line-unique">
+            <title>A 2</title>
+            <p>
+                <em>If <m>A</m> and <m>B</m> are distinct points, there is not more than one line on both <m>A</m> and <m>B</m>.</em>
+            </p>
+        </li>
+        <li xml:id="assumption-triangle-transversal">
+            <title>A 3</title>
+            <p>
+                <em>If <m>A, B, C</m> are points not all on the same line, and <m>D</m> and <m>E</m> <m>(D \neq E)</m> are points such that <m>B, C, D</m> are on a line and <m>C, A, E</m> are on a line, there is a point <m>F</m> such that <m>A, B, F</m> are on a line and also <m>D, E, F</m> are on a line</em> (<xref ref="figure-assumption-a3"/>).<fn>The figures are to be regarded as a concrete representation of our science, in which the undefined <q>points</q> and <q>lines</q> of the science are represented by points and lines of ordinary Euclidean geometry (this requires the notion of ideal points; cf. § 3, p. 8). Their function is not merely to exhibit one of the many possible concrete representations, but also to help keep in mind the various relations in question. In using them, however, great care must be exercised not to use any properties of such figures that are not formal logical consequences of the assumptions; in other words, care must be taken that all deductions are made formally from the assumptions and theorems previously derived from the assumptions.</fn>
+            </p>
+        </li>
+    </dl>
+    </p>
+    <!-- Original: Fig. 3, beside Assumption A 3 on page 16 -->
+    <figure xml:id="figure-assumption-a3">
+        <caption/>
+        <image width="45%">
+            <shortdescription>Points A, B, C, D, E, F of Assumption A 3: two lines through C cut by two transversals.</shortdescription>
+            <description><p>Four lines, each extended a little beyond the points on it, and six points marked by small circles: <m>A</m>, <m>B</m>, <m>F</m> on a horizontal line, <m>A</m> at the left, <m>B</m> right of the middle, <m>F</m> at the right; <m>C</m> above, joined to <m>A</m> by a line through <m>E</m> and to <m>B</m> by a line through <m>D</m>; and the line through <m>E</m> and <m>D</m>, which meets the horizontal line at <m>F</m>.</p></description>
+            <prefigure xmlns="https://prefigure.org" label="figure-assumption-a3-diagram">
+                <diagram dimensions="(220,140)" margins="(4,4,4,4)">
+                    <definition>A=(1.50,1.95)</definition>
+                    <definition>B=(7.83,1.95)</definition>
+                    <definition>C=(6.28,6.20)</definition>
+                    <definition>D=(7.113,3.917)</definition>
+                    <definition>E=(4.887,4.962)</definition>
+                    <definition>F=(11.304,1.95)</definition>
+                    <coordinates bbox="(0.3,0.6,12.5,7.6)">
+                        <line at="line-abf" endpoints="((0.38,1.95),(12.15,1.95))" thickness="1.5"/>
+                        <line at="line-cea" endpoints="((7.229,7.044),(0.881,1.399))" thickness="1.5"/>
+                        <line at="line-cdb" endpoints="((5.907,7.223),(8.264,0.760))" thickness="1.5"/>
+                        <line at="line-edf" endpoints="((3.724,5.508),(12.151,1.552))" thickness="1.5"/>
+                        <point at="point-a" p="A" size="3" fill="white"/>
+                        <point at="point-b" p="B" size="3" fill="white"/>
+                        <point at="point-c" p="C" size="3" fill="white"/>
+                        <point at="point-d" p="D" size="3" fill="white"/>
+                        <point at="point-e" p="E" size="3" fill="white"/>
+                        <point at="point-f" p="F" size="3" fill="white"/>
+                        <label anchor="(1.35,2.70)" alignment="c"><m>A</m></label>
+                        <label anchor="(8.65,1.40)" alignment="c"><m>B</m></label>
+                        <label anchor="(7.05,6.18)" alignment="c"><m>C</m></label>
+                        <label anchor="(7.82,4.20)" alignment="c"><m>D</m></label>
+                        <label anchor="(4.92,5.65)" alignment="c"><m>E</m></label>
+                        <label anchor="(11.55,2.70)" alignment="c"><m>F</m></label>
+                    </coordinates>
+                    <annotations>
+                        <annotation ref="figure" text="The configuration of Assumption A 3: points A, B, C not on a line, D on the line BC, E on the line CA, and the point F common to the lines AB and DE.">
+                            <annotation ref="line-abf" text="The line through A, B and F."/>
+                            <annotation ref="line-cea" text="The line through C, E and A."/>
+                            <annotation ref="line-cdb" text="The line through C, D and B."/>
+                            <annotation ref="line-edf" text="The line through E, D and F."/>
+                        </annotation>
+                    </annotations>
+                </diagram>
+            </prefigure>
+        </image>
+    </figure>
+    <p>
+        It should be noted that this set of assumptions is satisfied by the triple system (1), p. 3, and also by the system of quadruples (2), p. 6, as well as by the points and lines of ordinary Euclidean geometry with the notion of <q>points at infinity</q> (cf. § 3, p. 8), and by the <q>analytic projective space</q> described in § 4.
+        Any one of these representations shows that <em>our set of Assumptions A is consistent.</em><fn>In the multiplicity of the possible concrete representations is seen one of the great advantages of the formal treatment quite aside from that of logical rigor. It is clear that there is a great gain in generality as long as the fundamental assumptions are not categorical (cf. p. 6). In the present treatment our assumptions are not made categorical until very late.</fn>
+    </p>
+    <p>
+        The following three theorems are immediate consequences of the first two assumptions.
+    </p>
+    <!-- Original: Theorem 1 -->
+    <theorem xml:id="theorem-two-points-one-line">
+        <statement>
+            <p>
+                Two distinct points are on one and only one line.
+                (<xref ref="assumption-two-points-line-exists" text="title"/>, <xref ref="assumption-two-points-line-unique" text="title"/>)<fn>The symbols placed in parentheses after a theorem indicate the assumptions needed in its proof. The symbol A will be used to denote the whole set of Assumptions A 1, A 2, A 3.</fn>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        The line determined by the points <m>A, B</m> <m>(A \neq B)</m> will often be denoted by the symbol or name <m>AB</m>.
+    </p>
+    <!-- Original: Theorem 2 -->
+    <theorem xml:id="theorem-line-determined-by-any-two-points">
+        <statement>
+            <p>
+                If <m>C</m> and <m>D</m> <m>(C \neq D)</m> are points on the line <m>AB</m>, <m>A</m> and <m>B</m> are points on the line <m>CD</m>.
+                (<xref ref="assumption-two-points-line-exists" text="title"/>, <xref ref="assumption-two-points-line-unique" text="title"/>)
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: Theorem 3 -->
+    <theorem xml:id="theorem-two-lines-one-common-point">
+        <statement>
+            <p>
+                Two distinct lines cannot be on more than one common point.
+                (<xref ref="assumption-two-points-line-unique" text="title"/>)
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Assumption <xref ref="assumption-triangle-transversal" text="title"/> will be used in the derivation of the next theorem.
+        It may be noted that under Assumptions <xref ref="assumption-two-points-line-exists" text="title"/>, <xref ref="assumption-two-points-line-unique" text="title"/> it may be stated more conveniently as follows: If <m>A, B, C</m> are points not all on the same line, the line joining any point <m>D</m> on the line <m>BC</m> to any point <m>E</m> <m>(D \neq E)</m> on the line <m>CA</m> meets the line <m>AB</m> in a point <m>F</m>.
+        This is the form in which this assumption is generally used in the sequel.
+    </p>
+</section>

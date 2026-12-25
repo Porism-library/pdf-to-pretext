@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="figure-staircase-diagram-figure" width="360" height="500" viewBox="0 0 360 500">
+  <defs>
+    <clipPath id="figure-staircase-diagram-__clipPath-0">
+      <rect x="26.0" y="10.0" width="300.0" height="462.0"/>
+    </clipPath>
+    <clipPath id="figure-staircase-diagram-__clipPath-1">
+      <rect x="26.0" y="10.0" width="300.0" height="462.0"/>
+    </clipPath>
+  </defs>
+  <line id="figure-staircase-diagram-axis-x" x1="26.0" y1="472.0" x2="307.0" y2="472.0" stroke="black" stroke-width="1.5" fill="none"/>
+  <line id="figure-staircase-diagram-axis-y" x1="26.0" y1="472.0" x2="26.0" y2="12.1" stroke="black" stroke-width="1.5" fill="none"/>
+  <path id="figure-staircase-diagram-phi-one" d="M 47.7 377.7 L 48.2 377.4 L 48.9 376.8 L 49.7 376.1 L 50.5 375.3 L 51.5 374.3 L 52.5 373.2 L 53.7 371.9 L 54.9 370.5 L 56.2 368.9 L 57.6 367.3 L 59.1 365.4 L 60.6 363.5 L 62.2 361.4 L 63.9 359.3 L 65.7 357.0 L 67.5 354.5 L 69.5 352.0 L 71.4 349.4 L 73.5 346.6 L 75.5 343.8 L 77.7 340.9 L 79.9 337.8 L 82.1 334.7 L 84.5 331.5 L 86.8 328.2 L 89.2 324.8 L 91.6 321.4 L 94.1 317.9 L 96.6 314.3 L 99.1 310.7 L 101.6 307.1 L 104.1 303.5 L 106.6 299.9 L 109.1 296.3 L 111.6 292.8 L 114.1 289.2 L 116.5 285.8 L 118.9 282.3 L 121.3 279.0 L 123.7 275.7 L 126.0 272.4 L 128.3 269.2 L 130.5 266.0 L 132.7 262.9 L 134.9 259.7 L 137.1 256.6 L 139.3 253.5 L 141.4 250.3 L 143.5 247.2 L 145.6 244.0 L 147.7 240.8 L 149.7 237.6 L 151.7 234.3 L 153.8 231.1 L 155.8 227.8 L 157.8 224.4 L 159.8 221.0 L 161.8 217.6 L 163.8 214.2 L 165.8 210.6 L 167.8 207.1 L 169.8 203.5 L 171.8 199.9 L 173.8 196.2 L 175.8 192.4 L 177.8 188.6 L 179.9 184.8 L 181.9 180.9 L 183.9 177.0 L 185.9 173.0 L 188.0 169.0 L 190.0 165.0 L 192.0 160.9 L 194.0 156.7 L 196.1 152.5 L 198.1 148.3 L 200.1 144.1 L 202.1 139.7 L 204.1 135.4 L 206.2 131.0 L 208.2 126.5 L 210.2 122.0 L 212.2 117.4 L 214.2 112.7 L 216.3 108.0 L 218.3 103.2 L 220.3 98.3 L 222.3 93.3 L 224.4 88.3 L 226.4 83.1 L 228.4 77.9 L 230.5 72.6 L 232.5 67.2 L 234.6 61.7 L 236.7 56.1 L 238.7 50.4 L 240.8 44.6 L 242.9 38.7 L 245.0 32.7" stroke="black" stroke-width="2" fill="none" clip-path="url(#figure-staircase-diagram-__clipPath-1)"/>
+  <path id="figure-staircase-diagram-phi-two" d="M 47.7 405.0 L 50.8 401.9 L 53.9 399.0 L 56.9 396.1 L 59.8 393.3 L 62.7 390.5 L 65.5 387.9 L 68.2 385.3 L 70.8 382.7 L 73.4 380.3 L 75.9 377.8 L 78.4 375.4 L 80.9 373.1 L 83.3 370.8 L 85.7 368.5 L 88.0 366.2 L 90.4 364.0 L 92.7 361.7 L 95.0 359.5 L 97.3 357.3 L 99.6 355.0 L 102.0 352.8 L 104.3 350.5 L 106.6 348.3 L 109.0 346.0 L 111.4 343.6 L 113.8 341.3 L 116.3 338.8 L 118.8 336.4 L 121.4 333.9 L 124.0 331.3 L 126.6 328.7 L 129.4 326.0 L 132.1 323.3 L 135.0 320.4 L 137.8 317.5 L 140.8 314.5 L 143.8 311.4 L 146.9 308.2 L 150.0 304.9 L 153.2 301.4 L 156.4 297.9 L 159.8 294.2 L 163.2 290.4 L 166.6 286.5 L 170.1 282.5 L 173.6 278.4 L 177.1 274.3 L 180.6 270.2 L 184.0 266.1 L 187.4 262.1 L 190.7 258.1 L 193.9 254.2 L 197.0 250.4 L 200.0 246.8 L 202.8 243.3 L 205.4 240.1 L 207.8 237.0 L 210.1 234.2 L 212.1 231.6 L 214.0 229.2 L 215.7 227.0 L 217.3 224.9 L 218.8 223.0 L 220.2 221.2 L 221.4 219.4 L 222.7 217.7 L 223.8 216.1 L 224.9 214.5 L 226.0 212.9 L 227.1 211.4 L 228.2 209.7 L 229.3 208.1 L 230.4 206.4 L 231.6 204.6 L 232.7 202.9 L 233.9 201.1 L 235.1 199.2 L 236.3 197.4 L 237.5 195.5 L 238.7 193.6 L 239.9 191.7 L 241.1 189.8 L 242.3 187.9 L 243.5 186.0 L 244.7 184.1 L 245.9 182.2 L 247.1 180.3 L 248.3 178.5 L 249.5 176.6 L 250.6 174.7 L 251.8 172.9 L 252.9 171.1 L 254.1 169.4 L 255.2 167.6 L 256.3 166.0 L 257.3 164.3 L 258.4 162.7 L 259.4 161.1 L 260.4 159.6" stroke="black" stroke-width="1.5" fill="none" clip-path="url(#figure-staircase-diagram-__clipPath-1)"/>
+  <path id="figure-staircase-diagram-graph-f" d="M 47.7 377.7 L 86.0 368.2 L 116.8 285.3 L 206.8 238.3 L 249.1 66.0" stroke="black" stroke-width="1.5" fill="none" clip-path="url(#figure-staircase-diagram-__clipPath-1)"/>
+  <line id="figure-staircase-diagram-ordinate-one" x1="47.7" y1="472.0" x2="47.7" y2="377.7" stroke="black" stroke-width="1.5" fill="none"/>
+  <line id="figure-staircase-diagram-ordinate-two" x1="86.0" y1="472.0" x2="86.0" y2="368.2" stroke="black" stroke-width="1.5" fill="none"/>
+  <line id="figure-staircase-diagram-ordinate-three" x1="116.8" y1="472.0" x2="116.8" y2="285.3" stroke="black" stroke-width="1.5" fill="none"/>
+  <line id="figure-staircase-diagram-ordinate-four" x1="206.8" y1="472.0" x2="206.8" y2="238.3" stroke="black" stroke-width="1.5" fill="none"/>
+  <g id="figure-staircase-diagram-__label-0" transform="translate(19.0,479.0) translate(-14.1,-0.0)">
+    <g id="figure-staircase-diagram-__g-0">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="14.080px" height="13.160px" role="img" focusable="false" viewBox="0 -705 778 727" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-staircase-diagram-MJX-2-NCM-N-4F" d="M388-22C484-22 564 15 628 88C690 158 721 242 721 339C721 436 690 521 629 592C564 667 484 705 388 705C292 705 212 667 148 592C87 521 56 436 56 339C56 242 87 159 148 88C213 15 293-22 388-22M557 575C593 522 611 448 611 353C611 230 585 140 533 84C488 36 440 12 389 12C337 12 288 36 243 85C192 141 166 230 166 353C166 472 193 558 247 609C293 651 340 672 388 672C456 672 512 640 557 575Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="TeXAtom" data-mjx-texclass="ORD">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\mathrm{O};texclass:ORD" data-semantic-speech="normal upper O">
+                <use data-c="4F" xlink:href="#figure-staircase-diagram-MJX-2-NCM-N-4F"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-staircase-diagram-__label-1" transform="translate(313.0,479.0) translate(0.0,-0.0)">
+    <g id="figure-staircase-diagram-__g-1">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.360px" role="img" focusable="false" viewBox="0 -683 750 683" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-staircase-diagram-MJX-3-NCM-N-58" d="M593 3L726 0L726 39L703 39C653 39 634 43 614 72L406 385L540 582C568 623 616 643 684 644L684 683L571 680C528 679 485 680 440 683L440 645C481 643 502 629 502 603C502 598 499 591 493 582L384 420L260 606C255 612 253 616 253 619C253 634 275 643 318 645L318 683C277 680 227 679 169 680L37 683L37 644L60 644C108 644 130 640 148 612L329 339L168 102C141 61 95 39 24 39L24 0C145 3 227 3 268 0L268 38C227 39 206 53 206 80C206 85 209 93 215 102L352 304L505 73L509 64C509 49 488 40 445 38L445 0C486 3 536 4 593 3Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="TeXAtom" data-mjx-texclass="ORD">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\mathrm{X};texclass:ORD" data-semantic-speech="normal upper X">
+                <use data-c="58" xlink:href="#figure-staircase-diagram-MJX-3-NCM-N-58"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-staircase-diagram-__label-2" transform="translate(18.0,18.1) translate(-13.6,-6.2)">
+    <g id="figure-staircase-diagram-__g-2">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.360px" role="img" focusable="false" viewBox="0 -683 750 683" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-staircase-diagram-MJX-4-NCM-N-59" d="M576 610C576 601 573 592 566 582L407 323L231 609C227 616 225 621 225 624C225 637 248 644 294 644L294 683C251 680 201 679 144 680L11 683L11 644L33 644C81 644 101 640 120 610L328 273L328 81C328 63 324 51 316 46C308 41 288 39 253 39L226 39L226 0C252 2 301 3 374 3C447 3 496 2 522 0L522 39L496 39C461 39 440 41 432 46C424 51 420 64 420 83L420 273L611 582C636 623 679 644 738 644L738 683C695 680 662 679 637 680L519 683L519 644C552 644 576 637 576 610Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="TeXAtom" data-mjx-texclass="ORD">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\mathrm{Y};texclass:ORD" data-semantic-speech="normal upper Y">
+                <use data-c="59" xlink:href="#figure-staircase-diagram-MJX-4-NCM-N-59"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-staircase-diagram-__label-3" transform="translate(47.7,476.0) translate(-9.1,-0.0)">
+    <g id="figure-staircase-diagram-__g-3">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -2.712px" width="18.256px" height="10.712px" role="img" focusable="false" viewBox="0 -442 1008.6 592" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-staircase-diagram-MJX-5-NCM-I-1D465" d="M527 373C527 419 482 442 432 442C389 442 355 419 329 373C308 419 273 442 222 442C173 442 133 419 101 374C74 335 60 306 60 287C60 278 65 273 75 273C84 273 90 278 92 287C111 345 153 413 220 413C253 413 269 392 269 351C269 330 251 252 216 118C199 51 169 18 126 18C112 18 99 21 88 26C114 36 127 54 127 80C127 106 114 119 87 119C54 119 29 91 29 58C29 12 76-11 125-11C167-11 201 12 228 58C247 12 283-11 335-11C383-11 423 12 455 57C482 96 496 125 496 144C496 153 491 158 481 158C472 158 467 153 464 144C447 87 402 18 337 18C304 18 287 38 287 79C287 92 292 120 303 165L337 300C356 375 387 413 431 413C445 413 458 410 469 405C442 396 429 378 429 351C429 325 443 312 470 312C502 312 527 341 527 373Z"/>
+          <path id="figure-staircase-diagram-MJX-5-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="msub" data-semantic-type="subscript" data-semantic-role="latinletter" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:x_1" data-semantic-speech="x 1">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:x" data-semantic-speech="x" data-semantic-prefix="Base">
+                <use data-c="1D465" xlink:href="#figure-staircase-diagram-MJX-5-NCM-I-1D465"/>
+              </g>
+              <g data-mml-node="mn" transform="translate(605,-150) scale(0.707)" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:1" data-semantic-speech="1" data-semantic-prefix="Subscript">
+                <use data-c="31" xlink:href="#figure-staircase-diagram-MJX-5-NCM-N-31"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-staircase-diagram-__label-4" transform="translate(86.0,476.0) translate(-9.1,-0.0)">
+    <g id="figure-staircase-diagram-__g-4">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -2.712px" width="18.256px" height="10.712px" role="img" focusable="false" viewBox="0 -442 1008.6 592" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-staircase-diagram-MJX-6-NCM-I-1D465" d="M527 373C527 419 482 442 432 442C389 442 355 419 329 373C308 419 273 442 222 442C173 442 133 419 101 374C74 335 60 306 60 287C60 278 65 273 75 273C84 273 90 278 92 287C111 345 153 413 220 413C253 413 269 392 269 351C269 330 251 252 216 118C199 51 169 18 126 18C112 18 99 21 88 26C114 36 127 54 127 80C127 106 114 119 87 119C54 119 29 91 29 58C29 12 76-11 125-11C167-11 201 12 228 58C247 12 283-11 335-11C383-11 423 12 455 57C482 96 496 125 496 144C496 153 491 158 481 158C472 158 467 153 464 144C447 87 402 18 337 18C304 18 287 38 287 79C287 92 292 120 303 165L337 300C356 375 387 413 431 413C445 413 458 410 469 405C442 396 429 378 429 351C429 325 443 312 470 312C502 312 527 341 527 373Z"/>
+          <path id="figure-staircase-diagram-MJX-6-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="msub" data-semantic-type="subscript" data-semantic-role="latinletter" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:x_2" data-semantic-speech="x 2">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:x" data-semantic-speech="x" data-semantic-prefix="Base">
+                <use data-c="1D465" xlink:href="#figure-staircase-diagram-MJX-6-NCM-I-1D465"/>
+              </g>
+              <g data-mml-node="mn" transform="translate(605,-150) scale(0.707)" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:2" data-semantic-speech="2" data-semantic-prefix="Subscript">
+                <use data-c="32" xlink:href="#figure-staircase-diagram-MJX-6-NCM-N-32"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-staircase-diagram-__label-5" transform="translate(116.8,476.0) translate(-9.1,-0.0)">
+    <g id="figure-staircase-diagram-__g-5">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.000px" width="18.256px" height="11.000px" role="img" focusable="false" viewBox="0 -442 1008.6 607.6" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-staircase-diagram-MJX-7-NCM-I-1D465" d="M527 373C527 419 482 442 432 442C389 442 355 419 329 373C308 419 273 442 222 442C173 442 133 419 101 374C74 335 60 306 60 287C60 278 65 273 75 273C84 273 90 278 92 287C111 345 153 413 220 413C253 413 269 392 269 351C269 330 251 252 216 118C199 51 169 18 126 18C112 18 99 21 88 26C114 36 127 54 127 80C127 106 114 119 87 119C54 119 29 91 29 58C29 12 76-11 125-11C167-11 201 12 228 58C247 12 283-11 335-11C383-11 423 12 455 57C482 96 496 125 496 144C496 153 491 158 481 158C472 158 467 153 464 144C447 87 402 18 337 18C304 18 287 38 287 79C287 92 292 120 303 165L337 300C356 375 387 413 431 413C445 413 458 410 469 405C442 396 429 378 429 351C429 325 443 312 470 312C502 312 527 341 527 373Z"/>
+          <path id="figure-staircase-diagram-MJX-7-NCM-N-33" d="M303 353C369 378 431 441 431 526C431 569 410 604 369 631C333 654 292 666 246 666C201 666 162 654 127 631C88 605 68 571 68 528C68 495 90 472 122 472C154 472 176 495 176 527C176 560 157 578 119 580C145 615 186 633 242 633C302 633 332 598 332 527C332 485 324 450 309 421C282 373 245 364 183 364C171 362 165 357 165 348C165 333 172 333 192 333L235 333C310 333 348 280 348 173C348 88 317 14 241 14C176 14 128 36 99 80C134 79 160 105 160 139C160 173 135 198 101 198C62 198 42 178 42 137C42 88 64 49 108 18C147-9 193-22 244-22C301-22 350-3 393 34C436 71 457 117 457 173C457 267 383 332 303 353Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="msub" data-semantic-type="subscript" data-semantic-role="latinletter" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:x_3" data-semantic-speech="x 3">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:x" data-semantic-speech="x" data-semantic-prefix="Base">
+                <use data-c="1D465" xlink:href="#figure-staircase-diagram-MJX-7-NCM-I-1D465"/>
+              </g>
+              <g data-mml-node="mn" transform="translate(605,-150) scale(0.707)" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:3" data-semantic-speech="3" data-semantic-prefix="Subscript">
+                <use data-c="33" xlink:href="#figure-staircase-diagram-MJX-7-NCM-N-33"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-staircase-diagram-__label-6" transform="translate(206.8,476.0) translate(-9.1,-0.0)">
+    <g id="figure-staircase-diagram-__g-6">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -2.712px" width="18.256px" height="10.712px" role="img" focusable="false" viewBox="0 -442 1008.6 592" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-staircase-diagram-MJX-8-NCM-I-1D465" d="M527 373C527 419 482 442 432 442C389 442 355 419 329 373C308 419 273 442 222 442C173 442 133 419 101 374C74 335 60 306 60 287C60 278 65 273 75 273C84 273 90 278 92 287C111 345 153 413 220 413C253 413 269 392 269 351C269 330 251 252 216 118C199 51 169 18 126 18C112 18 99 21 88 26C114 36 127 54 127 80C127 106 114 119 87 119C54 119 29 91 29 58C29 12 76-11 125-11C167-11 201 12 228 58C247 12 283-11 335-11C383-11 423 12 455 57C482 96 496 125 496 144C496 153 491 158 481 158C472 158 467 153 464 144C447 87 402 18 337 18C304 18 287 38 287 79C287 92 292 120 303 165L337 300C356 375 387 413 431 413C445 413 458 410 469 405C442 396 429 378 429 351C429 325 443 312 470 312C502 312 527 341 527 373Z"/>
+          <path id="figure-staircase-diagram-MJX-8-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="msub" data-semantic-type="subscript" data-semantic-role="latinletter" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:x_4" data-semantic-speech="x 4">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:x" data-semantic-speech="x" data-semantic-prefix="Base">
+                <use data-c="1D465" xlink:href="#figure-staircase-diagram-MJX-8-NCM-I-1D465"/>
+              </g>
+              <g data-mml-node="mn" transform="translate(605,-150) scale(0.707)" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:4" data-semantic-speech="4" data-semantic-prefix="Subscript">
+                <use data-c="34" xlink:href="#figure-staircase-diagram-MJX-8-NCM-N-34"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-staircase-diagram-__label-7" transform="translate(43.7,377.7) translate(-19.5,-7.5)">
+    <g id="figure-staircase-diagram-__g-7">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -2.712px" width="19.520px" height="15.080px" role="img" focusable="false" viewBox="0 -683 1078.6 833" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-staircase-diagram-MJX-9-NCM-I-1D443" d="M555 683L235 683C212 683 201 682 201 660C201 649 212 644 234 644C254 644 294 647 294 631C294 629 293 623 290 613L158 82C152 60 142 47 128 42C121 40 103 39 72 39C50 39 40 37 40 16C40 5 46 0 59 0L184 3L248 2C259 2 299 0 312 0C328 0 336 8 336 24C336 34 325 39 304 39C264 39 244 43 244 52C244 52 245 55 247 68L307 312L472 312C537 312 599 332 657 371C722 414 754 467 754 530C754 629 660 683 555 683M524 644C611 644 654 614 654 554C654 498 626 423 597 397C559 363 509 346 447 346L313 346L379 610C387 644 387 644 429 644Z"/>
+          <path id="figure-staircase-diagram-MJX-9-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="msub" data-semantic-type="subscript" data-semantic-role="latinletter" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:P_1" data-semantic-speech="upper P 1">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:P" data-semantic-speech="upper P" data-semantic-prefix="Base">
+                <use data-c="1D443" xlink:href="#figure-staircase-diagram-MJX-9-NCM-I-1D443"/>
+              </g>
+              <g data-mml-node="mn" transform="translate(675,-150) scale(0.707)" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:1" data-semantic-speech="1" data-semantic-prefix="Subscript">
+                <use data-c="31" xlink:href="#figure-staircase-diagram-MJX-9-NCM-N-31"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-staircase-diagram-__label-8" transform="translate(90.0,372.2) translate(0.0,-0.0)">
+    <g id="figure-staircase-diagram-__g-8">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -2.712px" width="19.520px" height="15.080px" role="img" focusable="false" viewBox="0 -683 1078.6 833" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-staircase-diagram-MJX-10-NCM-I-1D443" d="M555 683L235 683C212 683 201 682 201 660C201 649 212 644 234 644C254 644 294 647 294 631C294 629 293 623 290 613L158 82C152 60 142 47 128 42C121 40 103 39 72 39C50 39 40 37 40 16C40 5 46 0 59 0L184 3L248 2C259 2 299 0 312 0C328 0 336 8 336 24C336 34 325 39 304 39C264 39 244 43 244 52C244 52 245 55 247 68L307 312L472 312C537 312 599 332 657 371C722 414 754 467 754 530C754 629 660 683 555 683M524 644C611 644 654 614 654 554C654 498 626 423 597 397C559 363 509 346 447 346L313 346L379 610C387 644 387 644 429 644Z"/>
+          <path id="figure-staircase-diagram-MJX-10-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="msub" data-semantic-type="subscript" data-semantic-role="latinletter" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:P_2" data-semantic-speech="upper P 2">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:P" data-semantic-speech="upper P" data-semantic-prefix="Base">
+                <use data-c="1D443" xlink:href="#figure-staircase-diagram-MJX-10-NCM-I-1D443"/>
+              </g>
+              <g data-mml-node="mn" transform="translate(675,-150) scale(0.707)" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:2" data-semantic-speech="2" data-semantic-prefix="Subscript">
+                <use data-c="32" xlink:href="#figure-staircase-diagram-MJX-10-NCM-N-32"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-staircase-diagram-__label-9" transform="translate(112.8,281.3) translate(-19.5,-15.4)">
+    <g id="figure-staircase-diagram-__g-9">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.000px" width="19.520px" height="15.360px" role="img" focusable="false" viewBox="0 -683 1078.6 848.6" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-staircase-diagram-MJX-11-NCM-I-1D443" d="M555 683L235 683C212 683 201 682 201 660C201 649 212 644 234 644C254 644 294 647 294 631C294 629 293 623 290 613L158 82C152 60 142 47 128 42C121 40 103 39 72 39C50 39 40 37 40 16C40 5 46 0 59 0L184 3L248 2C259 2 299 0 312 0C328 0 336 8 336 24C336 34 325 39 304 39C264 39 244 43 244 52C244 52 245 55 247 68L307 312L472 312C537 312 599 332 657 371C722 414 754 467 754 530C754 629 660 683 555 683M524 644C611 644 654 614 654 554C654 498 626 423 597 397C559 363 509 346 447 346L313 346L379 610C387 644 387 644 429 644Z"/>
+          <path id="figure-staircase-diagram-MJX-11-NCM-N-33" d="M303 353C369 378 431 441 431 526C431 569 410 604 369 631C333 654 292 666 246 666C201 666 162 654 127 631C88 605 68 571 68 528C68 495 90 472 122 472C154 472 176 495 176 527C176 560 157 578 119 580C145 615 186 633 242 633C302 633 332 598 332 527C332 485 324 450 309 421C282 373 245 364 183 364C171 362 165 357 165 348C165 333 172 333 192 333L235 333C310 333 348 280 348 173C348 88 317 14 241 14C176 14 128 36 99 80C134 79 160 105 160 139C160 173 135 198 101 198C62 198 42 178 42 137C42 88 64 49 108 18C147-9 193-22 244-22C301-22 350-3 393 34C436 71 457 117 457 173C457 267 383 332 303 353Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="msub" data-semantic-type="subscript" data-semantic-role="latinletter" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:P_3" data-semantic-speech="upper P 3">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:P" data-semantic-speech="upper P" data-semantic-prefix="Base">
+                <use data-c="1D443" xlink:href="#figure-staircase-diagram-MJX-11-NCM-I-1D443"/>
+              </g>
+              <g data-mml-node="mn" transform="translate(675,-150) scale(0.707)" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:3" data-semantic-speech="3" data-semantic-prefix="Subscript">
+                <use data-c="33" xlink:href="#figure-staircase-diagram-MJX-11-NCM-N-33"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-staircase-diagram-__label-10" transform="translate(210.8,242.3) translate(0.0,-0.0)">
+    <g id="figure-staircase-diagram-__g-10">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -2.712px" width="19.520px" height="15.080px" role="img" focusable="false" viewBox="0 -683 1078.6 833" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-staircase-diagram-MJX-12-NCM-I-1D443" d="M555 683L235 683C212 683 201 682 201 660C201 649 212 644 234 644C254 644 294 647 294 631C294 629 293 623 290 613L158 82C152 60 142 47 128 42C121 40 103 39 72 39C50 39 40 37 40 16C40 5 46 0 59 0L184 3L248 2C259 2 299 0 312 0C328 0 336 8 336 24C336 34 325 39 304 39C264 39 244 43 244 52C244 52 245 55 247 68L307 312L472 312C537 312 599 332 657 371C722 414 754 467 754 530C754 629 660 683 555 683M524 644C611 644 654 614 654 554C654 498 626 423 597 397C559 363 509 346 447 346L313 346L379 610C387 644 387 644 429 644Z"/>
+          <path id="figure-staircase-diagram-MJX-12-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="msub" data-semantic-type="subscript" data-semantic-role="latinletter" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:P_4" data-semantic-speech="upper P 4">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:P" data-semantic-speech="upper P" data-semantic-prefix="Base">
+                <use data-c="1D443" xlink:href="#figure-staircase-diagram-MJX-12-NCM-I-1D443"/>
+              </g>
+              <g data-mml-node="mn" transform="translate(675,-150) scale(0.707)" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:4" data-semantic-speech="4" data-semantic-prefix="Subscript">
+                <use data-c="34" xlink:href="#figure-staircase-diagram-MJX-12-NCM-N-34"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-staircase-diagram-__label-11" transform="translate(249.0,28.7) translate(0.0,-16.3)">
+    <g id="figure-staircase-diagram-__g-11">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.712px" width="18.688px" height="16.272px" role="img" focusable="false" viewBox="0 -694 1032.6 899" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-staircase-diagram-MJX-13-NCM-I-1D719" d="M385 445C404 524 424 601 442 680L442 683C439 690 434 694 426 694C417 694 411 686 408 671L351 445C276 442 208 414 147 362C82 307 49 243 49 170C49 62 132-7 237-13C218-92 204-149 195-183C194-186 194-189 194-190C194-200 199-205 210-205C221-205 224-199 227-187L271-14C346-11 414 17 475 69C540 125 573 189 573 262C573 369 488 436 385 445M377 415C453 410 501 363 501 283C501 243 492 203 474 164C442 92 369 26 278 17M121 149C121 189 130 229 148 268C180 340 253 405 343 415L244 16C169 22 121 69 121 149Z"/>
+          <path id="figure-staircase-diagram-MJX-13-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="msub" data-semantic-type="subscript" data-semantic-role="greekletter" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:\phi_1" data-semantic-speech="phi 1">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="greekletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:\phi" data-semantic-speech="phi" data-semantic-prefix="Base">
+                <use data-c="1D719" xlink:href="#figure-staircase-diagram-MJX-13-NCM-I-1D719"/>
+              </g>
+              <g data-mml-node="mn" transform="translate(629,-150) scale(0.707)" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:1" data-semantic-speech="1" data-semantic-prefix="Subscript">
+                <use data-c="31" xlink:href="#figure-staircase-diagram-MJX-13-NCM-N-31"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-staircase-diagram-__label-12" transform="translate(253.1,89.1) translate(0.0,-8.2)">
+    <g id="figure-staircase-diagram-__g-12">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.712px" width="9.992px" height="16.472px" role="img" focusable="false" viewBox="0 -705 552 910" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-staircase-diagram-MJX-14-NCM-I-1D453" d="M552 633C552 677 509 705 462 705C400 705 357 665 334 586C329 568 318 517 302 433L237 433C215 433 204 432 204 411C204 400 214 395 235 395L295 395L222 8C211-49 201-91 192-119C180-156 163-175 141-175C126-175 114-171 103-164C135-159 151-140 151-108C151-82 138-69 111-69C77-69 53-99 53-133C53-177 94-205 141-205C166-205 189-195 208-174C240-141 265-94 283-31C294 8 304 46 311 84L369 395L451 395C474 395 484 396 484 419C484 428 474 433 454 433L377 433C383 474 411 625 420 644C430 665 444 675 462 675C477 675 490 671 501 664C470 657 454 639 454 608C454 582 467 569 494 569C528 569 552 599 552 633Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:f" data-semantic-speech="f">
+              <use data-c="1D453" xlink:href="#figure-staircase-diagram-MJX-14-NCM-I-1D453"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="figure-staircase-diagram-__label-13" transform="translate(264.4,163.6) translate(0.0,-0.0)">
+    <g id="figure-staircase-diagram-__g-13">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.712px" width="18.688px" height="16.272px" role="img" focusable="false" viewBox="0 -694 1032.6 899" x="0.0" y="0.0">
+        <defs>
+          <path id="figure-staircase-diagram-MJX-15-NCM-I-1D719" d="M385 445C404 524 424 601 442 680L442 683C439 690 434 694 426 694C417 694 411 686 408 671L351 445C276 442 208 414 147 362C82 307 49 243 49 170C49 62 132-7 237-13C218-92 204-149 195-183C194-186 194-189 194-190C194-200 199-205 210-205C221-205 224-199 227-187L271-14C346-11 414 17 475 69C540 125 573 189 573 262C573 369 488 436 385 445M377 415C453 410 501 363 501 283C501 243 492 203 474 164C442 92 369 26 278 17M121 149C121 189 130 229 148 268C180 340 253 405 343 415L244 16C169 22 121 69 121 149Z"/>
+          <path id="figure-staircase-diagram-MJX-15-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="msub" data-semantic-type="subscript" data-semantic-role="greekletter" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:\phi_2" data-semantic-speech="phi 2">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="greekletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:\phi" data-semantic-speech="phi" data-semantic-prefix="Base">
+                <use data-c="1D719" xlink:href="#figure-staircase-diagram-MJX-15-NCM-I-1D719"/>
+              </g>
+              <g data-mml-node="mn" transform="translate(629,-150) scale(0.707)" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:2" data-semantic-speech="2" data-semantic-prefix="Subscript">
+                <use data-c="32" xlink:href="#figure-staircase-diagram-MJX-15-NCM-N-32"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+</svg>

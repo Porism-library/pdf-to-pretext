@@ -1,0 +1,75 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="figure-staircase-diagram-figure" speech2="Two increasing curves, phi one above and phi two below, and the graph of f, a staircase of straight segments running between them.">
+      <grouped>figure-staircase-diagram-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>figure-staircase-diagram-phi-one</active>
+        <active>figure-staircase-diagram-phi-two</active>
+        <active>figure-staircase-diagram-graph-f</active>
+        <active>figure-staircase-diagram-ordinate-one</active>
+        <active>figure-staircase-diagram-ordinate-two</active>
+        <active>figure-staircase-diagram-ordinate-three</active>
+        <active>figure-staircase-diagram-ordinate-four</active>
+      </children>
+      <components>
+        <active>figure-staircase-diagram-phi-one</active>
+        <active>figure-staircase-diagram-phi-two</active>
+        <active>figure-staircase-diagram-graph-f</active>
+        <active>figure-staircase-diagram-ordinate-one</active>
+        <active>figure-staircase-diagram-ordinate-two</active>
+        <active>figure-staircase-diagram-ordinate-three</active>
+        <active>figure-staircase-diagram-ordinate-four</active>
+      </components>
+    </annotation>
+    <annotation id="figure-staircase-diagram-phi-one" speech2="The curve phi one, the upper and steeper, rising from P one through P three.">
+      <active>figure-staircase-diagram-phi-one</active>
+      <position>1</position>
+      <parents>
+        <grouped>figure-staircase-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-staircase-diagram-phi-two" speech2="The curve phi two, the lower, rising through P two and P four.">
+      <active>figure-staircase-diagram-phi-two</active>
+      <position>2</position>
+      <parents>
+        <grouped>figure-staircase-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-staircase-diagram-graph-f" speech2="The graph of f: from P one on phi one down to P two on phi two, up to P three on phi one, down to P four on phi two, then steeply upward.">
+      <active>figure-staircase-diagram-graph-f</active>
+      <position>3</position>
+      <parents>
+        <grouped>figure-staircase-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-staircase-diagram-ordinate-one" speech2="A vertical line from x one on the axis up to P one.">
+      <active>figure-staircase-diagram-ordinate-one</active>
+      <position>4</position>
+      <parents>
+        <grouped>figure-staircase-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-staircase-diagram-ordinate-two" speech2="A vertical line from x two on the axis up to P two.">
+      <active>figure-staircase-diagram-ordinate-two</active>
+      <position>5</position>
+      <parents>
+        <grouped>figure-staircase-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-staircase-diagram-ordinate-three" speech2="A vertical line from x three on the axis up to P three.">
+      <active>figure-staircase-diagram-ordinate-three</active>
+      <position>6</position>
+      <parents>
+        <grouped>figure-staircase-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-staircase-diagram-ordinate-four" speech2="A vertical line from x four on the axis up to P four.">
+      <active>figure-staircase-diagram-ordinate-four</active>
+      <position>7</position>
+      <parents>
+        <grouped>figure-staircase-diagram-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

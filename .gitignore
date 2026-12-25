@@ -14,8 +14,8 @@
 /corpus/round-trip/*/assets/
 # builds of the worked examples
 /examples/*/output/
-# where PreTeXt is on one machine (see skill/pdf-to-pretext/scripts/check-setup.sh)
-/skill/pdf-to-pretext/config.local
+# where PreTeXt is on one machine (see skill/scan-to-pretext/scripts/check-setup.sh)
+/skill/scan-to-pretext/config.local
 # build and tool residue
 *.log
 __pycache__/

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-limit-of-sequence">
+    <!-- Original: the title carries a footnote, on "definition"; PreTeXt allows none in a title, so it hangs on the first sentence -->
+    <title>The definition of the limit of a sequence</title>
+    <!-- PreTeXt asks for the text before a subsection to be an introduction -->
+    <introduction>
+    <p>
+        Let <m>z_1, z_2, z_3, \ldots</m> be an unending sequence of numbers, real or complex.<fn>A definition equivalent to this was first given by John Wallis.</fn>
+        Then, if a number <m>l</m> exists such that, corresponding to every positive<fn>The number zero is excluded from the class of positive numbers.</fn> number <m>\epsilon</m>, no matter how small, a number <m>n_0</m> can be found, such that
+        <md>|z_n - l| \lt \epsilon</md>
+        for all values of <m>n</m> greater than <m>n_0</m>, <em>the sequence <m>(z_n)</m> is said to tend to the limit <m>l</m> as <m>n</m> tends to infinity.</em>
+    </p>
+    <p>
+        Symbolic forms of the statement<fn>The arrow notation is due to Leathem, <pubtitle>Camb. Math. Tracts</pubtitle>, no. 1.</fn> <q>the limit of the sequence <m>(z_n)</m>, as <m>n</m> tends to infinity, is <m>l</m></q> are:
+        <md>\lim_{n \to \infty} z_n = l, \quad \lim z_n = l, \quad z_n \to l \ \textit{as}\ n \to \infty.</md>
+    </p>
+    <p>
+        If the sequence be such that, given an arbitrary number <m>N</m> (no matter how large), we can find <m>n_0</m> such that <m>|z_n| \gt N</m> for all values of <m>n</m> greater than <m>n_0</m>, we say that <q><m>|z_n|</m> tends to infinity as <m>n</m> tends to infinity,</q> and we write
+        <md>|z_n| \to \infty.</md>
+    </p>
+    <p>
+        In the corresponding case when <m>-x_n \gt N</m> when <m>n \gt n_0</m> we say that <m>x_n \to -\infty</m>.
+    </p>
+    <p>
+        If a sequence of real numbers does not tend to a limit or to <m>\infty</m> or to <m>-\infty</m>, the sequence is said to <em>oscillate</em>.
+    </p>
+    </introduction>
+    <!-- Original: 2·11 -->
+    <subsection xml:id="subsection-order-of">
+        <title>Definition of the phrase <q>of the order of</q></title>
+        <p>
+            If <m>(\zeta_n)</m> and <m>(z_n)</m> are two sequences such that a number <m>n_0</m> exists such that <m>|(\zeta_n / z_n)| \lt K</m> whenever <m>n \gt n_0</m>, where <m>K</m> is <em>independent of <m>n</m></em>, we say that <m>\zeta_n</m> is <q>of the order of</q> <m>z_n</m>, and we write<fn>This notation is due to Landau.</fn>
+            <md>\zeta_n = O(z_n);</md>
+            thus
+            <md>\frac{15n + 19}{1 + n^3} = O\left(\frac{1}{n^2}\right).</md>
+        </p>
+        <p>
+            If <m>\lim (\zeta_n / z_n) = 0</m>, we write <m>\zeta_n = o(z_n)</m>.
+        </p>
+    </subsection>
+</section>

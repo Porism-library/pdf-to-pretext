@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-perimeter-of-circle" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Perimeter of a Circle</title>
+    <p>
+        Another important example occurs in the definition of the <q>perimeter</q> of a circle.
+    </p>
+    <p>
+        If we have any number of points on the circumference of a given circle, then by joining them in order we obtain an inscribed polygon, and by drawing the tangents at the points we obtain a circumscribed polygon.
+        Let <m>\Pi_1</m> be the perimeter of the former polygon, and <m>\Pi_1'</m> that of the latter.
+        It is plain that <m>\Pi_1 \lt \Pi_1'</m>.
+        By taking additional (intervening) points on the several arcs we can form another inscribed polygon of perimeter <m>\Pi_2</m> (say), and a corresponding circumscribed polygon of perimeter <m>\Pi_2'</m>; and it is evident that <m>\Pi_2 \gt \Pi_1</m>, whilst <m>\Pi_2' \lt \Pi_1'</m>.
+        The process can be continued to any extent, and if we imagine it to be followed out according to some definite law, we obtain an ascending sequence of magnitudes
+        <md>\Pi_1,\quad \Pi_2,\quad \Pi_3, \dots,</md>
+        and a descending sequence
+        <md>\Pi_1',\quad \Pi_2',\quad \Pi_3', \dots.</md>
+        Also, every member of the former sequence is less than every member of the second.
+        Hence the former sequence will have an upper limit <m>\Pi</m>, and the latter a lower limit <m>\Pi'</m>, and we can assert that <m>\Pi \ngtr \Pi'</m>.
+    </p>
+    <!-- Original: Fig. 3, inside the paragraph above -->
+    <figure xml:id="figure-polygons">
+        <caption/>
+        <image width="55%">
+            <shortdescription>Inscribed and circumscribed quadrilaterals and octagon of a circle.</shortdescription>
+            <description><p>A circle with four points on it, joined by an inscribed quadrilateral and enclosed by the circumscribed quadrilateral of the tangents at those points, both drawn heavy.  A further point on each of the four arcs gives an inscribed octagon and four more tangents, drawn light, which cut off the corners of the outer quadrilateral.</p></description>
+            <prefigure xmlns="https://prefigure.org" label="figure-polygons-diagram">
+                <diagram dimensions="(260,240)" margins="4">
+                    <coordinates bbox="(-4.4,-4.25,6.15,5.15)">
+                        <circle at="circle" center="(0,0)" radius="3.37" stroke="black" thickness="1"/>
+                        <polygon at="inscribed-four" points="((-2.568,2.183),(2.410,2.356),(1.220,-3.141),(-2.757,-1.938))" closed="yes" stroke="black" thickness="2.5"/>
+                        <polygon at="circumscribed-four" points="((-0.174,4.999),(5.977,-1.293),(-1.240,-4.097),(-4.257,0.196))" closed="yes" stroke="black" thickness="2.5"/>
+                        <polygon at="inscribed-eight" points="((-2.568,2.183),(-0.724,3.291),(2.410,2.356),(3.301,-0.678),(1.220,-3.141),(-0.620,-3.312),(-2.757,-1.938),(-3.369,-0.082))" closed="yes" stroke="black" thickness="1"/>
+                        <line at="tangent-1" endpoints="((-1.832,3.048),(1.103,3.693))" thickness="1"/>
+                        <line at="tangent-2" endpoints="((3.661,1.076),(2.932,-2.476))" thickness="1"/>
+                        <line at="tangent-3" endpoints="((0.325,-3.489),(-1.968,-3.060))" thickness="1"/>
+                        <line at="tangent-4" endpoints="((-3.344,-1.103),(-3.400,1.203))" thickness="1"/>
+                    </coordinates>
+                    <annotations>
+                        <annotation ref="figure" text="A circle with four points on it, joined by an inscribed quadrilateral and enclosed by the circumscribed quadrilateral of the tangents at those points, both drawn heavy.  A further point on each of the four arcs gives an inscribed octagon and four more tangents, drawn light, which cut off the corners of the outer quadrilateral.">
+                            <annotation ref="circle" text="The circle, drawn light."/>
+                            <annotation ref="inscribed-four" text="The inscribed quadrilateral, heavy."/>
+                            <annotation ref="circumscribed-four" text="The circumscribed quadrilateral formed by the tangents at the four points, heavy."/>
+                            <annotation ref="inscribed-eight" text="The inscribed octagon through the four points and one further point on each arc, light."/>
+                        </annotation>
+                    </annotations>
+                </diagram>
+            </prefigure>
+        </image>
+    </figure>
+    <p>
+        We can further shew that if the law of construction of the successive polygons be such that the angle subtended at the centre by any two successive points on the circumference is ultimately less than any assignable magnitude, the limits <m>\Pi</m> and <m>\Pi'</m> are identical.
+        For, let <m>PQ</m> be a side of the inscribed polygon, <m>PT</m> and <m>QT</m> the tangents at <m>P</m> and <m>Q</m>.
+        If <m>PQ</m> meets <m>OT</m> in <m>N</m>, we have
+        <md>\frac{PQ}{TP + TQ} = \frac{PN}{PT} = \frac{ON}{OP}.</md>
+        Now if <m>\Sigma</m> be a symbol of summation extending round the polygons, we have
+        <md>\Pi_s = \Sigma (PQ), \quad \Pi_s' = \Sigma (TP + TQ).</md>
+        Hence, by a known theorem, the ratio
+        <!-- Original: a stray raised mark, like a prime, stands after this denominator; left out (manifest, section 10) -->
+        <md>\frac{\Pi_s}{\Pi'_s} = \frac{\Sigma (PQ)}{\Sigma (TP + TQ)},</md>
+        will be intermediate in value between the greatest and least of the ratios
+        <md>\frac{ON}{OP}.</md>
+        But in the limit, when the angles <m>POQ</m> are indefinitely diminished, each of the ratios <m>ON/OP</m> becomes equal to unity.
+        Hence the limit of <m>\Pi_s</m> is identical with that of <m>\Pi_s'</m>, or <m>\Pi = \Pi'</m>.
+    </p>
+    <!-- Original: Fig. 4, inside the paragraph above -->
+    <figure xml:id="figure-tangents">
+        <caption/>
+        <image width="60%">
+            <shortdescription>A side PQ of an inscribed polygon, the tangents at P and Q meeting at T, and the centre O.</shortdescription>
+            <description><p>A centre <m>O</m> at the left and two points <m>P</m> and <m>Q</m> of the circle at the right, joined to <m>O</m>; the chord <m>PQ</m>, the arc <m>PAQ</m>, and the tangents <m>PT</m> and <m>QT</m>, which meet at <m>T</m> on the line <m>OT</m>; <m>OT</m> crosses the chord at <m>N</m> and the arc at <m>A</m>.</p></description>
+            <prefigure xmlns="https://prefigure.org" label="figure-tangents-diagram">
+                <diagram dimensions="(380,240)" margins="(16,14,14,14)">
+                    <definition>P=(11.457,4.250)</definition>
+                    <definition>Q=(11.457,-4.250)</definition>
+                    <definition>T=(13.033,0.000)</definition>
+                    <coordinates bbox="(-0.3,-4.4,13.5,4.4)">
+                        <line at="radius-p" endpoints="((0,0),P)" thickness="1.5"/>
+                        <line at="radius-q" endpoints="((0,0),Q)" thickness="1.5"/>
+                        <line at="line-ot" endpoints="((0,0),T)" thickness="1"/>
+                        <line at="chord-pq" endpoints="(P,Q)" thickness="2"/>
+                        <polygon at="tangents" points="(P,T,Q)" stroke="black" thickness="2"/>
+                        <arc at="arc-paq" center="(0,0)" radius="12.22" range="(-20.35,20.35)" stroke="black" thickness="1"/>
+                        <label anchor="(0,0)" alignment="w" offset="(-3,0)"><m>\mathsf{O}</m></label>
+                        <label anchor="P" alignment="n"><m>\mathsf{P}</m></label>
+                        <label anchor="Q" alignment="s"><m>\mathsf{Q}</m></label>
+                        <label anchor="T" alignment="e" offset="(3,0)"><m>\mathsf{T}</m></label>
+                        <label anchor="(11.457,0.000)" alignment="sw" offset="(-2,-4)"><m>\mathsf{N}</m></label>
+                        <label anchor="(12.220,0.000)" alignment="sw" offset="(-2,-4)"><m>\mathsf{A}</m></label>
+                    </coordinates>
+                    <annotations>
+                        <annotation ref="figure" text="A centre O at the left and two points P and Q of a circle about it at the right, one above the other; the arc P A Q bulges to the right of the chord P Q.  The tangents at P and Q meet at T on the line O T, which crosses the chord P Q at N and the arc at A.">
+                            <annotation ref="radius-p" text="The radius O P."/>
+                            <annotation ref="radius-q" text="The radius O Q."/>
+                            <annotation ref="line-ot" text="The line O T, through N and A."/>
+                            <annotation ref="chord-pq" text="The chord P Q, a side of the inscribed polygon."/>
+                            <annotation ref="tangents" text="The tangents P T and T Q."/>
+                            <annotation ref="arc-paq" text="The arc P A Q of the circle."/>
+                        </annotation>
+                    </annotations>
+                </diagram>
+            </prefigure>
+        </image>
+    </figure>
+    <p>
+        Finally, whatever be the law of construction of the successive polygons, subject to the above-mentioned condition, the limit obtained is the same.
+        For suppose, for a moment, that in one way we obtain the limit <m>\Pi</m>, and in another the limit <m>P</m>.
+        Regarding <m>\Pi</m> as the limit of an inscribed, and <m>P</m> as that of a circumscribed polygon, it is plain that <m>\Pi \ngtr P</m>.
+        In like manner, regarding <m>P</m> as the limit of an inscribed, and <m>\Pi</m> as that of a circumscribed polygon, it appears that <m>P \ngtr \Pi</m>.
+        Hence <m>\Pi = P</m>.
+    </p>
+    <p>
+        The definite limit to which, as we have here proved, the perimeter of an inscribed (or circumscribed) polygon tends, when each side is ultimately less than any assignable magnitude, is adopted by definition as the <q>perimeter</q> of the circle.
+        The proof that the ratio (<m>\pi</m>) which this limit bears to the diameter is the same for all circles is given in most books on Trigonometry.
+    </p>
+    <p>
+        In a similar manner we may define the length of <em>any</em> arc of a circle less than the whole perimeter, and shew that the length so defined is unique.
+    </p>
+</section>

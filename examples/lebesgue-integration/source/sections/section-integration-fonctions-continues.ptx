@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-integration-fonctions-continues">
+    <title>L'intégration des fonctions continues</title>
+    <p>
+        L'intégration a été définie tout d'abord comme l'opération inverse de la dérivation; c'est l'opération permettant de résoudre le problème des fonctions primitives&#xa0;:
+    </p>
+    <p>
+        <em>Trouver les fonctions <m>F(x)</m> qui admettent pour dérivée une fonction donnée <m>f(x)</m>.</em>
+    </p>
+    <p>
+        On sait que, si ce problème est possible, il l'est d'une infinité de manières, et que toutes les fonctions primitives <m>F(x)</m> d'une même fonction <m>f(x)</m> ne diffèrent que par une constante additive.
+        Ce qu'on se propose, c'est de trouver l'une quelconque des fonctions <m>F(x)</m>.
+        A l'époque où le problème des fonctions primitives fut posé sous la forme que j'indique, c'est-à-dire à l'époque de Newton et de Leibnitz, le mot <em>fonction</em> avait un sens assez mal défini.
+        On appelait ainsi, le plus souvent, une quantité <m>y</m> liée à la variable <m>x</m> par une équation où intervenait un certain nombre des symboles d'opérations que l'on avait l'habitude de considérer.
+        Les principales de ces opérations étaient&#xa0;: les opérations arithmétiques (addition, soustraction, multiplication, division, extraction de racines), les opérations trigonométriques (avec les signes sin, cos, tang, arc sin, arc cos, arc tang), les opérations logarithmiques et exponentielles (avec les signes log, <m>a^x</m>).
+    </p>
+    <p>
+        Pour un grand nombre de fonctions exprimées de cette manière on avait pu exprimer, de la même manière, les fonctions primitives, de sorte qu'il apparaissait comme certain que toute fonction admet une fonction primitive.
+        D'ailleurs on pouvait répondre à qui doutait de cette proposition.
+    </p>
+    <p>
+        Soit (<xref ref="figure-aire-sous-courbe"/>) la courbe <m>\Gamma</m>, <m>y = f(x)</m>, représentant la fonction donnée <m>f(x)</m>; les axes sont rectangulaires.
+        Supposons pour simplifier <m>f(x)</m> positive; soient <m>aA</m>, <m>bB</m> deux parallèles à l'axe des <m>y</m>, d'abscisses <m>a</m> et <m>x</m>.
+        Ces deux parallèles, l'arc <m>AB</m> de <m>\Gamma</m>, le segment <m>ab</m> de <m>Ox</m>, limitent un domaine d'aire <m>S(x)</m>.
+        En évaluant l'accroissement <m>bBCc</m> de cette aire, on voit que <m>f(x)</m> est la dérivée de <m>S(x)</m><fn>Pour la démonstration et pour le cas où <m>f(x)</m> n'est pas toujours positive <em>voir</em> Goursat, <pubtitle>Cours d'Analyse mathématique</pubtitle>, t. I, Chap. IV, ou Humbert, <pubtitle>Cours d'Analyse professé à l'École Polytechnique</pubtitle>, t. I, 2e Partie, Chap. III.</fn>.
+    </p>
+    <!-- Original: Fig. 1, inside the paragraph above, on page 2 -->
+    <figure xml:id="figure-aire-sous-courbe">
+        <caption/>
+        <image width="50%">
+            <shortdescription>La courbe Gamma, l'aire sous l'arc AB, et un intervalle partiel avec les bornes inférieure et supérieure de f.</shortdescription>
+            <description><p>Les axes <m>Ox</m> et <m>Oy</m>, et la courbe <m>\Gamma</m>, qui part du point <m>A</m> au-dessus de <m>a</m>, monte jusqu'à un maximum, redescend à un minimum, puis monte de nouveau en passant par <m>B</m> et <m>C</m>, au-dessus de <m>b</m> et de <m>c</m>.  Les segments verticaux <m>aA</m>, <m>bB</m>, <m>cC</m> sont tracés.  Entre <m>a</m> et <m>b</m>, un intervalle partiel de longueur <m>\delta_i</m>, marqué par une flèche double en pointillé, contient le maximum et le minimum de la courbe; deux droites horizontales en pointillé, tangentes à la courbe en ces deux points, forment avec les verticales de l'intervalle deux rectangles, de hauteurs <m>l_i</m> et <m>L_i</m>, marquées par des flèches doubles verticales en pointillé.</p></description>
+            <prefigure xmlns="https://prefigure.org" label="figure-aire-sous-courbe-diagram">
+                <diagram dimensions="(300,290)" margins="(14,16,10,8)">
+                    <definition>A=(1.10,4.59)</definition>
+                    <definition>B=(8.22,6.79)</definition>
+                    <definition>C=(8.78,7.01)</definition>
+                    <definition>curve=((1.10,4.590),(1.32,4.891),(1.52,5.157),(1.72,5.402),(1.92,5.644),(2.12,5.864),(2.32,6.051),(2.52,6.224),(2.72,6.395),(2.92,6.555),(3.12,6.699),(3.32,6.824),(3.52,6.920),(3.72,6.990),(3.92,6.970),(4.12,6.904),(4.32,6.774),(4.52,6.589),(4.72,6.374),(4.92,6.161),(5.12,5.982),(5.32,5.855),(5.52,5.786),(5.72,5.740),(5.92,5.804),(6.12,5.853),(6.32,5.911),(6.52,5.980),(6.72,6.056),(6.92,6.135),(7.12,6.219),(7.32,6.306),(7.52,6.397),(7.72,6.495),(7.92,6.595),(8.12,6.695),(8.32,6.795),(8.52,6.899),(8.72,7.009),(8.92,7.124),(9.12,7.240),(9.32,7.355),(9.52,7.475),(9.72,7.597),(9.92,7.716),(10.12,7.832),(10.32,7.939),(10.45,8.030))</definition>
+                    <coordinates bbox="(-1.3,-1.25,11.85,9.6)">
+                        <line at="axis-x" endpoints="((-1.3,0),(11.85,0))" thickness="1"/>
+                        <line at="axis-y" endpoints="((0,-1.25),(0,8.85))" thickness="1"/>
+                        <spline at="curve-gamma" points="curve" stroke="black" thickness="1.6"/>
+                        <line at="ordinate-a" endpoints="((1.10,0),A)" thickness="1"/>
+                        <line at="ordinate-b" endpoints="((8.22,0),B)" thickness="1"/>
+                        <line at="ordinate-c" endpoints="((8.78,0),C)" thickness="1"/>
+                        <line at="upper-bound" endpoints="((3.14,6.99),(6.35,6.99))" dash="2 2" thickness="0.8"/>
+                        <line at="lower-bound" endpoints="((3.14,5.74),(6.35,5.74))" dash="2 2" thickness="0.8"/>
+                        <line at="interval-left" endpoints="((3.14,0),(3.14,6.99))" dash="2 2" thickness="0.8"/>
+                        <line at="interval-right" endpoints="((6.35,0),(6.35,6.99))" dash="2 2" thickness="0.8"/>
+                        <line at="height-lower" endpoints="((3.72,0),(3.72,5.74))" dash="4 3" thickness="0.8" arrows="2"/>
+                        <line at="height-upper" endpoints="((5.90,0),(5.90,6.99))" dash="4 3" thickness="0.8" arrows="2"/>
+                        <line at="height-upper-extension" endpoints="((5.90,6.99),(5.90,7.20))" dash="2 2" thickness="0.8"/>
+                        <line at="interval-length" endpoints="((3.14,0.64),(6.35,0.64))" dash="4 3" thickness="0.8" arrows="2"/>
+                        <label anchor="(0,0)" alignment="sw" offset="(-2,-2)"><m>0</m></label>
+                        <label anchor="(1.10,0)" alignment="s"><m>a</m></label>
+                        <label anchor="(8.12,0)" alignment="s"><m>b</m></label>
+                        <label anchor="(8.75,0)" alignment="s"><m>c</m></label>
+                        <label anchor="(11.40,0)" alignment="s"><m>x</m></label>
+                        <label anchor="(0,9.0)" alignment="w" offset="(-3,0)"><m>y</m></label>
+                        <label anchor="A" alignment="w" offset="(-2,2)"><m>\mathsf{A}</m></label>
+                        <label anchor="B" alignment="nw" offset="(0,2)"><m>\mathsf{B}</m></label>
+                        <label anchor="C" alignment="n" offset="(-1,4)"><m>\mathsf{C}</m></label>
+                        <label anchor="(10.53,8.45)" alignment="c"><m>\Gamma</m></label>
+                        <label anchor="(3.72,3.06)" alignment="e" offset="(3,0)"><m>l_i</m></label>
+                        <label anchor="(5.90,3.50)" alignment="w" offset="(-3,0)"><m>\mathsf{L}_i</m></label>
+                        <label anchor="(4.75,0.64)" alignment="n" offset="(0,1)"><m>\delta_i</m></label>
+                    </coordinates>
+                    <annotations>
+                        <annotation ref="figure" text="Les axes Ox et Oy, et la courbe Gamma, avec l'aire comprise entre l'arc AB et le segment ab, et un intervalle partiel de longueur delta i entre a et b.">
+                            <annotation ref="curve-gamma" text="La courbe Gamma, de A à droite de C: elle monte à un maximum, redescend à un minimum, puis remonte en passant par B et C."/>
+                            <annotation ref="ordinate-a" text="Le segment vertical aA."/>
+                            <annotation ref="ordinate-b" text="Le segment vertical bB."/>
+                            <annotation ref="ordinate-c" text="Le segment vertical cC."/>
+                            <annotation ref="interval-length" text="L'intervalle partiel, de longueur delta i, marqué par une flèche double en pointillé."/>
+                            <annotation ref="height-lower" text="La hauteur l i, du minimum de la courbe sur l'intervalle partiel."/>
+                            <annotation ref="height-upper" text="La hauteur L i, du maximum de la courbe sur l'intervalle partiel."/>
+                        </annotation>
+                    </annotations>
+                </diagram>
+            </prefigure>
+        </image>
+    </figure>
+    <p>
+        Remarquons que dans les considérations précédentes le mot <em>fonction</em> a déjà reçu une extension considérable.
+        La relation entre <m>S(x)</m> et <m>x</m> est en effet une relation géométrique et non plus une relation algébrique-trigonométrique-logarithmique.
+        De telles relations étaient encore considérées comme définissant des fonctions; seulement, on distinguait soigneusement entre les figures géométriques définies à l'aide de lois exprimables par des égalités géométriques et les figures qui n'étaient pas définies ainsi.
+        Les courbes <m>y = f(x)</m> de la première espèce ou courbes géométriques définissaient des fonctions <m>f(x)</m>; les courbes de la seconde espèce ou courbes arbitraires ne définissaient pas de vraies fonctions.
+        Lorsqu'on employait le mot <em>fonction</em> pour ces deux espèces de correspondance entre <m>y</m> et <m>x</m>, on distinguait les premières en les appelant <em>fonctions continues</em><fn>Cette continuité est connue sous le nom de <em>continuité eulérienne</em>.</fn>.
+    </p>
+    <p>
+        Il y avait aussi une catégorie intermédiaire de fonctions, celles qui étaient représentées à l'aide de plusieurs arcs de courbes géométriques; on les considérait plus volontiers comme formées de parties de fonctions.
+    </p>
+    <p>
+        Les fonctions <em>continues</em> étaient les vraies fonctions.
+        On donnait ainsi au mot <em>fonction</em> un sens assez restreint parce qu'on croyait que toute fonction continue, définie géométriquement ou non, était susceptible d'une définition analytique, de la nature de celles dont il a été parlé précédemment, et qu'on croyait cela impossible pour les fonctions non continues.
+    </p>
+    <p>
+        Mais Fourier montra que les séries trigonométriques, qui pouvaient être employées dans des cas étendus à la représentation des fonctions continues, pouvaient servir aussi à la représentation de fonctions non continues formées de parties de fonctions.
+        En particulier une fonction nulle de <m>0</m> à <m>\pi</m>, égale à <m>1</m> de <m>\pi</m> à <m>2\pi</m>, admet un développement trigonométrique convergent.
+        Le seul critère, permettant de distinguer les vraies fonctions des fausses, disparaissait.
+        Il fallait, ou bien étendre le sens du mot <em>fonction</em>, ou bien restreindre la catégorie des expressions algébriques, trigonométriques, exponentielles qui pouvaient servir à définir des fonctions.
+    </p>
+    <p>
+        Cauchy remarqua que les difficultés qui résultent des recherches de Fourier se présentent même lorsqu'on ne se sert que d'expressions très simples, c'est-à-dire que, suivant le procédé employé pour donner une fonction, elle apparaît comme continue ou non.
+        Cauchy cite, comme exemple, la fonction égale à <m>+x</m> pour <m>x</m> positif, à <m>-x</m> pour <m>x</m> négatif.
+        Cette fonction n'est pas continue, elle est formée de parties des deux fonctions continues <m>+x</m> et <m>-x</m>; elle apparaît au contraire comme continue quand on la note <m>+\sqrt{x^2}</m>.
+    </p>
+    <p>
+        Pour conserver aux mots <em>fonction continue</em> leur sens primitif, il aurait donc fallu ne considérer que des expressions analytiques très particulières<!-- Original: this footnote is two paragraphs; fn holds no p (manifest, section 11) --><fn>C'est ce que fait M. Méray qui donne au mot <em>fonction</em> un sens très voisin de celui qu'on donnait autrefois aux mots <em>fonction continue</em>. M. Méray définit les fonctions par les séries de Taylor et le prolongement analytique; lorsqu'on adopte les définitions de M. Méray, l'existence des fonctions primitives résulte immédiatement des propriétés des séries entières. Mais, si l'on applique les définitions de M. Méray aux fonctions de la variable complexe, on se trouve conduit nécessairement, comme me l'a fait remarquer M. Borel, à considérer des fonctions discontinues d'une variable réelle. Par exemple, lorsqu'une série de Taylor est convergente sur son cercle de convergence, ses valeurs, sur ce cercle, peuvent définir deux fonctions réelles discontinues de l'argument.</fn>; Cauchy préféra modifier considérablement les définitions.
+    </p>
+    <p>
+        <em>Pour Cauchy <m>y</m> est fonction de <m>x</m> quand, à chacun des états de grandeur de <m>x</m>, correspond un état de grandeur parfaitement déterminé de <m>y</m>.</em>
+    </p>
+    <p>
+        Cette définition paraît la même que celle donnée plus tard par Riemann, mais en réalité les correspondances que Cauchy considère sont encore celles qu'on peut établir à l'aide d'expressions analytiques, car, après avoir défini les fonctions, Cauchy ajoute&#xa0;: les fonctions sont dites explicites si l'équation qui lie <m>x</m> à <m>y</m> est résolue en <m>y</m>, et implicites si cela n'a pas lieu.
+        Le fait que les correspondances sont établies à l'aide d'expressions analytiques n'intervient jamais dans les raisonnements de Cauchy, de sorte que les propriétés obtenues par Cauchy s'appliquent immédiatement ainsi que leurs démonstrations aux fonctions satisfaisant à la définition de Riemann<fn>Je ne veux pas dire que la définition de Cauchy soit moins générale que celle de Riemann; on ne connaît actuellement aucune fonction riemannienne qui n'admette pas de représentation analytique. Seulement, s'il existe des fonctions qui satisfont à la définition de Riemann, sans satisfaire à celle de Cauchy, elles ne seront pas exclues des raisonnements.</fn>.
+    </p>
+    <p>
+        <em>Pour Cauchy une fonction <m>f(x)</m> est continue pour la valeur <m>x_0</m> si, quel que soit le nombre positif <m>\varepsilon</m>, on peut trouver un nombre <m>\eta(\varepsilon)</m> tel que l'inégalité <m>|h| \leqq \eta(\varepsilon)</m> entraîne</em>
+        <md>|f(x_0 + h) - f(x_0)| \leqq \varepsilon;</md>
+        <em>la fonction <m>f(x)</m> est continue dans <m>(a, b)</m> si la correspondance entre <m>\varepsilon</m> et <m>\eta(\varepsilon)</m> peut être choisie indépendamment du nombre <m>x_0</m>, quelconque dans <m>(a, b)</m>.</em>
+    </p>
+    <p>
+        On reconnaît là les définitions aujourd'hui classiques.
+    </p>
+    <p>
+        Pour démontrer l'existence des fonctions primitives des fonctions continues, il suffit de reprendre la démonstration géométrique indiquée précédemment.
+        Dans cette démonstration on a fait appel à la notion d'aire.
+        Cette notion, déjà assez peu claire lorsqu'il s'agit de domaines limités par des courbes géométriques simples comme le cercle ou l'ellipse, le devient moins encore lorsqu'il s'agit des domaines intervenant dans la démonstration qui nous occupe.
+    </p>
+    <p>
+        Les courbes <m>\Gamma</m> qui limitent ces domaines ne sont plus nécessairement des courbes géométriques, elles peuvent être formées de parties de courbes géométriques (<m>y = +\sqrt{x^2}</m>); on sait donc qu'elles peuvent être compliquées sans savoir où s'arrête cette complication.
+        Aussi Cauchy crut devoir préciser ce que l'on doit entendre par le nombre <m>S(x)</m> de la démonstration précédente<fn>C'est-à-dire qu'il crut devoir définir l'aire d'une façon précise.</fn>; il lui suffit pour cela de reprendre les opérations qui servaient ordinairement à calculer des valeurs approchées de <m>S(x)</m> considérée comme aire et de démontrer que ces calculs conduisaient à un nombre limite.
+        On a ainsi la démonstration maintenant classique de l'existence des fonctions primitives.
+    </p>
+    <p>
+        Soit <m>(a, X)</m> l'intervalle que nous considérons.
+        Divisons <m>(a, X)</m> en intervalles partiels à l'aide des nombres croissants
+        <md>a_0 = a,\; a_1,\; a_2,\; \dots,\; a_{n-1},\; a_n = X;</md>
+        et formons la somme
+        <md>S = (a_1 - a_0) f(x_1) + (a_2 - a_1) f(x_2) + \dots + (a_n - a_{n-1}) f(x_n),</md>
+        où <m>x_i</m> est un nombre quelconque compris entre <m>a_{i-1}</m> et <m>a_i</m>.
+        On démontre que <m>S</m> tend vers un nombre déterminé <m>S(X)</m> quand le maximum de <m>a_{i-1} - a_i</m> tend vers zéro d'une manière quelconque<fn><em>Voir</em>, par exemple, les deux Ouvrages cités page 2 ou le Tome I du <pubtitle>Traité d'Analyse</pubtitle> de M. Picard.</fn>.
+    </p>
+    <p>
+        Le nombre <m>S(X)</m> ainsi obtenu s'appelle l'<em>intégrale définie</em> de la fonction <m>f(x)</m> dans l'intervalle <m>(a, X)</m>.
+        Depuis Fourier, on le représente par la notation <m>\displaystyle\int_a^X f(x)\, dx</m>.
+    </p>
+    <p>
+        Ce symbole n'a jusqu'à présent de sens que dans les intervalles positifs <m>(a, X)</m>, <m>(X \geqq a)</m>; par définition, on pose
+        <md>\int_a^X f(x)\, dx + \int_X^a f(x)\, dx = 0.</md>
+    </p>
+    <p>
+        Il est évident que l'on a, quels que soient <m>a</m>, <m>b</m>, <m>c</m>,
+        <md>\int_a^b + \int_b^c + \int_c^a = 0.</md>
+    </p>
+    <p>
+        Remarquons encore que si <m>L</m> et <m>l</m> sont les limites supérieure et inférieure de <m>f(x)</m> dans <m>(a, b)</m>, <m>\displaystyle\int_a^b f(x)\, dx</m> est comprise entre <m>L(b - a)</m> et <m>l(b - a)</m>.
+        La fonction continue <m>f(x)</m> prenant toutes les valeurs entre <m>l</m> et <m>L</m>, y compris les valeurs <m>l</m> et <m>L</m>, on peut écrire
+        <md>\int_a^b f(x)\, dx = (b - a) f(\xi),</md>
+        <m>\xi</m> étant compris entre <m>a</m> et <m>b</m><fn>Cette démonstration n'exclut pas les égalités <m>\xi = a</m>, <m>\xi = b</m>. Dans certains cas il est bon de prévoir qu'on peut choisir <m>\xi</m> différent de <m>a</m> et <m>b</m>; la démonstration est immédiate.</fn>, c'est le théorème des accroissements finis.
+    </p>
+    <p>
+        Le nombre <m>S(X)</m> étant maintenant défini d'une manière précise, on démontre l'existence de la fonction primitive de <m>f(x)</m> sans difficulté.
+        En effet, on a
+        <md>\frac{S(x_0 + h) - S(x_0)}{h} = \frac{1}{h} \int_{x_0}^{x_0 + h} f(x)\, dx = f(x_0 + \theta h),</md>
+        égalité qui démontre que la fonction <m>S(x)</m> est continue et a pour dérivée <m>f(x)</m>.
+    </p>
+    <p>
+        La fonction <m>S(X)</m> qui figure dans la démonstration précédente ou plus exactement la fonction
+        <md>S(X) + K = K + \int_a^X f(x)\, dx = K_1 + \int_\alpha^X f(x)\, dx,</md>
+        dans laquelle <m>K</m> et <m>K_1</m> sont des constantes quelconques et <m>\alpha</m> une valeur de <m>x</m> prise dans l'intervalle où <m>f(x)</m> est définie, s'appelle l'<em>intégrale indéfinie</em> de la fonction <m>f(x)</m> et se note <m>\displaystyle\int f(x)\, dx</m>.
+        On voit que l'intégrale indéfinie d'une fonction <m>f(x)</m> est la fonction <m>F(x)</m> la plus générale telle que l'on ait, quels que soient <m>\alpha</m> et <m>\beta</m> dans l'intervalle où <m>f(x)</m> est définie,
+        <!-- Original: (1) -->
+        <md><mrow xml:id="equation-integrale-indefinie" number="yes">F(\beta) - F(\alpha) = \int_\alpha^\beta f(x)\, dx.</mrow></md>
+    </p>
+    <p>
+        On voit aussi que, pour les fonctions continues, il y a identité entre les intégrales indéfinies et les fonctions primitives<fn>Cela ne serait plus vrai si l'on n'introduisait pas la constante <m>K</m> dans la définition de l'intégrale indéfinie.</fn>.
+    </p>
+</section>

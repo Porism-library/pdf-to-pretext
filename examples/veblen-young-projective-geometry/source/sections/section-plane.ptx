@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-plane">
+    <title>The plane</title>
+    <!-- Original: "Definition." run in after the article's heading -->
+    <definition xml:id="definition-plane">
+        <statement>
+            <p>
+                If <m>P, Q, R</m> are three points not on the same line, and <m>l</m> is a line joining <m>Q</m> and <m>R</m>, the class <m>\mathsf{S}_2</m> of all points on the lines joining <m>P</m> to the points of <m>l</m> is called the <term>plane</term> determined by <m>P</m> and <m>l</m>.
+            </p>
+        </statement>
+    </definition>
+    <p>
+        We shall use the small letters of the Greek alphabet, <m>\alpha, \beta, \gamma, \pi</m>, etc., as names for planes.
+        It follows at once from the definition that <m>P</m> and every point of <m>l</m> are points of the plane determined by <m>P</m> and <m>l</m>.
+    </p>
+    <!-- Original: Theorem 4 -->
+    <theorem xml:id="theorem-line-in-plane">
+        <statement>
+            <p>
+                If <m>A</m> and <m>B</m> are points on a plane <m>\pi</m>, then every point on the line <m>AB</m> is on <m>\pi</m>.
+                (A)
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Let the plane <m>\pi</m> under consideration be determined by the point <m>P</m> and the line <m>l</m>.
+            </p>
+            <p>
+            <ol marker="1.">
+                <li>
+                    <p>
+                        If both <m>A</m> and <m>B</m> are on <m>l</m>, or if the line <m>AB</m> contains <m>P</m>, the theorem is immediate.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Suppose <m>A</m> is on <m>l</m>, <m>B</m> not on <m>l</m>, and <m>AB</m> does not contain <m>P</m> (<xref ref="figure-theorem-four-second-case"/>).
+                        Since <m>B</m> is a point of <m>\pi</m>, there is a point <m>B'</m> on <m>l</m> collinear with <m>B</m> and <m>P</m>.
+                        If <m>C</m> be any point on <m>AB</m>, the line joining <m>C</m> on <m>AB</m> to <m>P</m> on <m>BB'</m> will have a point <m>T</m> in common with <m>AB' = l</m> (<xref ref="assumption-triangle-transversal" text="title"/>).
+                        Hence <m>C</m> is a point of <m>\pi</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Suppose neither <m>A</m> nor <m>B</m> is on <m>l</m> and that <m>AB</m> does not contain <m>P</m> (<xref ref="figure-theorem-four-third-case"/>).
+                        Since <m>A</m> and <m>B</m> are points of <m>\pi</m>, there exist two points <m>A'</m> and <m>B'</m> on <m>l</m> collinear with <m>A, P</m> and <m>B, P</m> respectively.
+                        The line joining <m>A</m> on <m>A'P</m> to <m>B</m> on <m>PB'</m> has a point <m>Q</m> in common with <m>B'A'</m> (<xref ref="assumption-triangle-transversal" text="title"/>).
+                        Hence every point of the line <m>AB = AQ</m> is a point of <m>\pi</m>, by the preceding case.
+                    </p>
+                </li>
+            </ol>
+            </p>
+            <p>
+                This completes the proof.
+            </p>
+        </proof>
+    </theorem>
+    <!-- Original: Fig. 4, beside case 2 of the proof on page 18 -->
+    <figure xml:id="figure-theorem-four-second-case">
+        <caption/>
+        <image width="45%">
+            <shortdescription>The second case of Theorem 4: A on l, B not on l, and the line through C and P meeting l at T.</shortdescription>
+            <description><p>A triangle-like figure: the point <m>P</m> at the top; a horizontal line through <m>A</m>, <m>C</m> and <m>B</m> at the bottom; the line <m>l</m> rising from <m>A</m> to <m>B'</m> at the right; the line <m>PB</m> through <m>B'</m>; and the line <m>PC</m>, which crosses <m>l</m> at <m>T</m>.  The six points are marked by small circles.</p></description>
+            <prefigure xmlns="https://prefigure.org" label="figure-theorem-four-second-case-diagram">
+                <diagram dimensions="(220,170)" margins="(4,4,4,4)">
+                    <definition>P=(7.45,8.42)</definition>
+                    <definition>A=(1.77,2.70)</definition>
+                    <definition>B=(11.55,2.72)</definition>
+                    <definition>Bp=(9.258,5.906)</definition>
+                    <definition>C=(4.25,2.705)</definition>
+                    <definition>T=(5.028,4.095)</definition>
+                    <coordinates bbox="(0.6,1.2,13.0,9.6)">
+                        <line at="line-ab" endpoints="((0.98,2.698),(12.85,2.723))" thickness="1.5"/>
+                        <line at="line-l" endpoints="((0.982,2.363),(10.437,6.411))" thickness="1.5"/>
+                        <line at="line-pb" endpoints="((6.923,9.152),(12.344,1.616))" thickness="1.5"/>
+                        <line at="line-pc" endpoints="((7.892,9.21),(3.724,1.765))" thickness="1.5"/>
+                        <point at="point-p" p="P" size="3" fill="white"/>
+                        <point at="point-a" p="A" size="3" fill="white"/>
+                        <point at="point-b" p="B" size="3" fill="white"/>
+                        <point at="point-b-prime" p="Bp" size="3" fill="white"/>
+                        <point at="point-c" p="C" size="3" fill="white"/>
+                        <point at="point-t" p="T" size="3" fill="white"/>
+                        <label anchor="(8.18,8.50)" alignment="c"><m>P</m></label>
+                        <label anchor="(10.72,6.65)" alignment="c"><m>l</m></label>
+                        <label anchor="(10.15,5.65)" alignment="c"><m>B'</m></label>
+                        <label anchor="(4.68,4.75)" alignment="c"><m>T</m></label>
+                        <label anchor="(1.78,3.35)" alignment="c"><m>A</m></label>
+                        <label anchor="(4.60,2.05)" alignment="c"><m>C</m></label>
+                        <label anchor="(11.12,2.10)" alignment="c"><m>B</m></label>
+                    </coordinates>
+                    <annotations>
+                        <annotation ref="figure" text="The second case of the proof of Theorem 4: the point A on the line l, the point B not on l, B prime the point of l on the line PB, C a point of AB, and T the point where the line PC meets l.">
+                            <annotation ref="line-ab" text="The line through A, C and B."/>
+                            <annotation ref="line-l" text="The line l, through A, T and B prime."/>
+                            <annotation ref="line-pb" text="The line through P, B prime and B."/>
+                            <annotation ref="line-pc" text="The line through P, T and C."/>
+                        </annotation>
+                    </annotations>
+                </diagram>
+            </prefigure>
+        </image>
+    </figure>
+    <!-- Original: Fig. 5, beside the paragraph below on page 18 -->
+    <figure xml:id="figure-theorem-four-third-case">
+        <caption/>
+        <image width="40%">
+            <shortdescription>The third case of Theorem 4: A and B off l, joined to P, and AB meeting l at Q.</shortdescription>
+            <description><p>The point <m>P</m> at the top, with two lines down from it: one through <m>A</m> to <m>A'</m>, the other through <m>B'</m> to <m>B</m>.  The line <m>l</m> rises from <m>A'</m> through <m>Q</m> to <m>B'</m>; the line from <m>A</m> through <m>Q</m> to <m>B</m> falls to the lower right.  The six points are marked by small circles.</p></description>
+            <prefigure xmlns="https://prefigure.org" label="figure-theorem-four-third-case-diagram">
+                <diagram dimensions="(190,190)" margins="(4,4,4,4)">
+                    <definition>P=(5.30,10.35)</definition>
+                    <definition>A=(2.72,5.48)</definition>
+                    <definition>B=(9.70,2.00)</definition>
+                    <definition>Ap=(1.73,3.611)</definition>
+                    <definition>Bp=(7.446,6.278)</definition>
+                    <definition>Q=(4.178,4.753)</definition>
+                    <coordinates bbox="(0.4,0.8,11.2,11.8)">
+                        <line at="line-pa" endpoints="((5.91,11.501),(1.213,2.635))" thickness="1.5"/>
+                        <line at="line-pb" endpoints="((4.863,11.18),(10.176,1.097))" thickness="1.5"/>
+                        <line at="line-l" endpoints="((0.568,3.069),(8.815,6.917))" thickness="1.5"/>
+                        <line at="line-ab" endpoints="((1.655,6.011),(10.5,1.601))" thickness="1.5"/>
+                        <point at="point-p" p="P" size="3" fill="white"/>
+                        <point at="point-a" p="A" size="3" fill="white"/>
+                        <point at="point-b" p="B" size="3" fill="white"/>
+                        <point at="point-a-prime" p="Ap" size="3" fill="white"/>
+                        <point at="point-b-prime" p="Bp" size="3" fill="white"/>
+                        <point at="point-q" p="Q" size="3" fill="white"/>
+                        <label anchor="(6.12,10.60)" alignment="c"><m>P</m></label>
+                        <label anchor="(9.10,7.20)" alignment="c"><m>l</m></label>
+                        <label anchor="(8.45,6.00)" alignment="c"><m>B'</m></label>
+                        <label anchor="(2.30,6.20)" alignment="c"><m>A</m></label>
+                        <label anchor="(4.28,5.50)" alignment="c"><m>Q</m></label>
+                        <label anchor="(2.35,3.15)" alignment="c"><m>A'</m></label>
+                        <label anchor="(10.25,2.65)" alignment="c"><m>B</m></label>
+                    </coordinates>
+                    <annotations>
+                        <annotation ref="figure" text="The third case of the proof of Theorem 4: neither A nor B on the line l; A prime and B prime the points of l on the lines PA and PB; Q the point where the line AB meets l.">
+                            <annotation ref="line-pa" text="The line through P, A and A prime."/>
+                            <annotation ref="line-pb" text="The line through P, B prime and B."/>
+                            <annotation ref="line-l" text="The line l, through A prime, Q and B prime."/>
+                            <annotation ref="line-ab" text="The line through A, Q and B."/>
+                        </annotation>
+                    </annotations>
+                </diagram>
+            </prefigure>
+        </image>
+    </figure>
+    <p>
+        If all the points of a line are points of a plane, the line is said to be a <em>line of the plane</em>, or to <em>lie in</em> or to <em>be in</em> or to <em>be on</em> the plane; the plane is said to <em>pass through</em>, or to <em>contain</em> the line, or we may also say <em>the plane is on the line.</em>
+        Further, a point of a plane is said to <em>be in</em> or to <em>lie in</em> the plane, and <em>the plane is on the point.</em>
+    </p>
+</section>

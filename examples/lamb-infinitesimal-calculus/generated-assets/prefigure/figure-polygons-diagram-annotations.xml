@@ -1,0 +1,48 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="figure-polygons-diagram-figure" speech2="A circle with four points on it, joined by an inscribed quadrilateral and enclosed by the circumscribed quadrilateral of the tangents at those points, both drawn heavy.  A further point on each of the four arcs gives an inscribed octagon and four more tangents, drawn light, which cut off the corners of the outer quadrilateral.">
+      <grouped>figure-polygons-diagram-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>figure-polygons-diagram-circle</active>
+        <active>figure-polygons-diagram-inscribed-four</active>
+        <active>figure-polygons-diagram-circumscribed-four</active>
+        <active>figure-polygons-diagram-inscribed-eight</active>
+      </children>
+      <components>
+        <active>figure-polygons-diagram-circle</active>
+        <active>figure-polygons-diagram-inscribed-four</active>
+        <active>figure-polygons-diagram-circumscribed-four</active>
+        <active>figure-polygons-diagram-inscribed-eight</active>
+      </components>
+    </annotation>
+    <annotation id="figure-polygons-diagram-circle" speech2="The circle, drawn light.">
+      <active>figure-polygons-diagram-circle</active>
+      <position>1</position>
+      <parents>
+        <grouped>figure-polygons-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-polygons-diagram-inscribed-four" speech2="The inscribed quadrilateral, heavy.">
+      <active>figure-polygons-diagram-inscribed-four</active>
+      <position>2</position>
+      <parents>
+        <grouped>figure-polygons-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-polygons-diagram-circumscribed-four" speech2="The circumscribed quadrilateral formed by the tangents at the four points, heavy.">
+      <active>figure-polygons-diagram-circumscribed-four</active>
+      <position>3</position>
+      <parents>
+        <grouped>figure-polygons-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-polygons-diagram-inscribed-eight" speech2="The inscribed octagon through the four points and one further point on each arc, light.">
+      <active>figure-polygons-diagram-inscribed-eight</active>
+      <position>4</position>
+      <parents>
+        <grouped>figure-polygons-diagram-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

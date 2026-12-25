@@ -1,0 +1,75 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="figure-aire-sous-courbe-diagram-figure" speech2="Les axes Ox et Oy, et la courbe Gamma, avec l'aire comprise entre l'arc AB et le segment ab, et un intervalle partiel de longueur delta i entre a et b.">
+      <grouped>figure-aire-sous-courbe-diagram-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>figure-aire-sous-courbe-diagram-curve-gamma</active>
+        <active>figure-aire-sous-courbe-diagram-ordinate-a</active>
+        <active>figure-aire-sous-courbe-diagram-ordinate-b</active>
+        <active>figure-aire-sous-courbe-diagram-ordinate-c</active>
+        <active>figure-aire-sous-courbe-diagram-interval-length</active>
+        <active>figure-aire-sous-courbe-diagram-height-lower</active>
+        <active>figure-aire-sous-courbe-diagram-height-upper</active>
+      </children>
+      <components>
+        <active>figure-aire-sous-courbe-diagram-curve-gamma</active>
+        <active>figure-aire-sous-courbe-diagram-ordinate-a</active>
+        <active>figure-aire-sous-courbe-diagram-ordinate-b</active>
+        <active>figure-aire-sous-courbe-diagram-ordinate-c</active>
+        <active>figure-aire-sous-courbe-diagram-interval-length</active>
+        <active>figure-aire-sous-courbe-diagram-height-lower</active>
+        <active>figure-aire-sous-courbe-diagram-height-upper</active>
+      </components>
+    </annotation>
+    <annotation id="figure-aire-sous-courbe-diagram-curve-gamma" speech2="La courbe Gamma, de A &#224; droite de C: elle monte &#224; un maximum, redescend &#224; un minimum, puis remonte en passant par B et C.">
+      <active>figure-aire-sous-courbe-diagram-curve-gamma</active>
+      <position>1</position>
+      <parents>
+        <grouped>figure-aire-sous-courbe-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-aire-sous-courbe-diagram-ordinate-a" speech2="Le segment vertical aA.">
+      <active>figure-aire-sous-courbe-diagram-ordinate-a</active>
+      <position>2</position>
+      <parents>
+        <grouped>figure-aire-sous-courbe-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-aire-sous-courbe-diagram-ordinate-b" speech2="Le segment vertical bB.">
+      <active>figure-aire-sous-courbe-diagram-ordinate-b</active>
+      <position>3</position>
+      <parents>
+        <grouped>figure-aire-sous-courbe-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-aire-sous-courbe-diagram-ordinate-c" speech2="Le segment vertical cC.">
+      <active>figure-aire-sous-courbe-diagram-ordinate-c</active>
+      <position>4</position>
+      <parents>
+        <grouped>figure-aire-sous-courbe-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-aire-sous-courbe-diagram-interval-length" speech2="L'intervalle partiel, de longueur delta i, marqu&#233; par une fl&#232;che double en pointill&#233;.">
+      <active>figure-aire-sous-courbe-diagram-interval-length</active>
+      <position>5</position>
+      <parents>
+        <grouped>figure-aire-sous-courbe-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-aire-sous-courbe-diagram-height-lower" speech2="La hauteur l i, du minimum de la courbe sur l'intervalle partiel.">
+      <active>figure-aire-sous-courbe-diagram-height-lower</active>
+      <position>6</position>
+      <parents>
+        <grouped>figure-aire-sous-courbe-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-aire-sous-courbe-diagram-height-upper" speech2="La hauteur L i, du maximum de la courbe sur l'intervalle partiel.">
+      <active>figure-aire-sous-courbe-diagram-height-upper</active>
+      <position>7</position>
+      <parents>
+        <grouped>figure-aire-sous-courbe-diagram-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

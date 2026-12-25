@@ -1,20 +1,24 @@
 Copyright (C) 2026  Robert A. Beezer
 
-This file is part of pdf-to-pretext, a skill for transcribing research
-articles from PDF into PreTeXt.
+This file is part of scan-to-pretext, a skill for transcribing scanned
+mathematics into PreTeXt.  scan-to-pretext is a modified version of
+pdf-to-pretext (https://github.com/PreTeXtBook/pdf-to-pretext), a skill
+for transcribing research articles from PDF into PreTeXt, written by
+Robert A. Beezer.  The changes, made from December 2026 on, are recorded
+in the history of this repository.
 
-pdf-to-pretext is free software: you can redistribute it and/or modify
+scan-to-pretext is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
 the Free Software Foundation, either version 2 or version 3 of the
 License (at your option).
 
-pdf-to-pretext is distributed in the hope that it will be useful,
+scan-to-pretext is distributed in the hope that it will be useful,
 but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 GNU General Public License for more details.
 
 You should have received a copy of the GNU General Public License
-along with pdf-to-pretext.  If not, see <http://www.gnu.org/licenses/>.
+along with scan-to-pretext.  If not, see <http://www.gnu.org/licenses/>.
 
 The texts of both versions of the license are in the directory "legal".
 

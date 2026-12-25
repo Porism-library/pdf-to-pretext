@@ -95,7 +95,7 @@ Say in the pull request which cases you scored and what the comparison printed.
 
 ## Where a change goes
 
-- A mistake to avoid: one entry in `skill/pdf-to-pretext/references/pitfalls.md`, under
+- A mistake to avoid: one entry in `skill/scan-to-pretext/references/pitfalls.md`, under
   the heading it fits.
 - An element or a convention: the reference file for that subject.
 - `SKILL.md` is the procedure and is kept short.  A change there should be a change to

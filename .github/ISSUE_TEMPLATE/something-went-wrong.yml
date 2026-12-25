@@ -65,7 +65,7 @@ body:
     attributes:
       label: Run details
       description: Agent and model, the branch or commit of the skill, and the Porism job id if a worker did it.
-      placeholder: "Claude Code, claude-opus-5-5, ocr-for-scans @ c704db4, job hardy-orders-infinity-1910/ch-2"
+      placeholder: "Claude Code, claude-opus-5-5, scan-to-pretext @ c704db4, job hardy-orders-infinity-1910/ch-2"
   - type: checkboxes
     id: quoting
     attributes:

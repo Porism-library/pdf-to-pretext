@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Oswald Veblen and John Wesley Young, Projective Geometry, Volume I,     -->
+<!-- Boston: Ginn and Company, 1910.  Scan: University of Toronto (Gerstein), Internet Archive -->
+<!-- item projectivegeomet01vebluoft.  Public domain in the US (published 1910).              -->
+<!-- Test excerpt: Chapter I, articles 6 and 7 (printed pages 15 to 18, pages 29 to 32 of     -->
+<!-- the scan).  A reader's pencil and highlighter marks on the scan are not transcribed.     -->
+<!-- The working papers of the transcription are in ../transcription: manifest.md, notes.md   -->
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <macros>
+        </macros>
+    </docinfo>
+
+    <article xml:id="article-theorems-of-alignment">
+        <!-- Original: Chapter I. Theorems of Alignment and the Principle of Duality (the chapter; the excerpt is its articles 6 and 7) -->
+        <title>Theorems of Alignment and the Principle of Duality</title>
+
+        <!-- Original: 6 -->
+        <xi:include href="sections/section-assumptions-of-alignment.ptx"/>
+        <!-- Original: 7 -->
+        <xi:include href="sections/section-plane.ptx"/>
+    </article>
+</pretext>

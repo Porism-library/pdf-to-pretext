@@ -1,7 +1,7 @@
 # Corpus manifest
 
 One entry per document: origin, license (decides redistribution), why it is here.
-PDFs and sources are not committed; `skill/pdf-to-pretext/scripts/fetch-arxiv.sh` fetches them.
+PDFs and sources are not committed; `skill/scan-to-pretext/scripts/fetch-arxiv.sh` fetches them.
 
 ## corpus/arxiv/2010.15608
 

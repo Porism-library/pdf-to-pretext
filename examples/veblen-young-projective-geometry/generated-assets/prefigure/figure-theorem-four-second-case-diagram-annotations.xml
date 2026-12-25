@@ -1,0 +1,48 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="figure-theorem-four-second-case-diagram-figure" speech2="The second case of the proof of Theorem 4: the point A on the line l, the point B not on l, B prime the point of l on the line PB, C a point of AB, and T the point where the line PC meets l.">
+      <grouped>figure-theorem-four-second-case-diagram-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>figure-theorem-four-second-case-diagram-line-ab</active>
+        <active>figure-theorem-four-second-case-diagram-line-l</active>
+        <active>figure-theorem-four-second-case-diagram-line-pb</active>
+        <active>figure-theorem-four-second-case-diagram-line-pc</active>
+      </children>
+      <components>
+        <active>figure-theorem-four-second-case-diagram-line-ab</active>
+        <active>figure-theorem-four-second-case-diagram-line-l</active>
+        <active>figure-theorem-four-second-case-diagram-line-pb</active>
+        <active>figure-theorem-four-second-case-diagram-line-pc</active>
+      </components>
+    </annotation>
+    <annotation id="figure-theorem-four-second-case-diagram-line-ab" speech2="The line through A, C and B.">
+      <active>figure-theorem-four-second-case-diagram-line-ab</active>
+      <position>1</position>
+      <parents>
+        <grouped>figure-theorem-four-second-case-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-theorem-four-second-case-diagram-line-l" speech2="The line l, through A, T and B prime.">
+      <active>figure-theorem-four-second-case-diagram-line-l</active>
+      <position>2</position>
+      <parents>
+        <grouped>figure-theorem-four-second-case-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-theorem-four-second-case-diagram-line-pb" speech2="The line through P, B prime and B.">
+      <active>figure-theorem-four-second-case-diagram-line-pb</active>
+      <position>3</position>
+      <parents>
+        <grouped>figure-theorem-four-second-case-diagram-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="figure-theorem-four-second-case-diagram-line-pc" speech2="The line through P, T and C.">
+      <active>figure-theorem-four-second-case-diagram-line-pc</active>
+      <position>4</position>
+      <parents>
+        <grouped>figure-theorem-four-second-case-diagram-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

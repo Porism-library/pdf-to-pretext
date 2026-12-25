@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-congruentia-definitio">
+    <title/>
+    <p>
+        Si numerus <m>a</m> numerorum <m>b</m>, <m>c</m> differentiam metitur, <m>b</m> et <m>c</m> <term>secundum <m>a</m> congrui</term> dicuntur, sin minus, <term>incongrui</term>: ipsum <m>a</m> <term>modulum</term> appellamus.
+        Vterque numerorum <m>b</m>. <m>c</m>, priori in casu alterius <term>residuum</term>, in posteriori vero <term>nonresiduum</term> vocatur.
+    </p>
+    <p>
+        Hae notiones de omnibus numeris integris tam positiuis quam negatiuis<fn>Modulus manifeſto semper <em>abſolutê</em> i. e. sine omni signo eſt sumendus.</fn> valent, neque vero ad fractos sunt extendendae.
+        <em>E. g.</em> <m>-9</m> et <m>+16</m> secundum modulum 5 sunt congrui; <m>-7</m> ipsius <m>+15</m> secundum modulum 11 residuum, secundum modulum 3 vero nonresiduum.
+        Ceterum quoniam cifram numerus quisque metitur, omnis numerus tamquam sibi ipsi congruus secundum modulum quemcunque est spectandus.
+    </p>
+</section>

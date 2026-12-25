@@ -3,7 +3,7 @@
 #
 # Usage: tests/run.sh
 #
-#   1. skill/pdf-to-pretext/scripts/setup.sh: PreTeXt and its Python are there (it gets
+#   1. skill/scan-to-pretext/scripts/setup.sh: PreTeXt and its Python are there (it gets
 #      them if not), the tools are present, and the skill's template lays out, validates,
 #      and builds to HTML and PDF.
 #   2. Every round-trip case in corpus/round-trip: its pictures compile, its source
@@ -20,7 +20,7 @@
 # Status 0 when every check passes.
 set -u
 root=$(cd "$(dirname "$0")/.." && pwd)
-scripts=$root/skill/pdf-to-pretext/scripts
+scripts=$root/skill/scan-to-pretext/scripts
 failures=0
 fail() { echo "  FAILED   $1"; failures=$((failures + 1)); }
 
@@ -118,7 +118,40 @@ sys.exit(0 if same else 1)' \
     fi
 else
     echo "  skipped  the paper is not here; fetch it (it is CC BY 4.0) with"
-    echo "           skill/pdf-to-pretext/scripts/fetch-arxiv.sh 2607.05283 corpus/arxiv/2607.05283"
+    echo "           skill/scan-to-pretext/scripts/fetch-arxiv.sh 2607.05283 corpus/arxiv/2607.05283"
+fi
+
+echo "== ocr.py on a page made into a picture"
+if command -v tesseract > /dev/null 2>&1; then
+    work=$(mktemp -d)
+    # a page of known words, set and then rendered to a picture, as a scanner would
+    if "$PRETEXT_PYTHON" -c '
+import sys
+try:
+    import pymupdf
+except ImportError:
+    import fitz as pymupdf
+words = "The notion of the order or the rate of increase of a function is essentially a relative one. " * 6
+page = pymupdf.open().new_page()
+page.insert_textbox(pymupdf.Rect(72, 72, 540, 720), words, fontsize=12, fontname="tiro")
+scan = pymupdf.open()
+scan.new_page(width=612, height=792).insert_image(pymupdf.Rect(0, 0, 612, 792), stream=page.get_pixmap(dpi=300, colorspace=pymupdf.csGRAY).tobytes("png"))
+scan.save(sys.argv[1])
+open(sys.argv[2], "w").write(words)' "$work/scan.pdf" "$work/words.txt" \
+        && [ "$("$PRETEXT_PYTHON" "$scripts/ocr.py" check "$work/scan.pdf" | tail -1)" = scan ] \
+        && "$PRETEXT_PYTHON" "$scripts/ocr.py" run "$work/scan.pdf" "$work/read.pdf" > "$work/ocr.log" 2>&1 \
+        && [ "$("$PRETEXT_PYTHON" "$scripts/ocr.py" check "$work/read.pdf" | tail -1)" = scan-with-text ] \
+        && "$PRETEXT_PYTHON" "$scripts/pdftool.py" text "$work/read.pdf" > "$work/read.txt" \
+        && python3 -c '
+import difflib, sys
+a, b = open(sys.argv[1]).read().split(), open(sys.argv[2]).read().split()
+sys.exit(0 if difflib.SequenceMatcher(None, a, b).ratio() > 0.98 else 1)' "$work/words.txt" "$work/read.txt"; then
+        echo "  ok       recognized as a scan, read, and given a text layer that matches"
+    else
+        fail "ocr.py ($work)"
+    fi
+else
+    echo "  skipped  Tesseract is not installed (needed only for scans)"
 fi
 
 echo

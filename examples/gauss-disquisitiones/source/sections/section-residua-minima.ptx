@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-residua-minima">
+    <title/>
+    <p>
+        Quisque igitur numerus residuum habebit tum in hac serie, <m>0, 1, 2, \dots m - 1</m>, tum in hac, <m>0, -1, -2, \dots -(m - 1)</m>, quae <term>residua minima</term> dicemus, patetque, nisi 0 fuerit residuum, bina semper dari, <term>positiuum</term> alterum, alterum <term>negatiuum</term>.
+        Quae si magnitudine sunt inaequalia, alterum erit <m>\lt \frac{m}{2}</m>, sin secus vtrumque <m>= \frac{m}{2}</m>, signi repectu non habito.
+        Vnde patet, quemuis numerum residuum habere moduli semissem non superans quod <term>absolute minimum</term> vocabitur.
+    </p>
+    <p>
+        <em>E. g.</em> <m>-13</m> secundum modulum 5, habet residuum minimum positiuum 2, quod simul est absolute minimum, <m>-3</m> vero residuum minimum negatiuum; <m>+5</m> secundum modulum 7 sui ipsius est residuum minimum positiuum, <m>-2</m> negatiuum, simulque absolute minimum.
+    </p>
+</section>

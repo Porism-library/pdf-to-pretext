@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="section-increasing-sequence">
+    <title>The limit of an increasing sequence</title>
+    <p>
+        Let <m>(x_n)</m> be a sequence of real numbers such that <m>x_{n+1} \geqslant x_n</m> for all values of <m>n</m>; then <em>the sequence tends to a limit or else tends to infinity</em> (and so it does not oscillate).
+    </p>
+    <p>
+        Let <m>x</m> be any rational-real number; then either:
+    </p>
+    <!-- Original: "(i)" and "Or (ii)" open two paragraphs; the text cites them as (i) and (ii) -->
+    <p>
+        (i) <m>x_n \geqslant x</m> for all values of <m>n</m> greater than some number <m>n_0</m> depending on the value of <m>x</m>.
+    </p>
+    <p>
+        Or (ii) <m>x_n \lt x</m> for every value of <m>n</m>.
+    </p>
+    <p>
+        If (ii) is not the case for <em>any</em> value of <m>x</m> (no matter how large), then <m>x_n \to \infty</m>.
+    </p>
+    <p>
+        But if values of <m>x</m> exist for which (ii) holds, we can divide the rational numbers into two classes, the <m>L</m>-class consisting of those rational numbers <m>x</m> for which (i) holds and the <m>R</m>-class of those rational numbers <m>x</m> for which (ii) holds.
+        This section defines a real number <m>\alpha</m>, rational or irrational.
+    </p>
+    <p>
+        And if <m>\epsilon</m> be an arbitrary positive number, <m>\alpha - \tfrac{1}{2}\epsilon</m> belongs to the <m>L</m>-class which defines <m>\alpha</m>, and so we can find <m>n_1</m> such that <m>x_n \geqslant \alpha - \tfrac{1}{2}\epsilon</m> whenever <m>n \gt n_1</m>; and <m>\alpha + \tfrac{1}{2}\epsilon</m> is a member of the <m>R</m>-class and so <m>x_n \lt \alpha + \tfrac{1}{2}\epsilon</m>.
+        Therefore, whenever <m>n \gt n_1</m>,
+        <md>|\alpha - x_n| \lt \epsilon.</md>
+        Therefore <m>x_n \to \alpha</m>.
+    </p>
+    <!-- Original: the corollary and the three examples are set in smaller type -->
+    <corollary xml:id="corollary-decreasing-sequence">
+        <statement>
+            <p>A decreasing sequence tends to a limit or to <m>-\infty</m>.</p>
+        </statement>
+    </corollary>
+    <!-- Original: Example 1 -->
+    <example xml:id="example-limit-of-sum">
+        <p>
+            If <m>\lim z_m = l</m>, <m>\lim z_m' = l'</m>, then <m>\lim (z_m + z_m') = l + l'</m>.
+        </p>
+        <p>
+            For, given <m>\epsilon</m>, we can find <m>n</m> and <m>n'</m> such that
+            <md>\text{(i) when } m \gt n,\ |z_m - l| \lt \tfrac{1}{2}\epsilon, \quad \text{(ii) when } m \gt n',\ |z_m' - l'| \lt \tfrac{1}{2}\epsilon.</md>
+            Let <m>n_1</m> be the greater of <m>n</m> and <m>n'</m>; then, when <m>m \gt n_1</m>,
+            <md>
+                <mrow>|(z_m + z_m') - (l + l')| \amp \leqslant |(z_m - l)| + |(z_m' - l')|,</mrow>
+                <mrow>\amp \lt \epsilon;</mrow>
+            </md>
+            and this is the condition that <m>\lim (z_m + z_m') = l + l'</m>.
+        </p>
+    </example>
+    <!-- Original: Example 2.  "l' =|= 0", the older sign for "not equal", set as \neq -->
+    <example xml:id="example-limits-similarly">
+        <p>
+            Prove similarly that <m>\lim (z_m - z_m') = l - l'</m>, <m>\lim (z_m z_m') = ll'</m>, and, if <m>l' \neq 0</m>, <m>\lim (z_m / z_m') = l / l'</m>.
+        </p>
+    </example>
+    <!-- Original: Example 3 -->
+    <example xml:id="example-power-tends-to-zero">
+        <p>
+            If <m>0 \lt x \lt 1</m>, <m>x^n \to 0</m>.
+        </p>
+        <p>
+            For if <m>x = (1 + a)^{-1}</m>, <m>a \gt 0</m> and
+            <md>0 \lt x^n = \frac{1}{(1 + a)^n} \lt \frac{1}{1 + na},</md>
+            by the binomial theorem for a positive integral index.
+            And it is obvious that, given a positive number <m>\epsilon</m>, we can choose <m>n_0</m> such that <m>(1 + na)^{-1} \lt \epsilon</m> when <m>n \gt n_0</m>; and so <m>x^n \to 0</m>.
+        </p>
+    </example>
+</section>
