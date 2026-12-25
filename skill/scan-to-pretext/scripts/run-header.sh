@@ -5,12 +5,12 @@
 #
 # The agent line names the program running the session and its version.  It is found from
 # the environment each agent sets for the commands it runs (Claude Code: CLAUDECODE; Codex:
-# CODEX_VERSION, CODEX_THREAD_ID or CODEX_SANDBOX); PDF_TO_PRETEXT_AGENT, set to "claude" or
+# CODEX_VERSION, CODEX_THREAD_ID or CODEX_SANDBOX); SCAN_TO_PRETEXT_AGENT, set to "claude" or
 # "codex", overrides it.  When no agent can be told, the line says unknown rather than guess.
 set -eu
 . "$(dirname "$0")/pretext-location.sh"
 require_pretext
-agent=${PDF_TO_PRETEXT_AGENT:-}
+agent=${SCAN_TO_PRETEXT_AGENT:-}
 if [ -z "$agent" ]; then
     if [ -n "${CLAUDECODE:-}" ]; then
         agent=claude
@@ -21,7 +21,7 @@ fi
 case "$agent" in
     claude) agent_line="Claude Code $(claude --version 2>/dev/null | awk '{print $1}' || true)" ;;
     codex) agent_line="Codex ${CODEX_VERSION:-$(codex --version 2>/dev/null | awk '{print $NF}' || true)}" ;;
-    *) agent_line="unknown (set PDF_TO_PRETEXT_AGENT to claude or codex)" ;;
+    *) agent_line="unknown (set SCAN_TO_PRETEXT_AGENT to claude or codex)" ;;
 esac
 echo "date: $(date +%Y-%m-%d)"
 echo "model: $1"

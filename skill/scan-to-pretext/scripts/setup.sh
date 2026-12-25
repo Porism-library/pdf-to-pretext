@@ -3,8 +3,8 @@
 #
 # Usage: setup.sh            (run it again before a new transcription: it updates PreTeXt)
 #
-# What it does, all inside the skill's data directory, ~/.local/share/pdf-to-pretext
-# (or $XDG_DATA_HOME/pdf-to-pretext), and nowhere else:
+# What it does, all inside the skill's data directory, ~/.local/share/scan-to-pretext
+# (or $XDG_DATA_HOME/scan-to-pretext), and nowhere else:
 #   - gets a clone of PreTeXtBook/pretext if no PreTeXt is found, or updates the clone it
 #     got before;
 #   - builds a Python environment there with PreTeXt's requirements and the packages the

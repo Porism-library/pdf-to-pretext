@@ -3,7 +3,7 @@
 #
 # Usage: tests/run.sh
 #
-#   1. skill/pdf-to-pretext/scripts/setup.sh: PreTeXt and its Python are there (it gets
+#   1. skill/scan-to-pretext/scripts/setup.sh: PreTeXt and its Python are there (it gets
 #      them if not), the tools are present, and the skill's template lays out, validates,
 #      and builds to HTML and PDF.
 #   2. Every round-trip case in corpus/round-trip: its pictures compile, its source
@@ -20,7 +20,7 @@
 # Status 0 when every check passes.
 set -u
 root=$(cd "$(dirname "$0")/.." && pwd)
-scripts=$root/skill/pdf-to-pretext/scripts
+scripts=$root/skill/scan-to-pretext/scripts
 failures=0
 fail() { echo "  FAILED   $1"; failures=$((failures + 1)); }
 
@@ -118,7 +118,7 @@ sys.exit(0 if same else 1)' \
     fi
 else
     echo "  skipped  the paper is not here; fetch it (it is CC BY 4.0) with"
-    echo "           skill/pdf-to-pretext/scripts/fetch-arxiv.sh 2607.05283 corpus/arxiv/2607.05283"
+    echo "           skill/scan-to-pretext/scripts/fetch-arxiv.sh 2607.05283 corpus/arxiv/2607.05283"
 fi
 
 echo "== ocr.py on a page made into a picture"

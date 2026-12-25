@@ -17,6 +17,16 @@ that directory); it does not survive a restart, and the explorable diagrams need
 not a `file:` URL.
 
 
+## 2026-12-25: renamed scan-to-pretext
+
+Zach and Rob keep separate skills from here on: this one for scans, Rob's pdf-to-pretext
+(https://github.com/PreTeXtBook/pdf-to-pretext) for typeset PDFs.  The skill, its directory
+and its data directory (`~/.local/share/scan-to-pretext`) have the new name; a machine set
+up before keeps using `~/.local/share/pdf-to-pretext`.  The work on scans, until now on the
+branch `ocr-for-scans`, is on `main`.  That branch stays where it is, because installed
+Porism workers fetch the commit they pin from it.  Sections below this one that speak of
+"the skill" or "the repository" before 2026-12-18 are about pdf-to-pretext.
+
 ## 2026-12-18: scans (on Zach's fork, branch `ocr-for-scans`)
 
 A first OCR front end, for scans of public-domain books and papers.  `scripts/ocr.py`
@@ -52,7 +62,7 @@ runestone.academy.
 - `CLAUDE.md` — the rules and every decision Rob made on 2026-09-03; read it first.
 - `README.md` (for a first-time user), `CONTRIBUTING.md`, `COPYING` and `legal/` (the GNU
   General Public License, version 2 or 3, as for PreTeXt).
-- `skill/pdf-to-pretext/` — the skill, complete in itself: `SKILL.md` (the fidelity
+- `skill/scan-to-pretext/` — the skill, complete in itself: `SKILL.md` (the fidelity
   principle and its three rules, the three passes, finishing, notes for upstream); nine
   reference files (`project-layout`, `pitfalls`, `article-elements`, `block-classes`
   generated from the clone's `entities.ent`, `identifiers`, `numbering`, `macros`,
@@ -64,7 +74,7 @@ runestone.academy.
   `run-header.sh`, `block-classes.py`, the figure scripts `crop-figures.py`,
   `trace-curve.py`, `trace-figure.py`, and two the others use, `pretext-location.sh` and
   `venv_python.py`).
-- `skill/pdf-to-pretext/config.local` — not tracked: where PreTeXt's Python is on this
+- `skill/scan-to-pretext/config.local` — not tracked: where PreTeXt's Python is on this
   machine (`PRETEXT_PYTHON`; `PRETEXT_HOME` defaults to the clone below).
 - `pretext/` — a clone of PreTeXtBook/pretext at `bf795ab1` (master, 2026-10-02), not
   committed; `git -C pretext pull --ff-only` before every new task (CLAUDE.md).
@@ -173,7 +183,7 @@ section on transcribing from LaTeX.
   a venv if necessary - you do this all the time for me.  LOW FRICTION!", and "not
   everybody will symlink").  `setup.sh` asks nothing: with no PreTeXt named, it clones
   PreTeXtBook/pretext and builds a Python environment with PreTeXt's requirements and the
-  figure scripts' packages, both in `~/.local/share/pdf-to-pretext`, and updates them on
+  figure scripts' packages, both in `~/.local/share/scan-to-pretext`, and updates them on
   every later run; the skill tells Claude to run it unasked.  A clone or Python that is
   named (the environment, `config.local`) is used and left alone, as here.  `jing` is no
   longer required: without it validation goes through PreTeXt's server.  What remains
@@ -332,7 +342,7 @@ two.  `corpus/MANIFEST.md` has the entry; `evaluation/RESULTS.md` the row.
 Every figure panel, all 58, is a PreFigure diagram (2026-09-18, Rob's request, in two
 efforts logged separately in the run notes): Figures 1.1, 2.1, and 3.1 measured and traced
 by hand-written scripts, the other 52 panels vectorized by the general tracer
-`skill/pdf-to-pretext/scripts/trace-figure.py` (curves by color, arrowheads, dots, dashes,
+`skill/scan-to-pretext/scripts/trace-figure.py` (curves by color, arrowheads, dots, dashes,
 fills, bands, labels from the text layer) and a generator; `prefigure-work/` in the run
 directory has both pipelines, the traces, the PreFigure sources, and the comparison sheets.
 The small losses of the first pass (arrowheads, dotted tails, a dotted leader, a kink, two
@@ -443,7 +453,7 @@ image; typos preserved, never corrected.  Builds are under `/tmp/pdf-to-pretext/
 5. Done 2026-10-03: `SKILL.md` rewritten from the runs' notes (the section "The skill
    organized for others").
 6. Done 2026-10-03, with Rob's approval: `CLAUDE.md` names the scripts where they are,
-   `skill/pdf-to-pretext/scripts/`.
+   `skill/scan-to-pretext/scripts/`.
 7. Rob's request, 2026-09-26: the `index.html` of the scvt and Farmer demonstrations
    should say what the Burau one now says, "The words and the mathematics are the
    authors' own; we made no corrections of apparent errors or typos."  ("author's" for the
@@ -478,12 +488,12 @@ image; typos preserved, never corrected.  Builds are under `/tmp/pdf-to-pretext/
 For a paper that is a local PDF (with or without LaTeX source):
 
 ```
-Read CLAUDE.md and TRANSITION.md, then skill/pdf-to-pretext/SKILL.md.  Run
+Read CLAUDE.md and TRANSITION.md, then skill/scan-to-pretext/SKILL.md.  Run
 `git -C pretext pull` first.  The new document is the PDF at <path>; its LaTeX source, if
 any, is at <path>.  Put it in corpus/<own or wild>/<short-name>/ (paper.pdf, source/
 unopened), add its entry to corpus/MANIFEST.md, and tell me the license situation before
 anything else.  Then pass 1 from the PDF alone: make the run directory
-runs/<date>-<short-name> with skill/pdf-to-pretext/scripts/new-transcription.sh, start the
+runs/<date>-<short-name> with skill/scan-to-pretext/scripts/new-transcription.sh, start the
 effort log in its notes, and survey the whole paper into the manifest as SKILL.md
 describes.  Do not open the LaTeX source and never consult an HTML rendering.  Ask before
 creating anything outside runs/ other than the corpus directory.
@@ -493,7 +503,7 @@ For an arXiv paper, replace the second and third sentences with:
 
 ```
 The new document is arXiv <identifier>; fetch it with
-skill/pdf-to-pretext/scripts/fetch-arxiv.sh <identifier> corpus/arxiv/<identifier>,
+skill/scan-to-pretext/scripts/fetch-arxiv.sh <identifier> corpus/arxiv/<identifier>,
 add its entry to corpus/MANIFEST.md, and tell me the license situation before anything else.
 ```
 

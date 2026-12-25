@@ -1,13 +1,15 @@
 ---
-name: pdf-to-pretext
-description: Transcribe a mathematics research article from a PDF into valid, fully PreTeXt-native source, with every word and every formula as the author wrote them, then validate it, build it to HTML and PDF, and compare the result with the original. Use this whenever someone wants to convert, transcribe, port, or move a paper, preprint, arXiv article, or journal PDF into PreTeXt, including when they only say "turn this PDF into PreTeXt" or ask for an accessible or HTML version of a paper they have only as a PDF, and for scans of old, public-domain papers and books.
+name: scan-to-pretext
+description: Transcribe a scanned mathematics book, chapter, or journal article into valid, fully PreTeXt-native source, with every word and every formula as printed, then validate it, build it to HTML and PDF, and compare the result with the original. Use this whenever someone wants to convert, transcribe, or port a scan (a PDF whose pages are pictures, such as an old or public-domain book from the Internet Archive or another library) into PreTeXt, including when they only say "turn this old book into PreTeXt" or ask for an accessible or HTML version of a work they have only as a scan. It reads the words with OCR and the mathematics from the page images. For a modern, typeset PDF, or a paper whose LaTeX source is available, prefer the pdf-to-pretext skill when it is installed; this one also works on such a PDF.
 ---
 
-# PDF to PreTeXt
+# Scan to PreTeXt
 
-Produce PreTeXt source that reads as a faithful replica of a research article: every word
-and every formula as the author wrote them, in PreTeXt's own structure, so that PreTeXt
-can make from it HTML, PDF, EPUB, braille, and whatever it learns to make later.
+Produce PreTeXt source that reads as a faithful replica of a scanned work of mathematics, a
+book, a chapter, or an article: every word and every formula as the author wrote them, in
+PreTeXt's own structure, so that PreTeXt can make from it HTML, PDF, EPUB, braille, and
+whatever it learns to make later. Where these instructions say "paper", read whatever is
+being transcribed.
 
 ## The fidelity principle
 
@@ -217,4 +219,4 @@ from those entries only: show the draft, and leave the filing to the person you 
 | `references/macros.md` | in pass 1, for `docinfo/macros`, and when the paper loads a LaTeX package for its notation |
 | `references/csl-bibliography.md` | for the bibliography and its DOIs |
 | `references/figures.md` | when the paper has figures |
-| `references/scans.md` | before pass 1, when the document is a scan |
+| `references/scans.md` | before pass 1, whole, whenever the document is a scan |

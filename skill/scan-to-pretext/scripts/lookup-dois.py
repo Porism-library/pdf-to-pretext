@@ -27,7 +27,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-AGENT = {"User-Agent": "pdf-to-pretext bibliography lookup"}
+AGENT = {"User-Agent": "scan-to-pretext bibliography lookup"}
 ARXIV = re.compile(r"arXiv[:\s]\s*([0-9]{4}\.[0-9]{4,5}|[a-z-]+(?:\.[A-Z]{2})?/[0-9]{7})", re.I)
 
 

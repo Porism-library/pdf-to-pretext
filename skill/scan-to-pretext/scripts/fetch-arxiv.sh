@@ -9,7 +9,7 @@ set -eu
 . "$(dirname "$0")/pretext-location.sh"
 identifier=$1
 target=$2
-agent='pdf-to-pretext fetch'
+agent='scan-to-pretext fetch'
 mkdir -p "$target/source"
 cd "$target"
 curl -s -L -A "$agent" -o metadata-oai.xml \

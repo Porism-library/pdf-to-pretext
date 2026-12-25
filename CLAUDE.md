@@ -1,7 +1,10 @@
-# pdf-to-pretext — project rules
+# scan-to-pretext — project rules
 
-Transcribing research articles in mathematics from PDF into PreTeXt source.  The end
-product is the Skill in `skill/pdf-to-pretext/`, refined on the documents in `corpus/`.
+Transcribing scanned mathematics, books and articles, into PreTeXt source.  The project
+grew out of Rob Beezer's pdf-to-pretext (https://github.com/PreTeXtBook/pdf-to-pretext),
+which is kept separately, for typeset PDFs; the rules and decisions below that carry Rob's
+name come from it and still hold here.  An improvement that would help both is carried
+across by hand.  The end product is the Skill in `skill/scan-to-pretext/`, refined on the documents in `corpus/`.
 The global rules in `~/.claude/CLAUDE.md` apply here unchanged.
 
 ## The fidelity principle
@@ -55,7 +58,7 @@ Words, mathematics, and structure are never such differences.
    Much of PreTeXt is global — the manifest is what keeps section-by-section work consistent.
 2. Author section by section against the manifest.
 3. Whole-document passes: resolve every `xref`, validate, build HTML and PDF, compare with
-   the original (`skill/pdf-to-pretext/scripts/compare.py`), read sample pages side by
+   the original (`skill/scan-to-pretext/scripts/compare.py`), read sample pages side by
    side, record the score.
 
 ## Building and validating
@@ -66,20 +69,20 @@ a fresh paper, or an update or rebuild of an earlier run (Rob, 2026-09-23, after
 demonstration was rebuilt on a clone 26 commits behind).  Record the commit in the run
 notes, as the decisions above require.  Use the in-repo script through the
 venv; never pretext-cli, never raw `xsltproc`.  The skill's scripts run it; they find the
-clone and the venv's Python from `skill/pdf-to-pretext/config.local` (not tracked; on
+clone and the venv's Python from `skill/scan-to-pretext/config.local` (not tracked; on
 Rob's machine the venv is `~/.claude/pretext-venv`).  A run directory is laid out as the
-PreTeXt-CLI lays out a project, by `skill/pdf-to-pretext/scripts/new-transcription.sh`
+PreTeXt-CLI lays out a project, by `skill/scan-to-pretext/scripts/new-transcription.sh`
 (Rob, 2026-10-03: the CLI's directories and files, never its processing).  Output
 directories go under `/tmp`, named as the last argument:
 
 ```
-skill/pdf-to-pretext/scripts/build.sh runs/<run> html /tmp/pdf-to-pretext/<name>-html
+skill/scan-to-pretext/scripts/build.sh runs/<run> html /tmp/scan-to-pretext/<name>-html
 ```
 
 A run made before 2026-10-03 has `main.ptx` at its top, and the scripts take its two
 files: `build.sh runs/<run>/main.ptx runs/<run>/publication.ptx html <directory>`.
 
-Validation: `skill/pdf-to-pretext/scripts/validate.sh runs/<run> <directory>`; it writes
+Validation: `skill/scan-to-pretext/scripts/validate.sh runs/<run> <directory>`; it writes
 `<name>-validation.txt` (line numbers refer to the assembled file beside it).  After a
 change to the skill, and after the clone moves, `tests/run.sh`.  Verify every element name
 against `pretext/schema/pretext.rnc` before using it; `me`, `men`, `mdn` no longer exist —

@@ -23,7 +23,11 @@ def skill_python():
     except OSError:
         pass
     data = os.environ.get("XDG_DATA_HOME") or os.path.expanduser("~/.local/share")
-    return os.path.join(data, "pdf-to-pretext", "venv", "bin", "python3")
+    # the name the skill had before, on a machine set up under it (as pretext-location.sh)
+    own, former = os.path.join(data, "scan-to-pretext"), os.path.join(data, "pdf-to-pretext")
+    if not os.path.isdir(own) and os.path.isdir(former):
+        own = former
+    return os.path.join(own, "venv", "bin", "python3")
 
 
 def ensure(*modules):
@@ -34,8 +38,8 @@ def ensure(*modules):
     # the Python of an environment is a link to the system's, so compare the names as
     # given, not what they resolve to; the variable stops a second restart
     if os.path.exists(python) and os.path.abspath(python) != os.path.abspath(sys.executable) \
-            and not os.environ.get("PDF_TO_PRETEXT_RESTARTED"):
-        os.environ["PDF_TO_PRETEXT_RESTARTED"] = "1"
+            and not os.environ.get("SCAN_TO_PRETEXT_RESTARTED"):
+        os.environ["SCAN_TO_PRETEXT_RESTARTED"] = "1"
         os.execv(python, [python] + sys.argv)
     sys.exit("This script needs the Python modules {}.  Run scripts/setup.sh, which installs them.".format(
         ", ".join(m.split("|")[0] for m in modules)))

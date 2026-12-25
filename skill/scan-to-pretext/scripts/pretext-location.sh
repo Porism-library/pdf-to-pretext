@@ -5,15 +5,20 @@
 #                   requirements installed (pretext/requirements.txt in the clone)
 #
 # Nobody has to set these.  setup.sh gets a clone and builds a Python environment in
-# the skill's own data directory (~/.local/share/pdf-to-pretext), and they are found
-# there.  To use a clone or a Python of your own instead, name them in the environment,
+# the skill's own data directory (~/.local/share/scan-to-pretext), and they are found
+# there.  (The skill was called pdf-to-pretext until December 2026.  A machine set up
+# before then has them in ~/.local/share/pdf-to-pretext, which goes on being used there.)
+# To use a clone or a Python of your own instead, name them in the environment,
 # or as two shell assignments in the file config.local in the skill's directory.
 # The order: the environment; config.local; a directory "pretext" beside the repository
 # that holds the skill; the data directory; and, for the Python, plain python3.
 # The skill's directory is found through symbolic links, so the skill may be a copy or a
 # link in ~/.claude/skills (Claude Code) or ~/.agents/skills (Codex).
 skill=$(python3 -c 'import os, sys; print(os.path.dirname(os.path.dirname(os.path.realpath(sys.argv[1]))))' "${BASH_SOURCE[0]}")
-data=${XDG_DATA_HOME:-$HOME/.local/share}/pdf-to-pretext
+data=${XDG_DATA_HOME:-$HOME/.local/share}/scan-to-pretext
+if [ ! -d "$data" ] && [ -d "${data%/*}/pdf-to-pretext" ]; then
+    data=${data%/*}/pdf-to-pretext   # venv_python.py makes the same choice
+fi
 home_from_environment=${PRETEXT_HOME:-}
 python_from_environment=${PRETEXT_PYTHON:-}
 if [ -f "$skill/config.local" ]; then
