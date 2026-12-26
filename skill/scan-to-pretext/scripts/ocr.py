@@ -53,10 +53,12 @@ def page_kind(page):
         r = pymupdf.Rect(info["bbox"]) & page.rect
         covered = max(covered, abs(r) / area if area else 0)
     words = page.get_text("words")
+    # a page with a picture and no text at all is a scan even when the picture leaves wide
+    # margins: Google's PDFs set a small book's pages on letter paper, covering half of it
+    if not words and covered >= 0.25:
+        return "scan"
     if covered < 0.75:
         return "digital"
-    if not words:
-        return "scan"
     # text over a full-page picture: either OCR (invisible, render mode 3) or a page
     # that merely has a background picture; the former is drawn with no visible glyphs
     trace = page.get_texttrace()
